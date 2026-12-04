@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T21:29:02+00:00",
+ "generated": "2026-12-04T21:31:21+00:00",
  "sources": {
   "fed": {
    "name": "Federal Reserve – FOMC, minutes, Beige Book, FSR",
@@ -3726,6 +3726,96 @@
    "source": "imf",
    "published": null,
    "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c7d1b7c1ae81d857",
+   "title": "Rural Consumer Confidence Survey",
+   "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24134",
+   "source": "rbi-publications",
+   "published": null,
+   "first_seen": "2026-12-04T21:31:21+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d2503383852ae232",
+   "title": "Households’ Inflation Expectations Survey",
+   "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24133",
+   "source": "rbi-publications",
+   "published": null,
+   "first_seen": "2026-12-04T21:31:21+00:00",
+   "baseline": true
+  },
+  {
+   "id": "020f70defba2d5a8",
+   "title": "Urban Consumer Confidence Survey",
+   "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24132",
+   "source": "rbi-publications",
+   "published": null,
+   "first_seen": "2026-12-04T21:31:21+00:00",
+   "baseline": true
+  },
+  {
+   "id": "0062716175764b00",
+   "title": "Survey of Professional Forecasters on Macroeconomic Indicators – Results of the 103rd Round",
+   "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24131",
+   "source": "rbi-publications",
+   "published": null,
+   "first_seen": "2026-12-04T21:31:21+00:00",
+   "baseline": true
+  },
+  {
+   "id": "8d19c49b5b7febe1",
+   "title": "Annual Report of Ombudsman Scheme, 2025-26",
+   "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24129",
+   "source": "rbi-publications",
+   "published": null,
+   "first_seen": "2026-12-04T21:31:21+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a3eaaf919d61b1aa",
+   "title": "Sources of Variation in India’s Foreign Exchange Reserves during April-September 2026",
+   "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24128",
+   "source": "rbi-publications",
+   "published": null,
+   "first_seen": "2026-12-04T21:31:21+00:00",
+   "baseline": true
+  },
+  {
+   "id": "508b995c8d3bda7a",
+   "title": "Monetary and Credit Information Review",
+   "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24130",
+   "source": "rbi-publications",
+   "published": null,
+   "first_seen": "2026-12-04T21:31:21+00:00",
+   "baseline": true
+  },
+  {
+   "id": "019dca2da9c231d3",
+   "title": "Payment Systems Report, June 2026",
+   "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24127",
+   "source": "rbi-publications",
+   "published": null,
+   "first_seen": "2026-12-04T21:31:21+00:00",
+   "baseline": true
+  },
+  {
+   "id": "85025e0dabeadb2e",
+   "title": "Handbook of Statistics on Indian States 2025-26",
+   "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24126",
+   "source": "rbi-publications",
+   "published": null,
+   "first_seen": "2026-12-04T21:31:21+00:00",
+   "baseline": true
+  },
+  {
+   "id": "5e2815157adb7854",
+   "title": "Certificates of Authorisation issued by the Reserve Bank of India under the Payment and Settlement Systems Act, 2007 for Setting up and Operating Payment System in India",
+   "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=12043",
+   "source": "rbi-publications",
+   "published": null,
+   "first_seen": "2026-12-04T21:31:21+00:00",
    "baseline": true
   }
  ]
