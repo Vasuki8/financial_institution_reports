@@ -271,3 +271,11 @@ def test_probe_reports_feed_and_page():
     out.clear()
     fetch.probe("https://p.example/", r"/insights/memo/", log=out.append, http=http)
     assert any("links match the pattern" in l for l in out) and any("Is It a Bubble?" in l for l in out)
+
+
+def test_title_clean():
+    page = b'<a href="/r/one">Research \xe2\x80\xa2 December 04, 2026 Charts of the Week</a>'
+    src = {"id": "g", "type": "page", "urls": ["https://g.example/"], "link_pattern": "/r/",
+           "title_clean": r"^Research • \w+ \d{1,2}, \d{4}"}
+    res = fetch.check_source(src, FakeHttp({"https://g.example/": page}))
+    assert res.items[0]["title"] == "Charts of the Week"

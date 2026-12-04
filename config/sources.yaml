@@ -13,6 +13,7 @@
 #   include         regex; keep only items whose "title url" matches it (case-insensitive)
 #   exclude         regex; drop items whose "title url" matches it (case-insensitive)
 #   title_template  (page only) e.g. "Berkshire letter ({text})" when link text is too short
+#   title_clean     regex; text matching it is removed from titles (e.g. a date prefix)
 #   max_items       cap per run (default 40)
 #   verified        date the feed/page structure was last checked by hand, or false
 #   enabled         false = keep the entry but stop checking it
@@ -266,3 +267,334 @@ sources:
   link_pattern: '(?i)^https://www\.imf\.org/en/publications/(weo|gfsr|fm)/issues/\d{4}/'
   note: imf.org now uses lower-case addresses, so the pattern ignores case.
   verified: false
+
+# ---------- Added 4 Dec 2026 after discovery from GitHub's servers ----------
+# Official, government & policy
+- id: worldbank
+  name: World Bank – publications
+  institution: World Bank
+  type: page
+  urls: [https://www.worldbank.org/en/research, https://www.worldbank.org/en/publication/global-economic-prospects]
+  link_pattern: '^https://www\.worldbank\.org/en/publication/[^/?#]+/?$'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: wto
+  name: WTO – trade outlooks & statistics
+  institution: World Trade Organization (WTO)
+  type: rss
+  urls: [https://www.wto.org/library/rss/latest_news_e.xml]
+  include: 'forecast|outlook|statistic|barometer|trade growth|monitoring report|tariff profiles|world trade report'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: unctad
+  name: UNCTAD – publications
+  institution: UNCTAD
+  type: page
+  urls: [https://unctad.org/publications]
+  link_pattern: '^https://unctad\.org/publication/[^/?#]+/?$'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: us-treasury
+  name: US Treasury – refunding, borrowing & fiscal releases
+  institution: US Treasury
+  type: rss
+  urls: [https://home.treasury.gov/index.xml]
+  include: 'refunding|borrowing estimate|TBAC|Borrowing Advisory|Monthly Treasury Statement|Treasury International Capital|debt limit|fiscal'
+  note: Filtered – most Treasury releases are sanctions and readouts.
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: pbo-canada
+  name: Parliamentary Budget Officer (Canada)
+  institution: Parliamentary Budget Officer (Canada)
+  type: rss
+  urls: [https://www.pbo-dpb.ca/en/feed.xml]
+  exclude: '^IR\d+'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: cdhowe
+  name: C.D. Howe Institute – publications
+  institution: C.D. Howe Institute
+  type: rss
+  urls: [https://cdhowe.org/publication/feed/]
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: osfi
+  name: OSFI – news & risk publications
+  institution: OSFI (Canada)
+  type: rss
+  urls: [https://www.osfi-bsif.gc.ca/en/rss.xml]
+  exclude: 'Pension Plans? for|media availability|to speak'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: sebi
+  name: SEBI – studies, reports & consultation papers
+  institution: SEBI
+  type: rss
+  urls: [https://www.sebi.gov.in/sebirss.xml]
+  include: 'study|report|bulletin|consultation paper|analysis|survey'
+  note: Filtered – SEBI's feed is mostly enforcement orders.
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+# Banks
+- id: citi-gps
+  name: Citi – insights & Citi GPS
+  institution: Citi Research / Citi GPS
+  type: page
+  urls: [https://www.citigroup.com/global/insights]
+  link_pattern: '^https://www\.citigroup\.com/global/insights/[^/?#]+/?$'
+  exclude: '/insights/(citigps|global-markets-and-economy|technology-and-innovation|sustainability|consumer|policy)/?$'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: cibc-economics
+  name: CIBC – Thought Leadership articles
+  institution: CIBC Capital Markets Economics
+  type: page
+  urls: [https://thoughtleadership.cibc.com/]
+  link_pattern: '^https://thoughtleadership\.cibc\.com/article/[^/?#]+/?$'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: standard-chartered
+  name: Standard Chartered – insights
+  institution: Standard Chartered
+  type: rss
+  urls: [https://www.sc.com/en/feed/]
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+# Asset managers & alternatives
+- id: fidelity-institutional
+  name: Fidelity – market commentary & outlooks
+  institution: Fidelity Investments – Asset Allocation Research
+  type: page
+  urls: [https://institutional.fidelity.com/advisors/insights]
+  link_pattern: '^https://institutional\.fidelity\.com/advisors/insights/topics/[^/]+/[^/?#]+/?$'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: amundi
+  name: Amundi Investment Institute
+  institution: Amundi Investment Institute
+  type: rss
+  urls: [https://research-center.amundi.com/rss.xml]
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: bnpp-am
+  name: BNP Paribas Asset Management – views
+  institution: BNP Paribas Asset Management (incl. AXA IM since Jul 2025)
+  type: rss
+  urls: [https://www.bnpparibas-am.com/feed/]
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: robeco
+  name: Robeco – insights
+  institution: Robeco
+  type: page
+  urls: [https://www.robeco.com/en-int/insights]
+  link_pattern: '^https://www\.robeco\.com/en-int/insights/\d{4}/\d{2}/[^/?#]+/?$'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: dsp-mf
+  name: DSP Mutual Fund – market insights & blog
+  institution: DSP Mutual Fund
+  type: page
+  urls: [https://www.dspim.com/]
+  link_pattern: '^https://www\.dspim\.com/(insights-and-downloads/literature-and-insights/market-insights|blog/[^/]+)/[^/?#]+/?$'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: aqr
+  name: AQR – research
+  institution: AQR Capital Management
+  type: page
+  urls: [https://www.aqr.com/Insights]
+  link_pattern: '^https://www\.aqr\.com/Insights/(Research|Perspectives)/[^?#]+/[^/?#]+$'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: nbim
+  name: Norges Bank Investment Management – news & insights
+  institution: Norges Bank Investment Management (NBIM)
+  type: page
+  urls: [https://www.nbim.no/en/news-and-insights/]
+  link_pattern: '^https://www\.nbim\.no/en/news-and-insights/[^?#]+/\d{4}/[^/?#]+/?$'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+# Independent research & data
+- id: oxford-economics
+  name: Oxford Economics
+  institution: Oxford Economics
+  type: rss
+  urls: [https://www.oxfordeconomics.com/feed/]
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: factset
+  name: FactSet Insight (Earnings Insight)
+  institution: FactSet
+  type: rss
+  urls: [https://insight.factset.com/rss.xml]
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: ici
+  name: Investment Company Institute – flows & research
+  institution: Investment Company Institute (ICI)
+  type: rss
+  urls: [https://www.ici.org/rss.xml]
+  include: 'flow|fact book|trends|money market|ETF|assets|research|report|survey'
+  note: Filtered – ICI's feed also carries committee agendas and staff pages.
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: conference-board
+  name: The Conference Board – publications
+  institution: The Conference Board
+  type: page
+  urls: [https://www.conference-board.org/]
+  link_pattern: '^https://www\.conference-board\.org/publications/[^/?#]+/?$'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: renaissance-ipo
+  name: Renaissance Capital – IPO news
+  institution: Renaissance Capital
+  type: page
+  urls: [https://www.renaissancecapital.com/IPO-Center/News]
+  link_pattern: '^https://www\.renaissancecapital\.com/IPO-Center/News/\d+/[^/?#]+'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: value-research
+  name: Value Research – stories
+  institution: Value Research
+  type: rss
+  urls: [https://www.valueresearchonline.com/rss/]
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+# Wealth, consulting, private markets, insurance
+- id: mckinsey
+  name: McKinsey – insights (economics & finance)
+  institution: McKinsey & Company / McKinsey Global Institute
+  type: rss
+  urls: [https://www.mckinsey.com/insights/rss]
+  include: 'econom|financ|bank|private market|capital|invest|asset|wealth|productivity|trade|Global Institute|inflation|market'
+  note: Filtered to economics and finance topics.
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: bain
+  name: Bain & Company – insights
+  institution: Bain & Company
+  type: page
+  urls: [https://www.bain.com/insights/]
+  link_pattern: '^https://www\.bain\.com/insights/[^/?#]+/?$'
+  exclude: '/insights/(topics|series)/'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: cambridge-associates
+  name: Cambridge Associates – insights
+  institution: Cambridge Associates
+  type: rss
+  urls: [https://www.cambridgeassociates.com/feed/]
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: thinking-ahead
+  name: Thinking Ahead Institute – research papers
+  institution: Thinking Ahead Institute (WTW)
+  type: page
+  urls: [https://www.thinkingaheadinstitute.org/research-papers/]
+  link_pattern: '^https://www\.thinkingaheadinstitute\.org/research-papers/[^/?#]+/?$'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: swiss-re
+  name: Swiss Re Institute – research
+  institution: Swiss Re Institute
+  type: page
+  urls: [https://www.swissre.com/institute/research/]
+  link_pattern: '^https://www\.swissre\.com/institute/research/[^/]+/[^?#]+'
+  title_clean: '^Read More about:\s*'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+# Commodities
+- id: fao
+  name: FAO – Food Price Index & food outlooks
+  institution: FAO (UN Food and Agriculture Organization)
+  type: rss
+  urls: [https://www.fao.org/feeds/fao-newsroom-rss]
+  include: 'Food Price Index|Food Outlook|Crop Prospects|food prices|cereal'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+# Crypto
+- id: coinbase-institutional
+  name: Coinbase Institutional – research
+  institution: Coinbase Institutional
+  type: page
+  urls: [https://www.coinbase.com/institutional/research-insights/research]
+  link_pattern: '^https://www\.coinbase\.com/institutional/research-insights/research/[^?#]+/[^/?#]+$'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: galaxy
+  name: Galaxy Research
+  institution: Galaxy Research
+  type: page
+  urls: [https://www.galaxy.com/insights/research/]
+  link_pattern: '^https://www\.galaxy\.com/insights/research/[^/?#]+/?$'
+  title_clean: '^Research\s*•\s*\w+ \d{1,2}, \d{4}\s*'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: fidelity-digital-assets
+  name: Fidelity Digital Assets – research
+  institution: Fidelity Digital Assets
+  type: rss
+  urls: [https://www.fidelitydigitalassets.com/rss.xml]
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: coinshares
+  name: CoinShares – research
+  institution: CoinShares
+  type: page
+  urls: [https://coinshares.com/research]
+  link_pattern: '^https://coinshares\.com/insights/research-data/[^/?#]+/?$'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: chainalysis
+  name: Chainalysis – blog
+  institution: Chainalysis
+  type: rss
+  urls: [https://www.chainalysis.com/feed/]
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+# Real estate
+- id: jll
+  name: JLL – insights
+  institution: JLL Research
+  type: page
+  urls: [https://www.jll.com/en-us/insights]
+  link_pattern: '^https://www\.jll\.com/en-us/insights/[^/?#]+/?$'
+  enabled: false  # TRIAL
+  verified: 2026-12-04

@@ -239,6 +239,10 @@ def check_source(src: dict, http: Http) -> SourceResult:
             items.extend(got)
         except Exception as e:  # keep going: one bad source must not stop the run
             errors.append(f"{type(e).__name__}: {e} ({url})")
+    if src.get("title_clean"):
+        cleaner = re.compile(src["title_clean"])
+        for it in items:
+            it["title"] = clean_text(cleaner.sub(" ", it["title"])) or it["title"]
     before = len(items)
     items = apply_filters(items, src.get("include"), src.get("exclude"))
     if before and not items:
@@ -385,7 +389,7 @@ def load_sources(path: Path = SOURCES_FILE) -> list[dict]:
             raise ValueError(f"source {s['id']}: type must be rss or page")
         if s["type"] == "page" and not s.get("link_pattern"):
             raise ValueError(f"source {s['id']}: page sources need link_pattern")
-        for key in ("link_pattern", "include", "exclude"):
+        for key in ("link_pattern", "include", "exclude", "title_clean"):
             if s.get(key):
                 re.compile(s[key])
         if isinstance(s["urls"], str):
