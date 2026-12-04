@@ -264,13 +264,13 @@
  },
  "reports": [
   {
-   "id": "e3ec228a8aa8d8c7",
-   "title": "The electricity tipping point the next energy boom insights",
+   "id": "a0776928cf4caac0",
+   "title": "The electricity tipping point the next energy boom",
    "url": "https://www.gmo.com/americas/research-library/the-electricity-tipping-point--the-next-energy-boom_insights/",
    "source": "gmo",
    "published": null,
-   "first_seen": "2026-12-04T22:00:56+00:00",
-   "baseline": false
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
   },
   {
    "id": "5fc53667b53d16c6",
@@ -278,8 +278,8 @@
    "url": "https://www.gmo.com/americas/research-library/targeting-outcomes_insights/",
    "source": "gmo",
    "published": null,
-   "first_seen": "2026-12-04T22:00:56+00:00",
-   "baseline": false
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
   },
   {
    "id": "4a2186584a7d7324",
@@ -4452,24 +4452,6 @@
    "id": "9798039c216c2971",
    "title": "GMO Quarterly Letter",
    "url": "https://www.gmo.com/americas/research-library/a-catalyst-for-the-ai-bubble-break_gmoquarterlyletter/",
-   "source": "gmo",
-   "published": null,
-   "first_seen": "2026-12-04T21:22:25+00:00",
-   "baseline": true
-  },
-  {
-   "id": "8914f2fde16d7964",
-   "title": "Insights The Electricity Tipping Point & the Next Ener... By Lucas White July 23, 2026 Surging electricity demand is reshaping the energy landscape, creating opportunities for investors across a wide variety of industries. Read More",
-   "url": "https://www.gmo.com/americas/research-library/the-electricity-tipping-point--the-next-energy-boom_insights/",
-   "source": "gmo",
-   "published": null,
-   "first_seen": "2026-12-04T21:22:25+00:00",
-   "baseline": true
-  },
-  {
-   "id": "3351c122c27bebf1",
-   "title": "Insights Targeting Outcomes By Tina Vandersteel July 15, 2026 Emerging market debt is broad and inefficient. We examine when a total return, cash‑plus approach may better align portfolios with desired outcomes. Read More",
-   "url": "https://www.gmo.com/americas/research-library/targeting-outcomes_insights/",
    "source": "gmo",
    "published": null,
    "first_seen": "2026-12-04T21:22:25+00:00",

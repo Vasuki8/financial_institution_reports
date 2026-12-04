@@ -230,6 +230,7 @@ sources:
   type: page
   urls: [https://www.gmo.com/americas/research-library/]
   link_pattern: '^https://www\.gmo\.com/americas/research-library/[^/?#]+/?$'
+  title_clean: '\s+insights$'  # titles built from the address end in its "_insights" suffix
   note: GMO loads most of its library with JavaScript, so only featured items are visible to the tracker.
   verified: 2026-12-04
 
