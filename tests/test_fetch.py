@@ -331,3 +331,41 @@ def test_malformed_href_does_not_sink_page():
     page = b'<a href="http://[bad/x">Broken</a><a href="/research/global-outlook-2027">Global Outlook 2027</a>'
     items = fetch.parse_page(page, "https://k.example/research", r"/research/")
     assert [i["title"] for i in items] == ["Global Outlook 2027"]
+
+
+def test_switched_off_or_filtered_out_reports_are_removed(tmp_path):
+    data = tmp_path / "d"
+    data.mkdir()
+    old = [
+        {"id": "1", "source": "alpha", "title": "Keep: Financial Stability Report", "url": "https://a.example/fsr"},
+        {"id": "2", "source": "alpha", "title": "Certificate of authorisation", "url": "https://a.example/coa"},
+        {"id": "3", "source": "beta", "title": "Daily chart", "url": "https://b.example/daily"},
+        {"id": "4", "source": "gone", "title": "Source removed from config", "url": "https://g.example/x"},
+    ]
+    for r in old:
+        r.update(first_seen="2026-11-01T00:00:00Z", baseline=True)
+    (data / "reports.json").write_text(json.dumps({"reports": old}), encoding="utf-8")
+    cfg = tmp_path / "s.yaml"
+    cfg.write_text("""
+sources:
+- id: alpha
+  name: Alpha
+  institution: GMO
+  type: rss
+  urls: [https://on.example/rss]
+  include: Financial Stability
+- id: beta
+  name: Beta
+  institution: GMO
+  type: rss
+  urls: [https://off.example/rss]
+  enabled: false
+""", encoding="utf-8")
+    http = FakeHttp({"https://on.example/rss": RSS})
+    fetch.run(http=http, data_dir=data, feed_file=tmp_path / "f.xml", sources_file=cfg, log=lambda m: None)
+    kept = json.loads((data / "reports.json").read_text())["reports"]
+    assert [r["url"] for r in kept] == ["https://a.example/fsr"]
+    # a test run of one source leaves the others alone
+    (data / "reports.json").write_text(json.dumps({"reports": old}), encoding="utf-8")
+    fetch.run(only=["alpha"], http=http, data_dir=data, feed_file=tmp_path / "f.xml", sources_file=cfg, log=lambda m: None)
+    assert len(json.loads((data / "reports.json").read_text())["reports"]) == 4

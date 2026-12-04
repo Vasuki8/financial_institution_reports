@@ -12,7 +12,8 @@
    "access": "Free",
    "voices": null,
    "why": "The reference global growth forecast everyone benchmarks against; GFSR is the best single read on systemic risks.",
-   "url": "https://www.imf.org/en/Publications/WEO"
+   "url": "https://www.imf.org/en/Publications/WEO",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "World Bank",
@@ -25,7 +26,8 @@
    "access": "Free",
    "voices": null,
    "why": "Strongest on emerging and developing economies and commodity cycles.",
-   "url": "https://www.worldbank.org/en/publication/global-economic-prospects"
+   "url": "https://www.worldbank.org/en/publication/global-economic-prospects",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "OECD",
@@ -52,7 +54,8 @@
    "access": "Free",
    "voices": null,
    "why": "The 'central bank of central banks' – often first to flag leverage, carry-trade and non-bank risks.",
-   "url": "https://www.bis.org"
+   "url": "https://www.bis.org",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Institute of International Finance (IIF)",
@@ -79,7 +82,8 @@
    "access": "Free",
    "voices": null,
    "why": "Tracks shadow banking / private credit growth across jurisdictions.",
-   "url": "https://www.fsb.org"
+   "url": "https://www.fsb.org",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "World Trade Organization (WTO)",
@@ -92,7 +96,8 @@
    "access": "Free",
    "voices": null,
    "why": "Official trade-volume forecasts; relevant in a tariff-heavy world.",
-   "url": "https://www.wto.org"
+   "url": "https://www.wto.org",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "UNCTAD",
@@ -105,7 +110,8 @@
    "access": "Free",
    "voices": null,
    "why": "Definitive FDI flows by country – useful for India/China/EM supply-chain shifts.",
-   "url": "https://unctad.org"
+   "url": "https://unctad.org",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "World Economic Forum",
@@ -145,7 +151,8 @@
    "access": "Free",
    "voices": null,
    "why": "Sets Canadian rates and mortgage costs; essential for anyone with CAD assets or a Canadian mortgage.",
-   "url": "https://www.bankofcanada.ca/publications/mpr/"
+   "url": "https://www.bankofcanada.ca/publications/mpr/",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Reserve Bank of India (RBI)",
@@ -171,7 +178,8 @@
    "access": "Free",
    "voices": null,
    "why": "Euro-area rates, bund yields and EUR; FSR is a strong read on European bank and sovereign risk.",
-   "url": "https://www.ecb.europa.eu"
+   "url": "https://www.ecb.europa.eu",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Federal Reserve regional banks (Atlanta, New York, Cleveland, St. Louis)",
@@ -184,7 +192,8 @@
    "access": "Free",
    "voices": null,
    "why": "Real-time nowcasts of US growth and inflation; FRED is the free data backbone for almost every chart you will see.",
-   "url": "https://fred.stlouisfed.org"
+   "url": "https://fred.stlouisfed.org",
+   "not_tracked": "Switched off: its feed is a blog of day-to-day research posts, not major reports."
   },
   {
    "institution": "Bank of England",
@@ -197,7 +206,8 @@
    "access": "Free",
    "voices": null,
    "why": "Gilts and sterling; FSR often leads on hedge-fund leverage and gilt-market plumbing.",
-   "url": "https://www.bankofengland.co.uk"
+   "url": "https://www.bankofengland.co.uk",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Bank of Japan",
@@ -210,7 +220,8 @@
    "access": "Free",
    "voices": null,
    "why": "JGB yields and the yen carry trade transmit directly into global asset prices.",
-   "url": "https://www.boj.or.jp/en/"
+   "url": "https://www.boj.or.jp/en/",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "People's Bank of China (PBoC)",
@@ -237,7 +248,8 @@
    "access": "Free",
    "voices": null,
    "why": "CHF is a safe-haven barometer; SNB FX interventions matter for global reserves.",
-   "url": "https://www.snb.ch"
+   "url": "https://www.snb.ch",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Reserve Bank of Australia",
@@ -250,7 +262,8 @@
    "access": "Free",
    "voices": null,
    "why": "Read-through for China demand and commodity-linked economies.",
-   "url": "https://www.rba.gov.au"
+   "url": "https://www.rba.gov.au",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Ministry of Finance, India (Dept. of Economic Affairs)",
@@ -304,7 +317,8 @@
    "access": "Free",
    "voices": null,
    "why": "Official arbiter of US recession start/end dates.",
-   "url": "https://www.nber.org"
+   "url": "https://www.nber.org",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Statistics Canada",
@@ -331,7 +345,8 @@
    "access": "Free",
    "voices": null,
    "why": "Independent check on federal deficit and debt projections.",
-   "url": "https://www.pbo-dpb.ca"
+   "url": "https://www.pbo-dpb.ca",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "C.D. Howe Institute",
@@ -344,7 +359,8 @@
    "access": "Free",
    "voices": null,
    "why": "Canada's closest equivalent to the NBER for recession dating, plus an expert shadow rate committee.",
-   "url": "https://www.cdhowe.org"
+   "url": "https://www.cdhowe.org",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Conference Board of Canada",
@@ -371,7 +387,8 @@
    "access": "Free",
    "voices": null,
    "why": "The bank regulator's view of mortgage, CRE and funding risks for Canadian banks.",
-   "url": "https://www.osfi-bsif.gc.ca"
+   "url": "https://www.osfi-bsif.gc.ca",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "SEBI",
@@ -384,7 +401,8 @@
    "access": "Free",
    "voices": null,
    "why": "Regulatory shifts (F&O rules, MF categories) move Indian market structure and flows.",
-   "url": "https://www.sebi.gov.in"
+   "url": "https://www.sebi.gov.in",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Ministry of Statistics (MoSPI), India",
@@ -467,7 +485,8 @@
    "access": "Free",
    "voices": "Frances Donald (chief economist)",
    "why": "Top-ranked Canadian economics team (Extel 2025); the default Canadian bank view.",
-   "url": "https://www.rbc.com/en/economics"
+   "url": "https://www.rbc.com/en/economics",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Kotak Institutional Equities",
@@ -548,7 +567,8 @@
    "access": "Free",
    "voices": "Beata Caranci (chief economist)",
    "why": "Strong on Canadian housing, households and long-term rate forecasts.",
-   "url": "https://economics.td.com"
+   "url": "https://economics.td.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "BMO Economics",
@@ -575,7 +595,8 @@
    "access": "Free",
    "voices": "Avery Shenfeld (chief economist); Benjamin Tal (deputy chief economist)",
    "why": "Tal is the most-quoted voice on Canadian housing and credit.",
-   "url": "https://thoughtleadership.cibc.com"
+   "url": "https://thoughtleadership.cibc.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Scotiabank Economics",
@@ -588,7 +609,8 @@
    "access": "Free",
    "voices": null,
    "why": "Canadian bank view with unusual Latin America depth.",
-   "url": "https://www.scotiabank.com"
+   "url": "https://www.scotiabank.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "SBI Research (State Bank of India)",
@@ -685,7 +707,8 @@
    "access": "Free",
    "voices": null,
    "why": "Free, high-quality euro-area macro coverage.",
-   "url": "https://economic-research.bnpparibas.com"
+   "url": "https://economic-research.bnpparibas.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "ING THINK",
@@ -698,7 +721,8 @@
    "access": "Free",
    "voices": null,
    "why": "Among the best fully-free FX and rates research from a major bank.",
-   "url": "https://think.ing.com"
+   "url": "https://think.ing.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "UBS Global Wealth Management – Chief Investment Office",
@@ -823,7 +847,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Coverage of frontier and EM markets few others match.",
-   "url": "https://www.sc.com"
+   "url": "https://www.sc.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Saxo Bank",
@@ -1085,7 +1110,8 @@
    "access": "Free",
    "voices": null,
    "why": "Europe's largest asset manager's view.",
-   "url": "https://research-center.amundi.com"
+   "url": "https://research-center.amundi.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Mercer",
@@ -1126,7 +1152,8 @@
    "access": "Free",
    "voices": null,
    "why": "Active-manager view on US growth equities.",
-   "url": "https://www.troweprice.com"
+   "url": "https://www.troweprice.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Invesco",
@@ -1195,7 +1222,8 @@
    "access": "Free",
    "voices": null,
    "why": "Thoughtful thematic and macro work.",
-   "url": "https://www.wellington.com"
+   "url": "https://www.wellington.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "SBI Funds Management (SBI Mutual Fund)",
@@ -1236,7 +1264,8 @@
    "access": "Free",
    "voices": null,
    "why": "Data-rich monthly chart pack on Indian valuations and cycles.",
-   "url": "https://www.dspim.com"
+   "url": "https://www.dspim.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Nippon India Mutual Fund",
@@ -1291,7 +1320,8 @@
    "access": "Free",
    "voices": null,
    "why": "Quant-oriented 5-year return expectations.",
-   "url": "https://www.robeco.com"
+   "url": "https://www.robeco.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "BNP Paribas Asset Management (incl. AXA IM since Jul 2025)",
@@ -1304,7 +1334,8 @@
    "access": "Free",
    "voices": null,
    "why": "5-, 10- and 20-year expected returns.",
-   "url": "https://www.bnpparibas-am.com"
+   "url": "https://www.bnpparibas-am.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Pictet Asset Management",
@@ -1397,7 +1428,8 @@
    "access": "Free",
    "voices": "Torsten Slok (chief economist)",
    "why": "One chart a day on the US economy and credit – free and very widely shared.",
-   "url": "https://www.apollo.com/insights-news/insights/daily-spark"
+   "url": "https://www.apollo.com/insights-news/insights/daily-spark",
+   "not_tracked": "Switched off: its public feed is a daily chart, not major reports."
   },
   {
    "institution": "KKR",
@@ -1423,7 +1455,8 @@
    "access": "Free",
    "voices": null,
    "why": "Quant/factor-based, evidence-heavy research.",
-   "url": "https://www.aqr.com"
+   "url": "https://www.aqr.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Research Affiliates",
@@ -1576,7 +1609,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Model-based forecasts used by corporates and governments.",
-   "url": "https://www.oxfordeconomics.com"
+   "url": "https://www.oxfordeconomics.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Gavekal Research",
@@ -1659,7 +1693,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Go-to source on IPO pipeline and performance.",
-   "url": "https://www.renaissancecapital.com"
+   "url": "https://www.renaissancecapital.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Alpine Macro",
@@ -1714,7 +1749,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Standard reference for Indian MF performance.",
-   "url": "https://www.valueresearchonline.com"
+   "url": "https://www.valueresearchonline.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "TS Lombard",
@@ -1937,7 +1973,8 @@
    "access": "Free",
    "voices": null,
    "why": "Free weekly scorecard of earnings season and forward P/E.",
-   "url": "https://insight.factset.com"
+   "url": "https://insight.factset.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "S&P Dow Jones Indices",
@@ -2061,7 +2098,8 @@
    "access": "Free",
    "voices": null,
    "why": "Authoritative US mutual fund and ETF statistics.",
-   "url": "https://www.ici.org"
+   "url": "https://www.ici.org",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "AAII Investor Sentiment Survey",
@@ -2144,7 +2182,8 @@
    "access": "Free",
    "voices": null,
    "why": "Private-market fundraising and performance; long-term productivity work.",
-   "url": "https://www.mckinsey.com"
+   "url": "https://www.mckinsey.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Bain & Company",
@@ -2171,7 +2210,8 @@
    "access": "Free",
    "voices": null,
    "why": "Tracks HNWI population and wealth; standard industry reference.",
-   "url": "https://www.capgemini.com/insights/research-library/world-wealth-report-2026/"
+   "url": "https://www.capgemini.com/insights/research-library/world-wealth-report-2026/",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "UBS – Global Wealth Report",
@@ -2268,7 +2308,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Benchmarks used by endowments and pensions.",
-   "url": "https://www.cambridgeassociates.com"
+   "url": "https://www.cambridgeassociates.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Hamilton Lane",
@@ -2295,7 +2336,8 @@
    "access": "Free",
    "voices": null,
    "why": "Ultra-high-net-worth trends and luxury property.",
-   "url": "https://www.knightfrank.com/wealthreport"
+   "url": "https://www.knightfrank.com/wealthreport",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Allianz Research",
@@ -2322,7 +2364,8 @@
    "access": "Free",
    "voices": null,
    "why": "Best source on insurance and nat-cat risk economics.",
-   "url": "https://www.swissre.com/institute"
+   "url": "https://www.swissre.com/institute",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "CPP Investments",
@@ -2349,7 +2392,8 @@
    "access": "Free",
    "voices": null,
    "why": "World's largest sovereign fund – a bellwether for long-term global allocation.",
-   "url": "https://www.nbim.no"
+   "url": "https://www.nbim.no",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "GIC (Singapore)",
@@ -2418,7 +2462,8 @@
    "access": "Free",
    "voices": null,
    "why": "Authoritative on central-bank, ETF and Indian/Chinese jewellery demand for gold.",
-   "url": "https://www.gold.org"
+   "url": "https://www.gold.org",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "US Energy Information Administration (EIA)",
@@ -2458,7 +2503,8 @@
    "access": "Free",
    "voices": null,
    "why": "Global food inflation gauge – relevant for India CPI.",
-   "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
+   "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "USDA",
@@ -2499,7 +2545,8 @@
    "access": "Free",
    "voices": null,
    "why": "Largest US exchange's institutional research.",
-   "url": "https://www.coinbase.com/institutional"
+   "url": "https://www.coinbase.com/institutional",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Galaxy Research",
@@ -2512,7 +2559,8 @@
    "access": "Free",
    "voices": null,
    "why": "In-depth crypto market structure research.",
-   "url": "https://www.galaxy.com/insights"
+   "url": "https://www.galaxy.com/insights",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Fidelity Digital Assets",
@@ -2525,7 +2573,8 @@
    "access": "Free",
    "voices": null,
    "why": "Institutional-grade bitcoin research.",
-   "url": "https://www.fidelitydigitalassets.com"
+   "url": "https://www.fidelitydigitalassets.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "Chainalysis",
@@ -2538,7 +2587,8 @@
    "access": "Free",
    "voices": null,
    "why": "Adoption by country (India ranks highly) and illicit-flow data.",
-   "url": "https://www.chainalysis.com"
+   "url": "https://www.chainalysis.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "ARK Invest",
@@ -2565,7 +2615,8 @@
    "access": "Free",
    "voices": null,
    "why": "Most-cited weekly crypto fund-flow data.",
-   "url": "https://coinshares.com"
+   "url": "https://coinshares.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "CBRE Research",
@@ -2592,7 +2643,8 @@
    "access": "Free",
    "voices": null,
    "why": "Commercial property investment and leasing trends.",
-   "url": "https://www.jll.com"
+   "url": "https://www.jll.com",
+   "not_tracked": "Switched off: the tracker now follows only the top (Core and Important) institutions from the US and India."
   },
   {
    "institution": "National Association of Realtors (NAR)",

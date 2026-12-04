@@ -26,12 +26,16 @@
 sources:
 
 # ---------- Central banks & official sector (RSS) ----------
+# SCOPE (4 Dec 2026): only Core/Important institutions from the US and India are followed, and only their
+# major reports (filters below). Other sources stay here switched off so they can be turned back on.
+
 - id: fed
   name: Federal Reserve – FOMC, minutes, Beige Book, FSR
   institution: US Federal Reserve Board
   type: rss
   urls: [https://www.federalreserve.gov/feeds/press_all.xml]
-  include: 'FOMC|Federal Open Market|minutes|Beige Book|Financial Stability Report|Monetary Policy Report|Senior Loan Officer|economic projections'
+  include: 'FOMC statement|Minutes of the Federal Open Market Committee|Summary of Economic Projections|Beige Book|Financial Stability Report|Monetary Policy Report|Senior Loan Officer|Supervision and Regulation Report|stress test'
+  exclude: 'discount rate|schedule'
   verified: 2026-12-04
 
 - id: nyfed-liberty-street
@@ -39,6 +43,7 @@ sources:
   institution: Federal Reserve regional banks (Atlanta, New York, Cleveland, St. Louis)
   type: rss
   urls: [https://libertystreeteconomics.newyorkfed.org/feed/]
+  enabled: false  # a blog of day-to-day research posts, not major reports
   verified: 2026-12-04
 
 - id: ecb-publications
@@ -46,6 +51,7 @@ sources:
   institution: European Central Bank (ECB)
   type: rss
   urls: [https://www.ecb.europa.eu/rss/pub.html, https://www.ecb.europa.eu/rss/blog.html]
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: ecb-policy
@@ -54,6 +60,7 @@ sources:
   type: rss
   urls: [https://www.ecb.europa.eu/rss/press.html]
   include: 'monetary policy decision|monetary policy statement|account of the monetary policy|macroeconomic projections|Financial Stability Review'
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: boe
@@ -61,6 +68,7 @@ sources:
   institution: Bank of England
   type: rss
   urls: [https://www.bankofengland.co.uk/rss/publications]
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: boj
@@ -70,6 +78,7 @@ sources:
   urls: [https://www.boj.or.jp/en/rss/whatsnew.xml]
   include: 'Outlook for Economic Activity|Tankan|Statement on Monetary Policy|Summary of Opinions|Minutes of the Monetary Policy|Financial System Report'
   note: The BoJ feed is mostly statistics, so it is filtered to policy publications.
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: bis
@@ -77,6 +86,7 @@ sources:
   institution: Bank for International Settlements (BIS)
   type: rss
   urls: [https://www.bis.org/doclist/bis_fsi_publs.rss]
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: fsb
@@ -84,6 +94,7 @@ sources:
   institution: Financial Stability Board (FSB)
   type: rss
   urls: [https://www.fsb.org/feed/]
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: rbi-publications
@@ -92,6 +103,8 @@ sources:
   type: rss
   urls: [https://www.rbi.org.in/Publication_rss.xml]
   note: Includes the Monetary Policy Report, Financial Stability Report and Bulletin. RBI's firewall blocks some of GitHub's server addresses, so expect occasional "not a readable feed" errors; the next run usually gets through.
+  include: 'Monetary Policy Report|Financial Stability Report|Bulletin|^Annual Report|Trend and Progress|State Finances|Currency and Finance|Survey of Professional Forecasters|Inflation Expectations Survey|Consumer Confidence Survey'
+  exclude: 'Ombudsman|Monetary and Credit Information Review'
   verified: 2026-12-04
 
 - id: rbi-policy
@@ -111,6 +124,7 @@ sources:
     - https://www.bankofcanada.ca/content_type/mpr/feed/
     - https://www.bankofcanada.ca/content_type/fsr/feed/
     - https://www.bankofcanada.ca/content_type/publications/feed/
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: boc-decisions
@@ -119,6 +133,7 @@ sources:
   type: rss
   urls: [https://www.bankofcanada.ca/content_type/press-releases/feed/]
   include: 'policy rate|interest rate|Monetary Policy Report|Financial Stability Report|Business Outlook Survey|Consumer Expectations'
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: rba
@@ -126,6 +141,7 @@ sources:
   institution: Reserve Bank of Australia
   type: rss
   urls: [https://www.rba.gov.au/rss/rss-cb-smp.xml, https://www.rba.gov.au/rss/rss-cb-fsr.xml]
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: cbo
@@ -143,6 +159,7 @@ sources:
   institution: US Energy Information Administration (EIA)
   type: rss
   urls: [https://www.eia.gov/rss/press_rss.xml]
+  include: 'Energy Outlook|forecast|expects'
   verified: 2026-12-04
 
 # ---------- Banks (RSS) ----------
@@ -151,6 +168,7 @@ sources:
   institution: RBC Economics & Thought Leadership
   type: rss
   urls: [https://www.rbc.com/en/economics/feed/]
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: ing-think
@@ -159,6 +177,7 @@ sources:
   type: rss
   urls: [https://think.ing.com/rss/]
   exclude: 'FX Daily|Rates Spark|Morning Bites|Key events|week ahead'
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 # ---------- Listing pages (page watcher) ----------
@@ -176,6 +195,7 @@ sources:
   type: page
   urls: [https://www.apollo.com/insights-news/insights/daily-spark]
   link_pattern: '^https://www\.apollo\.com/insights-news/insights/daily-spark/[^/?#]+/?$'
+  enabled: false  # a daily chart, not major reports
   verified: 2026-12-04
 
 - id: blackrock-bii
@@ -184,6 +204,7 @@ sources:
   type: page
   urls: [https://www.blackrock.com/corporate/insights/blackrock-investment-institute]
   link_pattern: '^https://www\.blackrock\.com/corporate/insights/blackrock-investment-institute/(outlook|bulletin/[^/?#]+|publications/[^?#]+)/?$'
+  include: 'outlook'
   verified: 2026-12-04
 
 - id: morgan-stanley
@@ -202,6 +223,7 @@ sources:
   type: page
   urls: [https://www.gold.org/goldhub/research]
   link_pattern: '^https://www\.gold\.org/goldhub/research/[^?#]+$'
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: td-economics
@@ -212,6 +234,7 @@ sources:
   link_pattern: '^https://economics\.td\.com/[a-z0-9]+(-[a-z0-9]+)+/?$'
   exclude: '/(about|contact|privacy|legal|disclaimer|subscribe|our-team|media)'
   note: TD reuses one URL per series (e.g. ca-employment); a new title such as "(December 2026)" counts as a new report.
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: sbi-research
@@ -240,6 +263,7 @@ sources:
   type: page
   urls: [https://www.bridgewater.com/research-and-insights]
   link_pattern: '^https://www\.bridgewater\.com/research-and-insights/[^/?#]+/?$'
+  exclude: 'speaks with|shares (his|our)|\bwith (co-)?cio\b|\balum\b|\bCIO \w+ \w+ (and|on)\b| on (how|investing|building|what)\b|/research-and-insights/[a-z]+(-[a-z]+)?$'
   verified: 2026-12-04
 
 - id: kkr
@@ -248,6 +272,7 @@ sources:
   type: page
   urls: [https://www.kkr.com/insights]
   link_pattern: '^https://www\.kkr\.com/insights/[^/?#]+/?$'
+  include: 'Macro Insights|Outlook|Playbook'
   verified: 2026-12-04
 
 - id: berkshire
@@ -269,6 +294,7 @@ sources:
     - https://www.imf.org/en/Publications/FM
   link_pattern: '(?i)^https://www\.imf\.org/en/publications/(weo|gfsr|fm)/issues/\d{4}/'
   note: imf.org now uses lower-case addresses, so the pattern ignores case.
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: false
 
 # ---------- Added 4 Dec 2026 after discovery from GitHub's servers ----------
@@ -280,6 +306,7 @@ sources:
   urls: [https://www.worldbank.org/en/research, https://www.worldbank.org/en/publication/global-economic-prospects]
   link_pattern: '^https://www\.worldbank\.org/en/publication/[^/?#]+/?$'
   exclude: '^(Selected Topics|Publications?|Overview)\s'
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: wto
@@ -288,6 +315,7 @@ sources:
   type: rss
   urls: [https://www.wto.org/library/rss/latest_news_e.xml]
   include: 'forecast|outlook|statistic|barometer|trade growth|monitoring report|tariff profiles|world trade report'
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: unctad
@@ -296,6 +324,7 @@ sources:
   type: page
   urls: [https://unctad.org/publications]
   link_pattern: '^https://unctad\.org/publication/[^/?#]+/?$'
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: us-treasury
@@ -303,8 +332,8 @@ sources:
   institution: US Treasury
   type: rss
   urls: [https://home.treasury.gov/index.xml]
-  include: 'refunding|borrowing estimate|TBAC|Borrowing Advisory|Monthly Treasury Statement|Treasury International Capital|debt limit|fiscal'
   note: Filtered – most Treasury releases are sanctions and readouts.
+  include: 'refunding|borrowing estimate|Borrowing Advisory|TBAC|debt limit'
   verified: 2026-12-04
 
 - id: pbo-canada
@@ -313,6 +342,7 @@ sources:
   type: rss
   urls: [https://www.pbo-dpb.ca/en/feed.xml]
   exclude: '^IR\d+'
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: cdhowe
@@ -320,6 +350,7 @@ sources:
   institution: C.D. Howe Institute
   type: rss
   urls: [https://cdhowe.org/publication/feed/]
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: osfi
@@ -328,6 +359,7 @@ sources:
   type: rss
   urls: [https://www.osfi-bsif.gc.ca/en/rss.xml]
   exclude: 'Pension Plans? for|Death Benefit|Account as at|InfoPensions|media availability|to speak|^Remarks'
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: sebi
@@ -337,6 +369,7 @@ sources:
   urls: [https://www.sebi.gov.in/sebirss.xml]
   include: 'study|report|bulletin|consultation paper|analysis|survey'
   note: Filtered – SEBI's feed is mostly enforcement orders.
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 # Banks
@@ -357,6 +390,7 @@ sources:
   urls: [https://thoughtleadership.cibc.com/]
   link_pattern: '^https://thoughtleadership\.cibc\.com/article/[^/?#]+/?$'
   title_clean: '^Read (the )?article:\s*'
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: standard-chartered
@@ -364,6 +398,7 @@ sources:
   institution: Standard Chartered
   type: rss
   urls: [https://www.sc.com/en/feed/]
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 # Asset managers & alternatives
@@ -375,6 +410,7 @@ sources:
   link_pattern: '^https://institutional\.fidelity\.com/advisors/insights/topics/[^/]+/[^/?#]+/?$'
   title_from: url  # each card's title and summary run together, so the address gives the cleaner title
   exclude: 'scams?\b'
+  include: 'outlook|aart|business cycle'
   verified: 2026-12-04
 
 - id: amundi
@@ -382,6 +418,7 @@ sources:
   institution: Amundi Investment Institute
   type: rss
   urls: [https://research-center.amundi.com/rss.xml]
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: bnpp-am
@@ -389,6 +426,7 @@ sources:
   institution: BNP Paribas Asset Management (incl. AXA IM since Jul 2025)
   type: rss
   urls: [https://www.bnpparibas-am.com/feed/]
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: robeco
@@ -397,6 +435,7 @@ sources:
   type: page
   urls: [https://www.robeco.com/en-int/insights]
   link_pattern: '^https://www\.robeco\.com/en-int/insights/\d{4}/\d{2}/[^/?#]+/?$'
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: dsp-mf
@@ -406,6 +445,7 @@ sources:
   urls: [https://www.dspim.com/]
   link_pattern: '^https://www\.dspim\.com/blog/[^/]+/[^/?#]+/?$'
   exclude: '/blog/(announcements|products)/'
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: aqr
@@ -414,6 +454,7 @@ sources:
   type: page
   urls: [https://www.aqr.com/Insights]
   link_pattern: '^https://www\.aqr\.com/Insights/(Research|Perspectives)/[^?#]+/[^/?#]+$'
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: nbim
@@ -424,6 +465,7 @@ sources:
   link_pattern: '^https://www\.nbim\.no/en/news-and-insights/[^?#]+/\d{4}/[^/?#]+/?$'
   exclude: 'propert|office|retail investment|logistics|dispos|acquir|settlement|class action|joint venture'
   note: Property deals and legal notices are filtered out.
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 # Independent research & data
@@ -432,6 +474,7 @@ sources:
   institution: Oxford Economics
   type: rss
   urls: [https://www.oxfordeconomics.com/feed/]
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: factset
@@ -439,6 +482,7 @@ sources:
   institution: FactSet
   type: rss
   urls: [https://insight.factset.com/rss.xml]
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: ici
@@ -448,6 +492,7 @@ sources:
   urls: [https://www.ici.org/rss.xml]
   include: 'flow|fact book|trends|money market|ETF|assets|research|report|survey'
   note: Filtered – ICI's feed also carries committee agendas and staff pages.
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: conference-board
@@ -457,6 +502,7 @@ sources:
   urls: [https://www.conference-board.org/]
   link_pattern: '^https://www\.conference-board\.org/publications/[^/?#]*-[^/?#]*-[^/?#]*-[^/?#]+/?$'
   exclude: '\bTool\b|tool-database|trackers?/?$'
+  include: 'Outlook|Forecast|Confidence|Leading Economic|US in Focus'
   verified: 2026-12-04
 
 - id: renaissance-ipo
@@ -465,6 +511,7 @@ sources:
   type: page
   urls: [https://www.renaissancecapital.com/IPO-Center/News]
   link_pattern: '^https://www\.renaissancecapital\.com/IPO-Center/News/\d+/[^/?#]+'
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: value-research
@@ -472,6 +519,7 @@ sources:
   institution: Value Research
   type: rss
   urls: [https://www.valueresearchonline.com/rss/]
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 # Wealth, consulting, private markets, insurance
@@ -482,6 +530,7 @@ sources:
   urls: [https://www.mckinsey.com/insights/rss]
   include: '\b(econom\w*|financ\w*|bank\w*|private markets?|capital markets?|invest\w*|asset management|wealth|productivity|trade|inflation)\b|Global Institute|mckinsey-global-institute'
   note: Filtered to economics and finance topics.
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: bain
@@ -500,6 +549,7 @@ sources:
   institution: Cambridge Associates
   type: rss
   urls: [https://www.cambridgeassociates.com/feed/]
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: thinking-ahead
@@ -519,6 +569,7 @@ sources:
   urls: [https://www.swissre.com/institute/research/]
   link_pattern: '^https://www\.swissre\.com/institute/research/[^/]+/[^?#]+'
   title_clean: '^Read More about:\s*'
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 # Commodities
@@ -528,6 +579,7 @@ sources:
   type: rss
   urls: [https://www.fao.org/feeds/fao-newsroom-rss]
   include: 'Food Price Index|Food Outlook|Crop Prospects|food prices|cereal'
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 # Crypto
@@ -537,6 +589,7 @@ sources:
   type: page
   urls: [https://www.coinbase.com/institutional/research-insights/research]
   link_pattern: '^https://www\.coinbase\.com/institutional/research-insights/research/[^?#]+/[^/?#]+$'
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: galaxy
@@ -546,6 +599,7 @@ sources:
   urls: [https://www.galaxy.com/insights/research/]
   link_pattern: '^https://www\.galaxy\.com/insights/research/[^/?#]+/?$'
   title_clean: '^Research\s*•\s*\w+ \d{1,2}, \d{4}\s*'
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: fidelity-digital-assets
@@ -553,6 +607,7 @@ sources:
   institution: Fidelity Digital Assets
   type: rss
   urls: [https://www.fidelitydigitalassets.com/rss.xml]
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: coinshares
@@ -563,6 +618,7 @@ sources:
   link_pattern: '^https://coinshares\.com/insights/research-data/[^/?#]+/?$'
   exclude: 'Equities update|Market update'
   title_clean: '\s+\d{1,2} \w{3} \d{4}\b.*$'
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: chainalysis
@@ -570,6 +626,7 @@ sources:
   institution: Chainalysis
   type: rss
   urls: [https://www.chainalysis.com/feed/]
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 # Real estate
@@ -580,6 +637,7 @@ sources:
   urls: [https://www.jll.com/en-us/insights]
   link_pattern: '^https://www\.jll\.com/en-us/insights/[^/?#]*-[^/?#]*-[^/?#]*-[^/?#]+/?$'
   title_from: url  # cards mix "Read the article" links with title-plus-summary links
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 # ---------- Second discovery pass, 4 Dec 2026 ----------
@@ -588,6 +646,7 @@ sources:
   institution: National Bureau of Economic Research (NBER)
   type: rss
   urls: [https://www.nber.org/rss/new.xml]
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: snb
@@ -596,6 +655,7 @@ sources:
   type: rss
   urls: [https://www.snb.ch/public/rss/en/mopo, https://www.snb.ch/public/rss/en/speeches]
   title_clean: '^\d{4}-\d{2}-\d{2} - '
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: scotiabank-economics
@@ -606,6 +666,7 @@ sources:
   link_pattern: '^https://www\.scotiabank\.com/ca/en/about/economics/economics-publications/post\.[^?#]+\.html$'
   exclude: 'daily-publications'
   note: Daily notes are left out; weekly and longer pieces are kept.
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: t-rowe-price
@@ -615,6 +676,7 @@ sources:
   urls: [https://www.troweprice.com/financial-intermediary/us/en/insights.html]
   link_pattern: '^https://www\.troweprice\.com/financial-intermediary/us/en/insights/articles/[^?#]+\.html$'
   title_from: url  # the link text is a teaser line, not the title
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: wellington
@@ -624,6 +686,7 @@ sources:
   urls: [https://www.wellington.com/en/insights]
   link_pattern: '^https://www\.wellington\.com/en/insights/[^/?#]*-[^/?#]*-[^/?#]+/?$'
   exclude: '/insights/(washington-and-the-world|markets-and-outlooks)/?$'
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: jpm-global-research
@@ -633,6 +696,7 @@ sources:
   urls: [https://www.jpmorgan.com/insights/global-research, https://www.jpmorgan.com/insights/global-research/economy]
   link_pattern: '^https://www\.jpmorgan\.com/insights/global-research/[^/?#]+/[^/?#]+$'
   note: Only the public articles; client research is not visible.
+  include: 'outlook'
   verified: 2026-12-04
 
 - id: pimco
@@ -649,6 +713,7 @@ sources:
   type: page
   urls: [https://www.capgemini.com/insights/research-institute/]
   link_pattern: '^https://www\.capgemini\.com/insights/research-library/[^/?#]+/?$'
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: bnp-paribas-research
@@ -662,6 +727,7 @@ sources:
     - https://economic-research.bnpparibas.com/RSS/en-US/Eco-Emerging
     - https://economic-research.bnpparibas.com/RSS/en-US/Eco-Perspectives
     - https://economic-research.bnpparibas.com/RSS/en-US/Scenario-and-forecasts
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04
 
 - id: knight-frank
@@ -670,4 +736,5 @@ sources:
   type: page
   urls: [https://www.knightfrank.com/research]
   link_pattern: '^https://www\.knightfrank\.com(:443)?/research/(reports/[^/]+/[^/?#]+|article/\d{4}/\d{1,2}/[^/?#]+)/?$'
+  enabled: false  # outside scope: only Core/Important institutions from the US and India are followed
   verified: 2026-12-04

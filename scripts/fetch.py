@@ -241,6 +241,16 @@ def apply_filters(items: list[dict], include: str | None, exclude: str | None) -
     return out
 
 
+def in_scope(reports: list[dict], sources: list[dict]) -> list[dict]:
+    """Keep only reports from sources that are switched on, and only those the source's current
+    include/exclude filter would still keep. Tightening a filter or switching a source off thus
+    also clears what it collected earlier (the history stays in git)."""
+    by_id = {s["id"]: s for s in sources}
+    return [r for r in reports
+            if r["source"] in by_id and apply_filters([r], by_id[r["source"]].get("include"),
+                                                      by_id[r["source"]].get("exclude"))]
+
+
 def item_id(url: str, title: str) -> str:
     key = f"{url}|{clean_text(title).lower()}"
     return hashlib.sha1(key.encode("utf-8")).hexdigest()[:16]
@@ -519,6 +529,11 @@ def run(only: Iterable[str] | None = None, dry_run: bool = False, http: Http | N
     for sid, n in new_counts.items():
         prev[sid]["new_items"] = n
     total_new = sum(new_counts.values())
+    if not only:  # a test run of a few sources must not drop everyone else's reports
+        before = len(merged)
+        merged = in_scope(merged, sources)
+        if before != len(merged):
+            log(f"Removed {before - len(merged)} report(s) from switched-off sources or no longer matching a filter.")
     log(f"\n{total_new} new report(s); {len(merged)} kept in total.")
     if dry_run:
         log("Dry run: nothing written.")

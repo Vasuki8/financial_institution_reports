@@ -1,6 +1,6 @@
 # Finance Research Tracker
 
-A small website, hosted free on GitHub Pages, that lists **new reports from central banks, banks and fund houses** and links to them at the original publisher. A scheduled GitHub Action checks each source every 4 hours, adds anything new, and redeploys the site.
+A small website, hosted free on GitHub Pages, that lists **major new reports from the top US and Indian institutions** and links to them at the original publisher. A scheduled GitHub Action checks each source every 4 hours, adds anything new, and redeploys the site.
 
 What you get:
 
@@ -92,26 +92,26 @@ To stop checking a source without deleting it, add `enabled: false` to it.
 
 ## Sources included
 
-70 sources are checked, covering **67 of the 193 institutions** in the Directory (central banks, the IMF, World Bank, BIS, banks' economics teams, fund houses, rating-adjacent research, consultancies, crypto and real-estate research). The full list, with each source's filter and notes, is in [`config/sources.yaml`](config/sources.yaml); the Source health page shows how each one did on the last run.
+**Scope:** only the top institutions (the Directory's *Core* and *Important* tiers) from the **US and India**, and only their major reports – policy statements and minutes, flagship outlooks, stability and policy reports, investor letters – not daily notes, blogs, podcasts or press releases.
 
-The other **126 institutions can't be tracked automatically**, and each Directory card says why:
+16 sources are on, covering 15 institutions:
 
-| Reason | Institutions |
+| Institution | What's kept |
 |---|---|
-| Research is for paying subscribers or clients only | 32 |
-| No feed, and the report list is loaded by scripts or behind a search | 44 |
-| The site's robots.txt asks automated tools to stay out (the tracker obeys it) | 21 |
-| The site refuses, errors on, or doesn't answer requests from GitHub's servers | 14 |
-| The site sends automated readers an almost empty page (script-only or bot check) | 4 |
-| Specific cases described on the card (stale or podcast-only feed, topic hubs only, a bot-check page, etc.) | 11 |
+| US Federal Reserve | FOMC statements and minutes, projections, Beige Book, Financial Stability and Monetary Policy Reports, Senior Loan Officer survey, stress tests |
+| Reserve Bank of India | Monetary policy statements and minutes, Monetary Policy Report, Financial Stability Report, Bulletin, Annual Report, Trend and Progress, State Finances, forecaster and household surveys |
+| US Treasury | Quarterly refunding, borrowing estimates, TBAC, debt limit |
+| US EIA | Short-Term and Annual Energy Outlooks |
+| Oaktree (Howard Marks memos), Berkshire Hathaway letters, GMO, Bridgewater, PIMCO, Citi GPS | Their research pieces (Bridgewater podcasts and interviews filtered out) |
+| BlackRock, J.P. Morgan, KKR, Fidelity, The Conference Board | Outlooks and forecasts only |
 
-Five sources are kept in the config but switched off (`enabled: false`), with the reason next to each: CBO (robots.txt), Morgan Stanley (times out), SBI Research (placeholder page), Bain (script-built list) and the Thinking Ahead Institute (topic hubs, not papers).
+Every other source is still in `config/sources.yaml`, switched off (`enabled: false`) with the reason beside it, so it can be turned back on by deleting that line. Switching a source off, or tightening its filter, also removes what it collected earlier from the site on the next run (the history stays in git).
 
-Things to know about particular sources:
-- **RBI** – its firewall blocks some of GitHub's server addresses, so the publications feed works on some runs and not others.
-- **Filtered feeds** (ECB policy, RBI policy, WTO, US Treasury, SEBI, ICI) keep only certain kinds of item. A run where none of the latest items match still counts as working.
-- **Listing pages** only show what the publisher puts in the page's HTML; some (GMO, PIMCO, Knight Frank) show just a few featured items.
-- Some publishers' card links don't carry a clean title, so for Fidelity, JLL and T. Rowe Price the title is built from the report's web address (e.g. "Four ways growing dividends can add value for investors").
+Things to know:
+- **India coverage is thin.** Of India's top institutions only the RBI can be tracked: SBI Research sends a placeholder page, the Finance Ministry and HDFC AMC ask bots to stay out (robots.txt), ICICI Prudential blocks GitHub's servers, Kotak Institutional Equities and Morgan Stanley India are client-only, and Motilal Oswal, Crisil, Kotak AMC and AMFI build their report lists with scripts. Each Directory card says why.
+- **RBI** – its firewall blocks some of GitHub's server addresses, so it works on some runs and not others.
+- **Filtered feeds** keep only certain kinds of item. A run where none of the latest items match still counts as working.
+- **IMF and World Bank** are listed as *Global* in the Directory, so they're outside the US/India scope even though they're based in Washington. Turning them back on is one line each.
 
 ## Settings you might change
 
