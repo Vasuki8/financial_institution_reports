@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T21:22:25+00:00",
+ "generated": "2026-12-04T21:27:03+00:00",
  "sources": {
   "fed": {
    "name": "Federal Reserve – FOMC, minutes, Beige Book, FSR",
@@ -3366,6 +3366,366 @@
    "source": "berkshire",
    "published": null,
    "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "0e31b6f30ffb7481",
+   "title": "World Economic Outlook Update, July 2026: Global Economy in Crosscurrents of War and Technology",
+   "url": "https://www.imf.org/en/publications/weo/issues/2026/07/08/world-economic-outlook-update-july-2026",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d26d212164da1d5b",
+   "title": "World Economic Outlook, April 2026: Global Economy in the Shadow of War",
+   "url": "https://www.imf.org/en/publications/weo/issues/2026/04/14/world-economic-outlook-april-2026",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "014366c6432e7f9e",
+   "title": "World Economic Outlook Update, January 2026: Global Economy: Steady amid Divergent Forces",
+   "url": "https://www.imf.org/en/publications/weo/issues/2026/01/19/world-economic-outlook-update-january-2026",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e36ed0c5ef8f2129",
+   "title": "World Economic Outlook, October 2025: Global Economy in Flux, Prospects Remain Dim",
+   "url": "https://www.imf.org/en/publications/weo/issues/2025/10/14/world-economic-outlook-october-2025",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "1c83d7efddb053c4",
+   "title": "World Economic Outlook Update, July 2025: Global Economy: Tenuous Resilience amid Persistent Uncertainty",
+   "url": "https://www.imf.org/en/publications/weo/issues/2025/07/29/world-economic-outlook-update-july-2025",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "86de90b06e00e5d8",
+   "title": "World Economic Outlook, April 2025: A Critical Juncture amid Policy Shifts",
+   "url": "https://www.imf.org/en/publications/weo/issues/2025/04/22/world-economic-outlook-april-2025",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "837dba4e8cf94e02",
+   "title": "World Economic Outlook Update, January 2025: Global Growth: Divergent and Uncertain",
+   "url": "https://www.imf.org/en/publications/weo/issues/2025/01/17/world-economic-outlook-update-january-2025",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "184c7fe982dec893",
+   "title": "World Economic Outlook, October 2024: Policy Pivot, Rising Threats",
+   "url": "https://www.imf.org/en/publications/weo/issues/2024/10/22/world-economic-outlook-october-2024",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "7e1adc9bffd1e8a8",
+   "title": "World Economic Outlook Update, July 2024: The Global Economy in a Sticky Spot",
+   "url": "https://www.imf.org/en/publications/weo/issues/2024/07/16/world-economic-outlook-update-july-2024",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "aa182cd9836fff57",
+   "title": "World Economic Outlook, April 2024: Steady but Slow: Resilience amid Divergence",
+   "url": "https://www.imf.org/en/publications/weo/issues/2024/04/16/world-economic-outlook-april-2024",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "0237cb014eb997ef",
+   "title": "World Economic Outlook Update, January 2024: Moderating Inflation and Steady Growth Open Path to Soft Landing",
+   "url": "https://www.imf.org/en/publications/weo/issues/2024/01/30/world-economic-outlook-update-january-2024",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a1a3e15d3c8a64f4",
+   "title": "World Economic Outlook, October 2023: Navigating Global Divergences",
+   "url": "https://www.imf.org/en/publications/weo/issues/2023/10/10/world-economic-outlook-october-2023",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4fc4aeb857d6461c",
+   "title": "World Economic Outlook Update, July 2023: Near-Term Resilience, Persistent Challenges",
+   "url": "https://www.imf.org/en/publications/weo/issues/2023/07/10/world-economic-outlook-update-july-2023",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "8a7e7954e09f1d09",
+   "title": "World Economic Outlook, April 2023: A Rocky Recovery",
+   "url": "https://www.imf.org/en/publications/weo/issues/2023/04/11/world-economic-outlook-april-2023",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "7565197ae4086c35",
+   "title": "Inflation Peaking amid Low Growth",
+   "url": "https://www.imf.org/en/publications/weo/issues/2023/01/31/world-economic-outlook-update-january-2023",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "6cc29160543543f7",
+   "title": "World Economic Outlook, October 2022: Countering the Cost-of-Living Crisis",
+   "url": "https://www.imf.org/en/publications/weo/issues/2022/10/11/world-economic-outlook-october-2022",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "84b86950ad150724",
+   "title": "World Economic Outlook Update, July 2022: Gloomy and More Uncertain",
+   "url": "https://www.imf.org/en/publications/weo/issues/2022/07/26/world-economic-outlook-update-july-2022",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "25db553f76f075f0",
+   "title": "World Economic Outlook Update, January 2022: Rising Caseloads, A Disrupted Recovery, and Higher Inflation",
+   "url": "https://www.imf.org/en/publications/weo/issues/2022/01/25/world-economic-outlook-update-january-2022",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ea68136deaaf521f",
+   "title": "World Economic Outlook Update, July 2021: Fault Lines Widen in the Global Recovery",
+   "url": "https://www.imf.org/en/publications/weo/issues/2021/07/27/world-economic-outlook-update-july-2021",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "347a2c4fcf0c1d8f",
+   "title": "World Economic Outlook, April 2021: Managing Divergent Recoveries",
+   "url": "https://www.imf.org/en/publications/weo/issues/2021/04/06/world-economic-outlook-april-2021-50308",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "34ba85b6232cd492",
+   "title": "World Economic Outlook Update, January 2021: Policy Support and Vaccines Expected to Lift Activity",
+   "url": "https://www.imf.org/en/publications/weo/issues/2021/01/26/2021-world-economic-outlook-update",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c979356cc1d203f9",
+   "title": "World Economic Outlook, October 2020: A Long and Difficult Ascent",
+   "url": "https://www.imf.org/en/publications/weo/issues/2020/09/30/world-economic-outlook-october-2020",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "fd6497855b980a88",
+   "title": "World Economic Outlook Update, June 2020: A Crisis Like No Other, An Uncertain Recovery",
+   "url": "https://www.imf.org/en/publications/weo/issues/2020/06/24/weoupdatejune2020",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "9afaf46de00707ba",
+   "title": "World Economic Outlook, April 2020: The Great Lockdown",
+   "url": "https://www.imf.org/en/publications/weo/issues/2020/04/14/weo-april-2020",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "828bd70b912880bd",
+   "title": "World Economic Outlook, April 2020: The Great Lockdown",
+   "url": "https://www.imf.org/en/publications/weo/issues/2020/04/14/world-economic-outlook-april-2020-the-great-lockdown-49306",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "344c1f06cdfde355",
+   "title": "World Economic Outlook Update, January 2020: Tentative Stabilization, Sluggish Recovery?",
+   "url": "https://www.imf.org/en/publications/weo/issues/2020/01/20/weo-update-january2020",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "2c3798fc41aeee76",
+   "title": "World Economic Outlook, October 2019: Global Manufacturing Downturn, Rising Trade Barriers",
+   "url": "https://www.imf.org/en/publications/weo/issues/2019/10/21/world-economic-outlook-october-2019-global-manufacturing-downturn-rising-trade-barriers-48513",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "2a895c7c6675e4c8",
+   "title": "World Economic Outlook, April 2018 : Cyclical Upswing, Structural Change",
+   "url": "https://www.imf.org/en/publications/weo/issues/2019/08/31/world-economic-outlook-april-2018-cyclical-upswing-structural-change-45570",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "934766d564706340",
+   "title": "World Economic Outlook, October 2017 : Seeking Sustainable Growth: Short-Term Recovery, Long-Term Challenges",
+   "url": "https://www.imf.org/en/publications/weo/issues/2019/08/31/world-economic-outlook-october-2017-seeking-sustainable-growth-short-term-recovery-long-term-45123",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ccf7ffb959c0356a",
+   "title": "World Economic Outlook, April 2017 : Gaining Momentum?",
+   "url": "https://www.imf.org/en/publications/weo/issues/2019/08/30/world-economic-outlook-april-2017-gaining-momentum-44510",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "f0d9e5114a23c9d0",
+   "title": "World Economic Outlook, April 2019 : Growth Slowdown, Precarious Recovery",
+   "url": "https://www.imf.org/en/publications/weo/issues/2019/08/30/world-economic-outlook-april-2019-growth-slowdown-precarious-recovery-46575",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "bf3365f9a00248a1",
+   "title": "World Economic Outlook, October 2018: Challenges to Steady Growth",
+   "url": "https://www.imf.org/en/publications/weo/issues/2019/08/30/world-economic-outlook-october-2018-challenges-to-steady-growth-46081",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "42d7316c064f0c30",
+   "title": "World Economic Outlook Update, July 2019: Still Sluggish Global Growth",
+   "url": "https://www.imf.org/en/publications/weo/issues/2019/07/18/weoupdatejuly2019",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "5809ed9f78d48a92",
+   "title": "World Economic Outlook, April 2019: Growth Slowdown, Precarious Recovery",
+   "url": "https://www.imf.org/en/publications/weo/issues/2019/03/28/world-economic-outlook-april-2019",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ee01f464eb854f91",
+   "title": "IMF World Economic Outlook (WEO)-- April 2004",
+   "url": "https://www.imf.org/en/publications/weo/issues/2016/12/31/advancing-structural-reforms",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "b99245b86cae5ab5",
+   "title": "IMF World Economic Outlook (WEO) Update: An Uneven Global Recovery Continues",
+   "url": "https://www.imf.org/en/publications/weo/issues/2016/12/31/an-uneven-global-recovery-continues",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "207ba00f7b9ffa14",
+   "title": "IMF World Economic Outlook (WEO) Update -- An update of the key WEO projections, January 2008",
+   "url": "https://www.imf.org/en/publications/weo/issues/2016/12/31/an-update-of-the-key-weo-projections",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4643568e8a4ee411",
+   "title": "IMF World Economic Outlook (WEO) Update -- An update of the key WEO projections, July 2007",
+   "url": "https://www.imf.org/en/publications/weo/issues/2016/12/31/an-update-of-the-key-weo-projections1",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e9574786389f9334",
+   "title": "IMF World Economic Outlook (WEO), Asset Prices and the Business Cycle, May 2000 — Contents",
+   "url": "https://www.imf.org/en/publications/weo/issues/2016/12/31/asset-prices-and-the-business-cycle",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e186b072a13aa8ef",
+   "title": "IMF World Economic Outlook (WEO) Update -- Contractionary Forces Receding But Weak Recovery Ahead, July 2009",
+   "url": "https://www.imf.org/en/publications/weo/issues/2016/12/31/contractionary-forces-receding-but-weak-recovery-ahead",
+   "source": "imf",
+   "published": null,
+   "first_seen": "2026-12-04T21:27:03+00:00",
    "baseline": true
   }
  ]
