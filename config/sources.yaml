@@ -581,3 +581,86 @@ sources:
   link_pattern: '^https://www\.jll\.com/en-us/insights/[^/?#]*-[^/?#]*-[^/?#]*-[^/?#]+/?$'
   title_from: url  # cards mix "Read the article" links with title-plus-summary links
   verified: 2026-12-04
+
+# ---------- Second discovery pass, 4 Dec 2026 ----------
+- id: nber
+  name: NBER – new working papers
+  institution: National Bureau of Economic Research (NBER)
+  type: rss
+  urls: [https://back.nber.org/rss/new.xml]
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: snb-bulletin
+  name: SNB – Quarterly Bulletin
+  institution: Swiss National Bank
+  type: rss
+  urls: [https://www.snb.ch/public/rss/en/quartbul]
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: scotiabank-economics
+  name: Scotiabank Economics – publications
+  institution: Scotiabank Economics
+  type: page
+  urls: [https://www.scotiabank.com/ca/en/about/economics/economics-publications.html]
+  link_pattern: '^https://www\.scotiabank\.com/ca/en/about/economics/economics-publications/post\.[^?#]+\.html$'
+  exclude: 'daily-publications'
+  note: Daily notes are left out; weekly and longer pieces are kept.
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: t-rowe-price
+  name: T. Rowe Price – insights
+  institution: T. Rowe Price
+  type: page
+  urls: [https://www.troweprice.com/financial-intermediary/us/en/insights.html]
+  link_pattern: '^https://www\.troweprice\.com/financial-intermediary/us/en/insights/articles/[^?#]+\.html$'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: wellington
+  name: Wellington Management – insights
+  institution: Wellington Management
+  type: page
+  urls: [https://www.wellington.com/en/insights]
+  link_pattern: '^https://www\.wellington\.com/en/insights/[^/?#]+/?$'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: jpm-global-research
+  name: J.P. Morgan Global Research – public insights
+  institution: J.P. Morgan Global Research
+  type: page
+  urls: [https://www.jpmorgan.com/insights/global-research, https://www.jpmorgan.com/insights/global-research/economy]
+  link_pattern: '^https://www\.jpmorgan\.com/insights/global-research/[^/?#]+/[^/?#]+$'
+  note: Only the public articles; client research is not visible.
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: pimco
+  name: PIMCO – insights
+  institution: PIMCO
+  type: page
+  urls: [https://www.pimco.com/us/en/insights]
+  link_pattern: '^https://www\.pimco\.com/us/en/insights/[^/?#]+/?$'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: schroders
+  name: Schroders – institutional insights
+  institution: Schroders
+  type: page
+  urls: [https://www.schroders.com/en-us/us/institutional/insights/]
+  link_pattern: '^https://www\.schroders\.com/en-us/us/institutional/insights/[^/?#]+/?$'
+  enabled: false  # TRIAL
+  verified: 2026-12-04
+
+- id: capgemini-research
+  name: Capgemini Research Institute – research library
+  institution: Capgemini Research Institute
+  type: page
+  urls: [https://www.capgemini.com/insights/research-institute/]
+  link_pattern: '^https://www\.capgemini\.com/insights/research-library/[^/?#]+/?$'
+  enabled: false  # TRIAL
+  verified: 2026-12-04

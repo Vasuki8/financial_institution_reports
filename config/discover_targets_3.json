@@ -1,0 +1,23 @@
+[
+ {
+  "institution": "Swiss National Bank",
+  "urls": [
+   "https://www.snb.ch/public/rss/en/pressrel",
+   "https://www.snb.ch/public/rss/en/pressreleases",
+   "https://www.snb.ch/public/rss/en/mopo",
+   "https://www.snb.ch/public/rss/en/speeches",
+   "https://www.snb.ch/public/rss/en/workingpapers",
+   "https://www.snb.ch/public/rss/en/econstud",
+   "https://www.snb.ch/public/rss/en/finstab"
+  ]
+ },
+ {
+  "institution": "BNP Paribas Economic Research",
+  "urls": [
+   "https://economic-research.bnpparibas.com/RSS/en-US/Scenario-and-forecasts",
+   "https://economic-research.bnpparibas.com/RSS/en-US/EcoWeek",
+   "https://economic-research.bnpparibas.com/RSS/en-US/EcoFlash",
+   "https://economic-research.bnpparibas.com/RSS/en-US/EcoInsight"
+  ]
+ }
+]
