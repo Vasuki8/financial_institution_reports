@@ -663,3 +663,11 @@ sources:
     - https://economic-research.bnpparibas.com/RSS/en-US/Eco-Perspectives
     - https://economic-research.bnpparibas.com/RSS/en-US/Scenario-and-forecasts
   verified: 2026-12-04
+
+- id: knight-frank
+  name: Knight Frank – research reports
+  institution: Knight Frank
+  type: page
+  urls: [https://www.knightfrank.com/research]
+  link_pattern: '^https://www\.knightfrank\.com(:443)?/research/(reports/[^/]+/[^/?#]+|article/\d{4}/\d{1,2}/[^/?#]+)/?$'
+  verified: 2026-12-04
