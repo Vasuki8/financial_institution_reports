@@ -329,7 +329,7 @@ sources:
   institution: OSFI (Canada)
   type: rss
   urls: [https://www.osfi-bsif.gc.ca/en/rss.xml]
-  exclude: 'Pension Plans? for|media availability|to speak'
+  exclude: 'Pension Plans? for|Death Benefit|Account as at|InfoPensions|media availability|to speak|^Remarks'
   enabled: false  # TRIAL
   verified: 2026-12-04
 
@@ -350,7 +350,8 @@ sources:
   type: page
   urls: [https://www.citigroup.com/global/insights]
   link_pattern: '^https://www\.citigroup\.com/global/insights/[^/?#]+/?$'
-  exclude: '/insights/(citigps|global-markets-and-economy|technology-and-innovation|sustainability|consumer|policy)/?$'
+  exclude: '/insights/(citigps|citi-institute|global-markets-and-economy|technology-and-innovation|sustainability|consumer|policy)/?$|^Subscribe'
+  title_clean: '^(Technology & Innovation|Global Markets and Economy|Sustainability|Consumer|Policy & Regulation|Financial Services|Geopolitics)\s+'
   enabled: false  # TRIAL
   verified: 2026-12-04
 
@@ -360,6 +361,7 @@ sources:
   type: page
   urls: [https://thoughtleadership.cibc.com/]
   link_pattern: '^https://thoughtleadership\.cibc\.com/article/[^/?#]+/?$'
+  title_clean: '^Read (the )?article:\s*'
   enabled: false  # TRIAL
   verified: 2026-12-04
 
@@ -411,7 +413,7 @@ sources:
   institution: DSP Mutual Fund
   type: page
   urls: [https://www.dspim.com/]
-  link_pattern: '^https://www\.dspim\.com/(insights-and-downloads/literature-and-insights/market-insights|blog/[^/]+)/[^/?#]+/?$'
+  link_pattern: '^https://www\.dspim\.com/blog/[^/]+/[^/?#]+/?$'
   enabled: false  # TRIAL
   verified: 2026-12-04
 
@@ -430,6 +432,8 @@ sources:
   type: page
   urls: [https://www.nbim.no/en/news-and-insights/]
   link_pattern: '^https://www\.nbim\.no/en/news-and-insights/[^?#]+/\d{4}/[^/?#]+/?$'
+  exclude: 'propert|office|retail investment|logistics|dispos|acquir|settlement|class action|joint venture'
+  note: Property deals and legal notices are filtered out.
   enabled: false  # TRIAL
   verified: 2026-12-04
 
@@ -465,7 +469,7 @@ sources:
   institution: The Conference Board
   type: page
   urls: [https://www.conference-board.org/]
-  link_pattern: '^https://www\.conference-board\.org/publications/[^/?#]+/?$'
+  link_pattern: '^https://www\.conference-board\.org/publications/[^/?#]*-[^/?#]*-[^/?#]*-[^/?#]+/?$'
   enabled: false  # TRIAL
   verified: 2026-12-04
 
@@ -492,7 +496,7 @@ sources:
   institution: McKinsey & Company / McKinsey Global Institute
   type: rss
   urls: [https://www.mckinsey.com/insights/rss]
-  include: 'econom|financ|bank|private market|capital|invest|asset|wealth|productivity|trade|Global Institute|inflation|market'
+  include: '\b(econom\w*|financ\w*|bank\w*|private markets?|capital markets?|invest\w*|asset management|wealth|productivity|trade|inflation)\b|Global Institute|mckinsey-global-institute'
   note: Filtered to economics and finance topics.
   enabled: false  # TRIAL
   verified: 2026-12-04
@@ -502,8 +506,8 @@ sources:
   institution: Bain & Company
   type: page
   urls: [https://www.bain.com/insights/]
-  link_pattern: '^https://www\.bain\.com/insights/[^/?#]+/?$'
-  exclude: '/insights/(topics|series)/'
+  link_pattern: '^https://www\.bain\.com/insights/[^/?#]*-[^/?#]*-[^/?#]*-[^/?#]+/?$'
+  exclude: '/insights/(topics|series)/|consulting-services-insights'
   enabled: false  # TRIAL
   verified: 2026-12-04
 
@@ -578,6 +582,7 @@ sources:
   type: page
   urls: [https://coinshares.com/research]
   link_pattern: '^https://coinshares\.com/insights/research-data/[^/?#]+/?$'
+  exclude: 'Equities update|Market update'
   enabled: false  # TRIAL
   verified: 2026-12-04
 
@@ -595,6 +600,7 @@ sources:
   institution: JLL Research
   type: page
   urls: [https://www.jll.com/en-us/insights]
-  link_pattern: '^https://www\.jll\.com/en-us/insights/[^/?#]+/?$'
+  link_pattern: '^https://www\.jll\.com/en-us/insights/[^/?#]*-[^/?#]*-[^/?#]*-[^/?#]+/?$'
+  title_clean: '\s*arrow_forward$'
   enabled: false  # TRIAL
   verified: 2026-12-04

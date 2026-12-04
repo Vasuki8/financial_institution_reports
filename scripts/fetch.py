@@ -158,6 +158,18 @@ def parse_rss(content: bytes, base_url: str) -> list[dict]:
     return items
 
 
+GENERIC_LINK_TEXT = re.compile(
+    r"^(read( more| the report| the article| article| now| full report)?|learn more|view( all| more| report| details)?|"
+    r"download( the)?( report| pdf)?|more|details|click here|explore|see more|full report|report)\W*$", re.I)
+
+
+def title_from_url(url: str) -> str:
+    slug = [s for s in urlparse(url).path.split("/") if s][-1] if urlparse(url).path.strip("/") else url
+    slug = re.sub(r"\.(html?|aspx?|php|pdf)$", "", slug)
+    words = re.sub(r"[-_]+", " ", slug).strip()
+    return words[:1].upper() + words[1:]
+
+
 def parse_page(content: bytes, base_url: str, link_pattern: str, title_template: str | None = None) -> list[dict]:
     soup = BeautifulSoup(content, "html.parser")
     pat = re.compile(link_pattern)
@@ -179,6 +191,8 @@ def parse_page(content: bytes, base_url: str, link_pattern: str, title_template:
     items = []
     for url in order:
         text = best[url][:MAX_TITLE_LEN]
+        if GENERIC_LINK_TEXT.match(text) and not title_template:
+            text = title_from_url(url)  # "Read the report" says nothing; the address usually does
         title = title_template.format(text=text) if title_template else text
         if len(clean_text(text)) < (1 if title_template else MIN_TITLE_LEN):
             continue

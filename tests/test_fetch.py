@@ -279,3 +279,9 @@ def test_title_clean():
            "title_clean": r"^Research • \w+ \d{1,2}, \d{4}"}
     res = fetch.check_source(src, FakeHttp({"https://g.example/": page}))
     assert res.items[0]["title"] == "Charts of the Week"
+
+
+def test_generic_link_text_uses_url():
+    page = b'<a href="/article/canadian-housing-anatomy-of-a-correction/">Read the report</a>'
+    items = fetch.parse_page(page, "https://c.example/", r"/article/")
+    assert items[0]["title"] == "Canadian housing anatomy of a correction"
