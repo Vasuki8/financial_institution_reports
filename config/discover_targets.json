@@ -1,0 +1,921 @@
+[
+ {
+  "institution": "World Bank",
+  "urls": [
+   "https://www.worldbank.org/en/publication/global-economic-prospects",
+   "https://blogs.worldbank.org/en/rss",
+   "https://www.worldbank.org/en/research"
+  ]
+ },
+ {
+  "institution": "OECD",
+  "urls": [
+   "https://www.oecd.org",
+   "https://www.oecd.org/en/publications.html",
+   "https://www.oecd.org/en/about/newsroom.html"
+  ]
+ },
+ {
+  "institution": "Institute of International Finance (IIF)",
+  "urls": [
+   "https://www.iif.com",
+   "https://www.iif.com/Research"
+  ]
+ },
+ {
+  "institution": "World Trade Organization (WTO)",
+  "urls": [
+   "https://www.wto.org",
+   "https://www.wto.org/library/rss/latest_news_e.xml",
+   "https://www.wto.org/english/news_e/news_e.htm"
+  ]
+ },
+ {
+  "institution": "UNCTAD",
+  "urls": [
+   "https://unctad.org",
+   "https://unctad.org/publications",
+   "https://unctad.org/rss.xml"
+  ]
+ },
+ {
+  "institution": "World Economic Forum",
+  "urls": [
+   "https://www.weforum.org",
+   "https://www.weforum.org/publications/"
+  ]
+ },
+ {
+  "institution": "People's Bank of China (PBoC)",
+  "urls": [
+   "http://www.pbc.gov.cn/en/"
+  ]
+ },
+ {
+  "institution": "Swiss National Bank",
+  "urls": [
+   "https://www.snb.ch",
+   "https://www.snb.ch/en/",
+   "https://www.snb.ch/en/services-events/digital-services/rss"
+  ]
+ },
+ {
+  "institution": "Ministry of Finance, India (Dept. of Economic Affairs)",
+  "urls": [
+   "https://www.indiabudget.gov.in",
+   "https://dea.gov.in/",
+   "https://www.pib.gov.in/ViewRss.aspx"
+  ]
+ },
+ {
+  "institution": "US Treasury",
+  "urls": [
+   "https://home.treasury.gov",
+   "https://home.treasury.gov/news/press-releases"
+  ]
+ },
+ {
+  "institution": "National Bureau of Economic Research (NBER)",
+  "urls": [
+   "https://www.nber.org"
+  ]
+ },
+ {
+  "institution": "Statistics Canada",
+  "urls": [
+   "https://www.statcan.gc.ca",
+   "https://www150.statcan.gc.ca/n1/dai-quo/index-eng.htm"
+  ]
+ },
+ {
+  "institution": "Parliamentary Budget Officer (Canada)",
+  "urls": [
+   "https://www.pbo-dpb.ca",
+   "https://www.pbo-dpb.ca/en/publications"
+  ]
+ },
+ {
+  "institution": "C.D. Howe Institute",
+  "urls": [
+   "https://www.cdhowe.org",
+   "https://cdhowe.org/feed/",
+   "https://cdhowe.org/research/"
+  ]
+ },
+ {
+  "institution": "Conference Board of Canada",
+  "urls": [
+   "https://www.conferenceboard.ca",
+   "https://www.conferenceboard.ca/insights/"
+  ]
+ },
+ {
+  "institution": "OSFI (Canada)",
+  "urls": [
+   "https://www.osfi-bsif.gc.ca",
+   "https://www.osfi-bsif.gc.ca/en/news"
+  ]
+ },
+ {
+  "institution": "SEBI",
+  "urls": [
+   "https://www.sebi.gov.in",
+   "https://www.sebi.gov.in/sebirss.xml"
+  ]
+ },
+ {
+  "institution": "Ministry of Statistics (MoSPI), India",
+  "urls": [
+   "https://www.mospi.gov.in",
+   "https://www.mospi.gov.in/press-release"
+  ]
+ },
+ {
+  "institution": "Goldman Sachs Research",
+  "urls": [
+   "https://www.goldmansachs.com/insights",
+   "https://www.goldmansachs.com/insights/articles"
+  ]
+ },
+ {
+  "institution": "J.P. Morgan Global Research",
+  "urls": [
+   "https://www.jpmorgan.com/insights/research"
+  ]
+ },
+ {
+  "institution": "Citi Research / Citi GPS",
+  "urls": [
+   "https://www.citigroup.com/global/insights",
+   "https://www.citigroup.com/global/insights/citigps"
+  ]
+ },
+ {
+  "institution": "BMO Economics",
+  "urls": [
+   "https://economics.bmo.com",
+   "https://economics.bmo.com/en/",
+   "https://economics.bmo.com/en/publications/"
+  ]
+ },
+ {
+  "institution": "CIBC Capital Markets Economics",
+  "urls": [
+   "https://thoughtleadership.cibc.com",
+   "https://thoughtleadership.cibc.com/topic/economics/",
+   "https://economics.cibccm.com/"
+  ]
+ },
+ {
+  "institution": "Scotiabank Economics",
+  "urls": [
+   "https://www.scotiabank.com",
+   "https://www.scotiabank.com/ca/en/about/economics.html"
+  ]
+ },
+ {
+  "institution": "Motilal Oswal Financial Services",
+  "urls": [
+   "https://www.motilaloswal.com/wealth-creation-study"
+  ]
+ },
+ {
+  "institution": "Deutsche Bank Research Institute",
+  "urls": [
+   "https://www.dbresearch.com",
+   "https://www.dbresearch.com/PROD/RI-PROD/RSS.calias"
+  ]
+ },
+ {
+  "institution": "BNP Paribas Economic Research",
+  "urls": [
+   "https://economic-research.bnpparibas.com"
+  ]
+ },
+ {
+  "institution": "UBS Global Wealth Management – Chief Investment Office",
+  "urls": [
+   "https://www.ubs.com",
+   "https://www.ubs.com/global/en/wealthmanagement/insights/chief-investment-office.html"
+  ]
+ },
+ {
+  "institution": "Wells Fargo (Economics & Investment Institute)",
+  "urls": [
+   "https://www.wellsfargo.com",
+   "https://www.wellsfargo.com/cib/insights/economics/"
+  ]
+ },
+ {
+  "institution": "National Bank Financial – Economics & Strategy",
+  "urls": [
+   "https://www.nbc.ca",
+   "https://www.nbc.ca/about-us/news-media/economic-analysis.html"
+  ]
+ },
+ {
+  "institution": "Desjardins Economic Studies",
+  "urls": [
+   "https://www.desjardins.com",
+   "https://www.desjardins.com/en/business/economic-studies.html"
+  ]
+ },
+ {
+  "institution": "ICICI Securities",
+  "urls": [
+   "https://www.icicisecurities.com",
+   "https://www.icicisecurities.com/research"
+  ]
+ },
+ {
+  "institution": "Standard Chartered",
+  "urls": [
+   "https://www.sc.com",
+   "https://www.sc.com/en/insights/"
+  ]
+ },
+ {
+  "institution": "Saxo Bank",
+  "urls": [
+   "https://www.home.saxo",
+   "https://www.home.saxo/content/articles"
+  ]
+ },
+ {
+  "institution": "Rabobank (RaboResearch)",
+  "urls": [
+   "https://www.rabobank.com",
+   "https://www.rabobank.com/knowledge"
+  ]
+ },
+ {
+  "institution": "DBS Group Research",
+  "urls": [
+   "https://www.dbs.com",
+   "https://www.dbs.com.sg/corporate/aics/"
+  ]
+ },
+ {
+  "institution": "Vanguard",
+  "urls": [
+   "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vanguard-economic-market-outlook.html"
+  ]
+ },
+ {
+  "institution": "J.P. Morgan Asset & Wealth Management",
+  "urls": [
+   "https://am.jpmorgan.com",
+   "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/eye-on-the-market/"
+  ]
+ },
+ {
+  "institution": "PIMCO",
+  "urls": [
+   "https://www.pimco.com/secular",
+   "https://www.pimco.com/us/en/insights"
+  ]
+ },
+ {
+  "institution": "Fidelity Investments – Asset Allocation Research",
+  "urls": [
+   "https://www.fidelity.com",
+   "https://institutional.fidelity.com/advisors/insights"
+  ]
+ },
+ {
+  "institution": "Capital Group",
+  "urls": [
+   "https://www.capitalgroup.com",
+   "https://www.capitalgroup.com/advisor/insights.html"
+  ]
+ },
+ {
+  "institution": "State Street Investment Management (formerly SSGA) & State Street Global Markets",
+  "urls": [
+   "https://www.ssga.com",
+   "https://www.ssga.com/us/en/institutional/insights"
+  ]
+ },
+ {
+  "institution": "RBC Global Asset Management",
+  "urls": [
+   "https://www.rbcgam.com",
+   "https://www.rbcgam.com/en/ca/insights/"
+  ]
+ },
+ {
+  "institution": "ICICI Prudential AMC",
+  "urls": [
+   "https://www.icicipruamc.com"
+  ]
+ },
+ {
+  "institution": "HDFC AMC",
+  "urls": [
+   "https://www.hdfcfund.com"
+  ]
+ },
+ {
+  "institution": "Kotak Mahindra AMC",
+  "urls": [
+   "https://www.kotakmf.com"
+  ]
+ },
+ {
+  "institution": "Schroders",
+  "urls": [
+   "https://www.schroders.com",
+   "https://www.schroders.com/en-gb/uk/individual/insights/"
+  ]
+ },
+ {
+  "institution": "Amundi Investment Institute",
+  "urls": [
+   "https://research-center.amundi.com"
+  ]
+ },
+ {
+  "institution": "Mercer",
+  "urls": [
+   "https://www.mercer.com",
+   "https://www.mercer.com/insights/investments/"
+  ]
+ },
+ {
+  "institution": "Goldman Sachs Asset Management",
+  "urls": [
+   "https://am.gs.com",
+   "https://am.gs.com/en-us/advisors/insights"
+  ]
+ },
+ {
+  "institution": "T. Rowe Price",
+  "urls": [
+   "https://www.troweprice.com",
+   "https://www.troweprice.com/personal-investing/resources/insights.html"
+  ]
+ },
+ {
+  "institution": "Invesco",
+  "urls": [
+   "https://www.invesco.com",
+   "https://www.invesco.com/us/en/insights.html"
+  ]
+ },
+ {
+  "institution": "Franklin Templeton Institute",
+  "urls": [
+   "https://www.franklintempleton.com",
+   "https://www.franklintempleton.com/articles"
+  ]
+ },
+ {
+  "institution": "AllianceBernstein",
+  "urls": [
+   "https://www.alliancebernstein.com",
+   "https://www.alliancebernstein.com/corporate/en/insights.html"
+  ]
+ },
+ {
+  "institution": "Northern Trust Asset Management",
+  "urls": [
+   "https://www.northerntrust.com",
+   "https://www.northerntrust.com/united-states/insights-research"
+  ]
+ },
+ {
+  "institution": "Wellington Management",
+  "urls": [
+   "https://www.wellington.com",
+   "https://www.wellington.com/en-us/institutional/insights"
+  ]
+ },
+ {
+  "institution": "SBI Funds Management (SBI Mutual Fund)",
+  "urls": [
+   "https://www.sbimf.com"
+  ]
+ },
+ {
+  "institution": "PPFAS Mutual Fund",
+  "urls": [
+   "https://amc.ppfas.com"
+  ]
+ },
+ {
+  "institution": "DSP Mutual Fund",
+  "urls": [
+   "https://www.dspim.com"
+  ]
+ },
+ {
+  "institution": "Nippon India Mutual Fund",
+  "urls": [
+   "https://mf.nipponindiaim.com"
+  ]
+ },
+ {
+  "institution": "Marcellus Investment Managers",
+  "urls": [
+   "https://marcellus.in",
+   "https://marcellus.in/insights/"
+  ]
+ },
+ {
+  "institution": "Janus Henderson",
+  "urls": [
+   "https://www.janushenderson.com",
+   "https://www.janushenderson.com/en-us/advisor/insights/"
+  ]
+ },
+ {
+  "institution": "Robeco",
+  "urls": [
+   "https://www.robeco.com",
+   "https://www.robeco.com/en-int/insights"
+  ]
+ },
+ {
+  "institution": "BNP Paribas Asset Management (incl. AXA IM since Jul 2025)",
+  "urls": [
+   "https://www.bnpparibas-am.com"
+  ]
+ },
+ {
+  "institution": "Pictet Asset Management",
+  "urls": [
+   "https://am.pictet",
+   "https://am.pictet/en/globalwebsite/global-articles"
+  ]
+ },
+ {
+  "institution": "Julius Baer",
+  "urls": [
+   "https://www.juliusbaer.com",
+   "https://www.juliusbaer.com/en/insights/"
+  ]
+ },
+ {
+  "institution": "AQR Capital Management",
+  "urls": [
+   "https://www.aqr.com",
+   "https://www.aqr.com/Insights"
+  ]
+ },
+ {
+  "institution": "Research Affiliates",
+  "urls": [
+   "https://www.researchaffiliates.com",
+   "https://www.researchaffiliates.com/insights"
+  ]
+ },
+ {
+  "institution": "Blackstone",
+  "urls": [
+   "https://www.blackstone.com/insights"
+  ]
+ },
+ {
+  "institution": "Man Group (Man Institute)",
+  "urls": [
+   "https://www.man.com",
+   "https://www.man.com/insights"
+  ]
+ },
+ {
+  "institution": "Morningstar Research",
+  "urls": [
+   "https://www.morningstar.com",
+   "https://www.morningstar.com/markets"
+  ]
+ },
+ {
+  "institution": "Yardeni Research",
+  "urls": [
+   "https://www.yardeni.com"
+  ]
+ },
+ {
+  "institution": "Moody's Analytics",
+  "urls": [
+   "https://www.moodys.com",
+   "https://www.moodys.com/web/en/us/insights.html"
+  ]
+ },
+ {
+  "institution": "CMIE (Centre for Monitoring Indian Economy)",
+  "urls": [
+   "https://www.cmie.com"
+  ]
+ },
+ {
+  "institution": "Oxford Economics",
+  "urls": [
+   "https://www.oxfordeconomics.com",
+   "https://www.oxfordeconomics.com/resource/"
+  ]
+ },
+ {
+  "institution": "Renaissance Capital",
+  "urls": [
+   "https://www.renaissancecapital.com",
+   "https://www.renaissancecapital.com/IPO-Center/News"
+  ]
+ },
+ {
+  "institution": "Value Research",
+  "urls": [
+   "https://www.valueresearchonline.com",
+   "https://www.valueresearchonline.com/stories/"
+  ]
+ },
+ {
+  "institution": "S&P Global Ratings",
+  "urls": [
+   "https://www.spglobal.com/ratings",
+   "https://www.spglobal.com/ratings/en/research-insights"
+  ]
+ },
+ {
+  "institution": "Moody's Ratings",
+  "urls": [
+   "https://www.moodys.com"
+  ]
+ },
+ {
+  "institution": "Fitch Ratings",
+  "urls": [
+   "https://www.fitchratings.com",
+   "https://www.fitchratings.com/research"
+  ]
+ },
+ {
+  "institution": "Crisil (an S&P Global company)",
+  "urls": [
+   "https://www.crisil.com",
+   "https://www.crisil.com/en/home/our-analysis.html"
+  ]
+ },
+ {
+  "institution": "Morningstar DBRS",
+  "urls": [
+   "https://dbrs.morningstar.com",
+   "https://dbrs.morningstar.com/research"
+  ]
+ },
+ {
+  "institution": "ICRA (Moody's affiliate)",
+  "urls": [
+   "https://www.icra.in",
+   "https://www.icra.in/Research/"
+  ]
+ },
+ {
+  "institution": "CareEdge Ratings",
+  "urls": [
+   "https://www.careratings.com",
+   "https://www.careratings.com/economics"
+  ]
+ },
+ {
+  "institution": "India Ratings & Research (Fitch Group)",
+  "urls": [
+   "https://www.indiaratings.co.in"
+  ]
+ },
+ {
+  "institution": "Institute for Supply Management (ISM)",
+  "urls": [
+   "https://www.ismworld.org"
+  ]
+ },
+ {
+  "institution": "S&P Global PMI",
+  "urls": [
+   "https://www.pmi.spglobal.com",
+   "https://www.pmi.spglobal.com/Public/Release/PressReleases"
+  ]
+ },
+ {
+  "institution": "FactSet",
+  "urls": [
+   "https://insight.factset.com",
+   "https://insight.factset.com/rss.xml"
+  ]
+ },
+ {
+  "institution": "S&P Dow Jones Indices",
+  "urls": [
+   "https://www.spglobal.com/spdji",
+   "https://www.spglobal.com/spdji/en/research-insights/"
+  ]
+ },
+ {
+  "institution": "MSCI",
+  "urls": [
+   "https://www.msci.com",
+   "https://www.msci.com/research-and-insights"
+  ]
+ },
+ {
+  "institution": "The Conference Board",
+  "urls": [
+   "https://www.conference-board.org",
+   "https://www.conference-board.org/press"
+  ]
+ },
+ {
+  "institution": "AMFI (Association of Mutual Funds in India)",
+  "urls": [
+   "https://www.amfiindia.com"
+  ]
+ },
+ {
+  "institution": "FTSE Russell (LSEG)",
+  "urls": [
+   "https://www.lseg.com/en/ftse-russell"
+  ]
+ },
+ {
+  "institution": "University of Michigan Surveys of Consumers",
+  "urls": [
+   "https://www.sca.isr.umich.edu"
+  ]
+ },
+ {
+  "institution": "Investment Company Institute (ICI)",
+  "urls": [
+   "https://www.ici.org",
+   "https://www.ici.org/research"
+  ]
+ },
+ {
+  "institution": "AAII Investor Sentiment Survey",
+  "urls": [
+   "https://www.aaii.com/sentimentsurvey"
+  ]
+ },
+ {
+  "institution": "CME FedWatch",
+  "urls": [
+   "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html"
+  ]
+ },
+ {
+  "institution": "Canadian Real Estate Association (CREA)",
+  "urls": [
+   "https://www.crea.ca",
+   "https://stats.crea.ca/en-CA/"
+  ]
+ },
+ {
+  "institution": "National Stock Exchange of India (NSE)",
+  "urls": [
+   "https://www.nseindia.com"
+  ]
+ },
+ {
+  "institution": "Boston Consulting Group (BCG)",
+  "urls": [
+   "https://www.bcg.com",
+   "https://www.bcg.com/publications"
+  ]
+ },
+ {
+  "institution": "McKinsey & Company / McKinsey Global Institute",
+  "urls": [
+   "https://www.mckinsey.com",
+   "https://www.mckinsey.com/featured-insights",
+   "https://www.mckinsey.com/insights/rss"
+  ]
+ },
+ {
+  "institution": "Bain & Company",
+  "urls": [
+   "https://www.bain.com",
+   "https://www.bain.com/insights/"
+  ]
+ },
+ {
+  "institution": "Capgemini Research Institute",
+  "urls": [
+   "https://www.capgemini.com/insights/research-library/world-wealth-report-2026/"
+  ]
+ },
+ {
+  "institution": "UBS – Global Wealth Report",
+  "urls": [
+   "https://www.ubs.com/gwr"
+  ]
+ },
+ {
+  "institution": "UBS – Global Investment Returns Yearbook",
+  "urls": [
+   "https://www.ubs.com/global/en/investment-bank/insights-and-data/articles/global-investment-returns-yearbook-2026/"
+  ]
+ },
+ {
+  "institution": "Preqin (part of BlackRock)",
+  "urls": [
+   "https://www.preqin.com",
+   "https://www.preqin.com/insights/research"
+  ]
+ },
+ {
+  "institution": "PitchBook (Morningstar)",
+  "urls": [
+   "https://pitchbook.com",
+   "https://pitchbook.com/news/reports"
+  ]
+ },
+ {
+  "institution": "PwC",
+  "urls": [
+   "https://www.pwc.com"
+  ]
+ },
+ {
+  "institution": "Thinking Ahead Institute (WTW)",
+  "urls": [
+   "https://www.thinkingaheadinstitute.org",
+   "https://www.thinkingaheadinstitute.org/research-papers/"
+  ]
+ },
+ {
+  "institution": "Cambridge Associates",
+  "urls": [
+   "https://www.cambridgeassociates.com",
+   "https://www.cambridgeassociates.com/insights/"
+  ]
+ },
+ {
+  "institution": "Hamilton Lane",
+  "urls": [
+   "https://www.hamiltonlane.com",
+   "https://www.hamiltonlane.com/en-us/insight"
+  ]
+ },
+ {
+  "institution": "Knight Frank",
+  "urls": [
+   "https://www.knightfrank.com/wealthreport",
+   "https://www.knightfrank.com/research"
+  ]
+ },
+ {
+  "institution": "Allianz Research",
+  "urls": [
+   "https://www.allianz.com",
+   "https://www.allianz.com/en/economic_research.html"
+  ]
+ },
+ {
+  "institution": "Swiss Re Institute",
+  "urls": [
+   "https://www.swissre.com/institute",
+   "https://www.swissre.com/institute/research/"
+  ]
+ },
+ {
+  "institution": "CPP Investments",
+  "urls": [
+   "https://www.cppinvestments.com",
+   "https://www.cppinvestments.com/insights-institute/"
+  ]
+ },
+ {
+  "institution": "Norges Bank Investment Management (NBIM)",
+  "urls": [
+   "https://www.nbim.no",
+   "https://www.nbim.no/en/news-and-insights/"
+  ]
+ },
+ {
+  "institution": "GIC (Singapore)",
+  "urls": [
+   "https://www.gic.com.sg"
+  ]
+ },
+ {
+  "institution": "Temasek",
+  "urls": [
+   "https://www.temasek.com.sg"
+  ]
+ },
+ {
+  "institution": "International Energy Agency (IEA)",
+  "urls": [
+   "https://www.iea.org",
+   "https://www.iea.org/news"
+  ]
+ },
+ {
+  "institution": "OPEC",
+  "urls": [
+   "https://www.opec.org",
+   "https://www.opec.org/press-releases.html",
+   "https://www.opec.org/opec_web/en/press_room/28.htm"
+  ]
+ },
+ {
+  "institution": "Energy Institute",
+  "urls": [
+   "https://www.energyinst.org/statistical-review"
+  ]
+ },
+ {
+  "institution": "FAO (UN Food and Agriculture Organization)",
+  "urls": [
+   "https://www.fao.org/worldfoodsituation/foodpricesindex/en/",
+   "https://www.fao.org/newsroom/en/"
+  ]
+ },
+ {
+  "institution": "USDA",
+  "urls": [
+   "https://www.usda.gov/oce/commodity/wasde"
+  ]
+ },
+ {
+  "institution": "Glassnode",
+  "urls": [
+   "https://insights.glassnode.com"
+  ]
+ },
+ {
+  "institution": "Coinbase Institutional",
+  "urls": [
+   "https://www.coinbase.com/institutional",
+   "https://www.coinbase.com/institutional/research-insights/research"
+  ]
+ },
+ {
+  "institution": "Galaxy Research",
+  "urls": [
+   "https://www.galaxy.com/insights",
+   "https://www.galaxy.com/insights/research/"
+  ]
+ },
+ {
+  "institution": "Fidelity Digital Assets",
+  "urls": [
+   "https://www.fidelitydigitalassets.com",
+   "https://www.fidelitydigitalassets.com/research-and-insights"
+  ]
+ },
+ {
+  "institution": "Chainalysis",
+  "urls": [
+   "https://www.chainalysis.com",
+   "https://www.chainalysis.com/blog/"
+  ]
+ },
+ {
+  "institution": "ARK Invest",
+  "urls": [
+   "https://www.ark-invest.com",
+   "https://www.ark-invest.com/articles"
+  ]
+ },
+ {
+  "institution": "CoinShares",
+  "urls": [
+   "https://coinshares.com",
+   "https://coinshares.com/research"
+  ]
+ },
+ {
+  "institution": "CBRE Research",
+  "urls": [
+   "https://www.cbre.com/insights"
+  ]
+ },
+ {
+  "institution": "JLL Research",
+  "urls": [
+   "https://www.jll.com",
+   "https://www.jll.com/en-us/insights"
+  ]
+ },
+ {
+  "institution": "National Association of Realtors (NAR)",
+  "urls": [
+   "https://www.nar.realtor",
+   "https://www.nar.realtor/newsroom"
+  ]
+ },
+ {
+  "institution": "CMHC (Canada Mortgage and Housing Corp.)",
+  "urls": [
+   "https://www.cmhc-schl.gc.ca",
+   "https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research"
+  ]
+ },
+ {
+  "institution": "ANAROCK",
+  "urls": [
+   "https://www.anarock.com",
+   "https://www.anarock.com/research"
+  ]
+ }
+]

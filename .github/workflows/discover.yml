@@ -1,0 +1,37 @@
+name: Discover feeds
+
+# Looks for RSS feeds and report listings on publishers' pages, from GitHub's servers.
+# Results are printed in the "Discover" step log. Writes nothing to the repo.
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "One page to examine (leave empty to use the targets file)"
+        required: false
+        default: ""
+      targets:
+        description: "JSON file of {institution, urls} to examine"
+        required: false
+        default: "config/discover_targets.json"
+
+permissions:
+  contents: read
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Discover
+        env:
+          URL: ${{ inputs.url }}
+          TARGETS: ${{ inputs.targets }}
+        run: |
+          if [ -n "$URL" ]; then python scripts/discover.py --url "$URL"
+          else python scripts/discover.py --targets "$TARGETS"; fi
