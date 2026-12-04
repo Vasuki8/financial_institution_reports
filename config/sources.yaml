@@ -87,16 +87,17 @@ sources:
   name: RBI – publications
   institution: Reserve Bank of India (RBI)
   type: rss
-  urls: [https://rbi.org.in/Publication_rss.xml]
+  urls: [https://www.rbi.org.in/Publication_rss.xml]
+  note: Includes the Monetary Policy Report, Financial Stability Report and Bulletin. RBI's firewall blocks some of GitHub's server addresses, so expect occasional "not a readable feed" errors; the next run usually gets through.
   verified: 2026-12-04
 
 - id: rbi-policy
   name: RBI – policy statements, FSR, Bulletin
   institution: Reserve Bank of India (RBI)
   type: rss
-  urls: [https://rbi.org.in/pressreleases_rss.xml]
+  urls: [https://www.rbi.org.in/pressreleases_rss.xml]
   include: 'Monetary Policy|Governor.s Statement|Financial Stability Report|RBI Bulletin|State of the Economy|Annual Report|Minutes of the Monetary Policy'
-  note: RBI posts many routine press releases (auctions, penalties), so this is filtered.
+  note: Filtered to policy items. RBI's feed holds only its latest 10 press releases, so a busy day can push a policy statement out before the next check; the publications source above is the dependable one. Also subject to RBI's intermittent firewall blocks.
   verified: 2026-12-04
 
 - id: boc

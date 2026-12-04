@@ -87,6 +87,8 @@ This prints what it finds and writes nothing. When it looks right, commit the ch
 
 To stop checking a source without deleting it, add `enabled: false` to it.
 
+**Test a URL from GitHub's servers** (sites often treat GitHub differently from your own computer): *Actions → Test a source → Run workflow*, paste the feed or page URL (and optionally a `link_pattern`), then open the run's "Probe" step to see exactly what came back.
+
 ---
 
 ## Sources included at launch
@@ -95,14 +97,14 @@ To stop checking a source without deleting it, add `enabled: false` to it.
 
 Federal Reserve, NY Fed (Liberty Street Economics), ECB publications, Bank of England, Bank of Japan, BIS, FSB, Bank of Canada (two), RBA, EIA, RBC Economics, ING THINK, Howard Marks memos, Apollo Daily Spark, BlackRock Investment Institute, World Gold Council, TD Economics, GMO, Bridgewater, KKR and Berkshire Hathaway letters.
 
-Two are switched off (`enabled: false`), with the reason in `config/sources.yaml`:
+Three are switched off (`enabled: false`), with the reason in `config/sources.yaml`:
 - **CBO** – its robots.txt asks automated tools not to fetch the feed.
 - **Morgan Stanley** – its site did not answer requests from GitHub's servers.
+- **SBI Research** – its site sends GitHub's servers a placeholder page instead of the research list.
 
 The rest are being worked on. The Source health page shows their current state and, when a source finds nothing, what the publisher's site actually sent back:
-- **RBI** – blocked requests from GitHub's servers (HTTP 418).
+- **RBI** – its firewall blocks some of GitHub's server addresses, so it works on some runs and not others. The `www.rbi.org.in` feeds are used, and the publications feed (MPR, FSR, Bulletin) is the dependable one.
 - **IMF** – the link pattern was updated after the first run.
-- **SBI Research** – nothing matched on the first run.
 - **ECB policy decisions** – nothing matched, which is normal between ECB meetings.
 
 Not included because they need JavaScript, block bots or are paywalled: Goldman Sachs, J.P. Morgan, Vanguard, PIMCO, IEA, CIBC, and all client-only bank research.
