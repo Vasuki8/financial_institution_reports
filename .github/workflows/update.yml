@@ -58,6 +58,10 @@ jobs:
             git push
           fi
 
+      # Not committed: tags the published copy so browsers fetch the new app.js/style.css after each change.
+      - name: Stamp asset versions
+        run: sed -i -E "s/(app\.js|style\.css)\"/\1?v=${GITHUB_SHA::7}\"/g" site/index.html
+
       - name: Upload site
         uses: actions/upload-pages-artifact@v5
         with:
