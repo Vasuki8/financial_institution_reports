@@ -6,25 +6,11 @@
 <description>New reports from central banks, banks and fund houses. Links go to the original publishers.</description>
 <atom:link href="https://vasuki8.github.io/financial_institution_reports/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>Highlights of the Outlook for Economic Activity and Prices (October 2026)</title>
-<link>https://www.boj.or.jp/en/mopo/outlook/highlight/ten202610.htm</link>
-<guid isPermaLink="false">4c23daf6a7b8a26c</guid>
-<pubDate>Mon, 16 Nov 2026 08:00:00 +0000</pubDate>
-<category>Bank of Japan</category>
-</item>
-<item>
-<title>Summary of Opinions at the Monetary Policy Meeting on October 29 and 30, 2026</title>
-<link>https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261030.pdf</link>
-<guid isPermaLink="false">4d3c39ad9c441be6</guid>
-<pubDate>Mon, 09 Nov 2026 23:50:00 +0000</pubDate>
-<category>Bank of Japan</category>
-</item>
-<item>
-<title>Minutes of the Monetary Policy Meeting on September 17 and 18, 2026</title>
-<link>https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g260918.pdf</link>
-<guid isPermaLink="false">c9258e237b30e8a9</guid>
-<pubDate>Wed, 04 Nov 2026 23:50:00 +0000</pubDate>
-<category>Bank of Japan</category>
+<title>The Case for Peak Inflation</title>
+<link>https://www.pimco.com/us/en/insights/the-case-for-peak-inflation</link>
+<guid isPermaLink="false">e5814e60c7351521</guid>
+<pubDate>Fri, 04 Dec 2026 23:31:17 +0000</pubDate>
+<category>PIMCO</category>
 </item>
 </channel>
 </rss>
