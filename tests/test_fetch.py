@@ -1,0 +1,228 @@
+"""Offline tests for scripts/fetch.py (no network)."""
+import json
+import sys
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+import fetch  # noqa: E402
+
+RSS = b"""<?xml version="1.0"?>
+<rss version="2.0"><channel><title>Test feed</title>
+<item><title>Monetary Policy Report - October 2026</title><link>https://bank.example/mpr-2026-10</link>
+<pubDate>Wed, 28 Oct 2026 14:00:00 GMT</pubDate></item>
+<item><title>Tender notice 42</title><link>/tenders/42</link></item>
+<item><title>  Spaced   title   here </title><link>https://bank.example/a#frag</link></item>
+<item><title>x</title><link>https://bank.example/too-short</link></item>
+<item><title>Bad scheme</title><link>javascript:alert(1)</link></item>
+</channel></rss>"""
+
+ATOM = b"""<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Atom test</title>
+<entry><title>Atom entry one</title><link href="https://atom.example/one"/><updated>2026-11-02T10:00:00Z</updated></entry>
+</feed>"""
+
+PAGE = b"""<html><body>
+<nav><a href="/insights/memos">Memos</a><a href="/about">About</a></nav>
+<div class="card"><a href="/insights/memo/is-it-a-bubble"><img alt=""></a>
+  <a href="/insights/memo/is-it-a-bubble">Is It a Bubble?</a></div>
+<div class="card"><a href="https://www.example.com/insights/memo/ai-hurtles-ahead">AI Hurtles Ahead</a></div>
+<a href="/insights/memo/ai-hurtles-ahead#top">AI Hurtles Ahead (again)</a>
+<a href="/insights/memo/x">ab</a>
+</body></html>"""
+
+LETTERS = b"""<html><body><a href="2024ltr.pdf">2024</a><a href="2023ltr.pdf">2023</a><a href="index.html">Home</a></body></html>"""
+
+
+class FakeHttp:
+    def __init__(self, pages, robots_block=()):
+        self.pages = pages
+        self.robots_block = set(robots_block)
+        self.calls = []
+
+    def allowed(self, url):
+        return url not in self.robots_block
+
+    def get(self, url):
+        self.calls.append(url)
+        if url not in self.pages:
+            return fetch.Response(404, b"", {}, url)
+        content = self.pages[url]
+        if isinstance(content, Exception):
+            raise content
+        return fetch.Response(200, content, {}, url)
+
+
+def test_parse_rss_basic():
+    items = fetch.parse_rss(RSS, "https://bank.example/feed.xml")
+    urls = [i["url"] for i in items]
+    assert "https://bank.example/mpr-2026-10" in urls
+    assert "https://bank.example/tenders/42" in urls          # relative link resolved
+    assert "https://bank.example/a" in urls                   # fragment stripped
+    assert not any("too-short" in u for u in urls)            # 1-char title dropped
+    assert not any(u.startswith("javascript") for u in urls)  # unsafe scheme dropped
+    mpr = next(i for i in items if i["url"].endswith("mpr-2026-10"))
+    assert mpr["published"].startswith("2026-10-28T14:00:00")
+    spaced = next(i for i in items if i["url"].endswith("/a"))
+    assert spaced["title"] == "Spaced title here"
+
+
+def test_parse_atom():
+    items = fetch.parse_rss(ATOM, "https://atom.example/feed")
+    assert items == [{"title": "Atom entry one", "url": "https://atom.example/one", "published": "2026-11-02T10:00:00+00:00"}]
+
+
+def test_parse_page_picks_best_title_and_dedupes():
+    pat = r"^https://www\.example\.com/insights/memo/[^/?#]+/?$"
+    items = fetch.parse_page(PAGE, "https://www.example.com/insights/memos", pat)
+    assert [i["url"] for i in items] == [
+        "https://www.example.com/insights/memo/is-it-a-bubble",
+        "https://www.example.com/insights/memo/ai-hurtles-ahead",
+    ]
+    assert items[0]["title"] == "Is It a Bubble?"
+    assert items[1]["title"] == "AI Hurtles Ahead (again)"  # longer, still sensible text wins
+
+
+def test_parse_page_title_template():
+    items = fetch.parse_page(LETTERS, "https://www.berkshirehathaway.com/letters/letters.html",
+                             r"letters/\d{4}ltr\.pdf$", "Berkshire letter ({text})")
+    assert [i["title"] for i in items] == ["Berkshire letter (2024)", "Berkshire letter (2023)"]
+
+
+def test_filters():
+    items = [{"title": "Monetary Policy Report", "url": "u1"}, {"title": "Tender", "url": "u2"},
+             {"title": "FX Daily: x", "url": "u3"}]
+    assert [i["url"] for i in fetch.apply_filters(items, "monetary|fx", None)] == ["u1", "u3"]
+    assert [i["url"] for i in fetch.apply_filters(items, None, "fx daily")] == ["u1", "u2"]
+
+
+def test_check_source_errors_do_not_raise():
+    http = FakeHttp({"https://ok.example/feed": RSS, "https://boom.example/feed": ConnectionError("down")},
+                    robots_block={"https://blocked.example/feed"})
+    src = {"id": "s", "type": "rss", "urls": ["https://ok.example/feed", "https://boom.example/feed",
+                                              "https://blocked.example/feed", "https://missing.example/feed"]}
+    res = fetch.check_source(src, http)
+    assert res.ok and res.items                      # partial success still counts
+    assert "robots.txt" in res.error and "HTTP 404" in res.error and "ConnectionError" in res.error
+    assert "https://blocked.example/feed" not in http.calls  # never requested
+
+
+def test_merge_baseline_then_new():
+    stamp1, stamp2 = "2026-12-01T00:00:00+00:00", "2026-12-02T00:00:00+00:00"
+    found1 = {"s": [{"title": "Old A", "url": "https://x/a", "published": None}]}
+    merged, counts = fetch.merge([], found1, {"s"}, stamp1)
+    assert merged[0]["baseline"] is True and counts["s"] == 0
+    found2 = {"s": [{"title": "Old A", "url": "https://x/a", "published": "2026-11-30T00:00:00+00:00"},
+                    {"title": "New B", "url": "https://x/b", "published": None}]}
+    merged2, counts2 = fetch.merge(merged, found2, set(), stamp2)
+    by_url = {r["url"]: r for r in merged2}
+    assert by_url["https://x/a"]["first_seen"] == stamp1          # first_seen preserved
+    assert by_url["https://x/a"]["published"].startswith("2026-11-30")  # date filled in later
+    assert by_url["https://x/b"]["baseline"] is False and counts2["s"] == 1
+    # same URL, new title (e.g. TD's monthly page) counts as a new report
+    found3 = {"s": [{"title": "New B (December)", "url": "https://x/b", "published": None}]}
+    _, counts3 = fetch.merge(merged2, found3, set(), stamp2)
+    assert counts3["s"] == 1
+
+
+def test_feed_is_valid_xml_and_excludes_baseline():
+    reports = [
+        {"id": "1", "title": "Fresh & <new>", "url": "https://x/1?a=1&b=2", "source": "s", "published": None,
+         "first_seen": "2026-12-02T00:00:00+00:00", "baseline": False},
+        {"id": "2", "title": "Backlog", "url": "https://x/2", "source": "s", "published": None,
+         "first_seen": "2026-12-01T00:00:00+00:00", "baseline": True},
+    ]
+    xml = fetch.build_feed(reports, {"s": {"institution": "Inst"}}, "https://me.github.io/tracker/")
+    root = ET.fromstring(xml)
+    titles = [t.text for t in root.iter("title")]
+    assert "Fresh & <new>" in titles and "Backlog" not in titles
+
+
+def test_run_end_to_end(tmp_path):
+    cfg = tmp_path / "sources.yaml"
+    cfg.write_text("""
+sources:
+- id: bank
+  name: Bank
+  institution: Bank of Canada
+  type: rss
+  urls: [https://bank.example/feed.xml]
+  include: 'Monetary Policy'
+- id: memos
+  name: Memos
+  institution: Oaktree Capital Management
+  type: page
+  urls: [https://www.example.com/insights/memos]
+  link_pattern: '^https://www\\.example\\.com/insights/memo/[^/?#]+/?$'
+- id: broken
+  name: Broken
+  institution: GMO
+  type: page
+  urls: [https://gone.example/]
+  link_pattern: 'x'
+""", encoding="utf-8")
+    http = FakeHttp({"https://bank.example/feed.xml": RSS, "https://www.example.com/insights/memos": PAGE})
+    data, feed = tmp_path / "data", tmp_path / "feed.xml"
+    logs = []
+    assert fetch.run(http=http, data_dir=data, feed_file=feed, sources_file=cfg, log=logs.append) == 0
+    reports = json.loads((data / "reports.json").read_text())["reports"]
+    status = json.loads((data / "status.json").read_text())["sources"]
+    assert {r["source"] for r in reports} == {"bank", "memos"}
+    assert all(r["baseline"] for r in reports)               # first run = backlog
+    assert status["bank"]["state"] == "ok" and status["broken"]["state"] == "error"
+    assert status["memos"]["seeded"] and not status["broken"]["seeded"]
+    # second run with one new memo -> exactly one new, non-baseline report
+    http.pages["https://www.example.com/insights/memos"] = PAGE + b'<a href="/insights/memo/brand-new">Brand New Memo</a>'
+    fetch.run(http=http, data_dir=data, feed_file=feed, sources_file=cfg, log=logs.append)
+    reports = json.loads((data / "reports.json").read_text())["reports"]
+    new = [r for r in reports if not r["baseline"]]
+    assert [r["title"] for r in new] == ["Brand New Memo"]
+    assert "Brand New Memo" in feed.read_text()
+
+
+def test_real_config_is_valid():
+    sources = fetch.load_sources()
+    directory = json.loads((Path(fetch.ROOT) / "site" / "data" / "directory.json").read_text())
+    names = {d["institution"] for d in directory["institutions"]}
+    missing = [s["id"] for s in sources if s["institution"] not in names]
+    assert not missing, f"sources whose institution is not in directory.json: {missing}"
+
+
+@pytest.mark.parametrize("bad", ["type: ftp", "link_pattern: '('"])
+def test_bad_config_rejected(tmp_path, bad):
+    base = {"type: ftp": "- id: a\n  name: A\n  institution: X\n  type: ftp\n  urls: [u]\n",
+            "link_pattern: '('": "- id: a\n  name: A\n  institution: X\n  type: page\n  urls: [u]\n  link_pattern: '('\n"}[bad]
+    p = tmp_path / "s.yaml"
+    p.write_text("sources:\n" + base, encoding="utf-8")
+    with pytest.raises(Exception):
+        fetch.load_sources(p)
+
+
+def test_robots_rules(monkeypatch):
+    class R:
+        def __init__(self, code, text=""):
+            self.status_code, self.text = code, text
+    answers = {
+        "https://a.example/robots.txt": R(200, "User-agent: *\nDisallow: /private/\n"),
+        "https://b.example/robots.txt": R(404),
+        "https://c.example/robots.txt": R(403),
+    }
+    http = fetch.Http(delay=0)
+    monkeypatch.setattr(http.session, "get", lambda url, timeout: answers[url])
+    assert http.allowed("https://a.example/public/feed.xml")
+    assert not http.allowed("https://a.example/private/x")
+    assert http.allowed("https://b.example/anything")      # no robots.txt
+    assert not http.allowed("https://c.example/anything")  # robots.txt forbidden -> stay out
+
+
+def test_rss_title_edit_is_not_a_new_report():
+    http = FakeHttp({"https://f.example/rss": RSS})
+    src = {"id": "f", "type": "rss", "urls": ["https://f.example/rss"]}
+    first = fetch.check_source(src, http).items
+    merged, _ = fetch.merge([], {"f": first}, {"f"}, "2026-12-01T00:00:00+00:00")
+    http.pages["https://f.example/rss"] = RSS.replace(b"Tender notice 42", b"Tender notice 42 (corrected)")
+    second = fetch.check_source(src, http).items
+    _, counts = fetch.merge(merged, {"f": second}, set(), "2026-12-02T00:00:00+00:00")
+    assert counts["f"] == 0

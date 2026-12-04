@@ -1,0 +1,258 @@
+# Sources the tracker checks automatically.
+#
+# Each source needs:
+#   id           unique, lowercase, no spaces
+#   name         label shown on the site
+#   institution  must match a name in site/data/directory.json (gives category, region, tier)
+#   type         rss  -> read an RSS/Atom feed
+#                page -> read a listing page and pick up links that match `link_pattern`
+#   urls         one or more feed or page URLs
+#
+# Optional:
+#   link_pattern    (page only) regular expression a report URL must match
+#   include         regex; keep only items whose "title url" matches it (case-insensitive)
+#   exclude         regex; drop items whose "title url" matches it (case-insensitive)
+#   title_template  (page only) e.g. "Berkshire letter ({text})" when link text is too short
+#   max_items       cap per run (default 40)
+#   verified        date the feed/page structure was last checked by hand, or false
+#   note            free text shown on the Source health page
+#
+# Tip: after adding a source, run `python scripts/fetch.py --only <id> --dry-run` to test it.
+
+sources:
+
+# ---------- Central banks & official sector (RSS) ----------
+- id: fed
+  name: Federal Reserve – FOMC, minutes, Beige Book, FSR
+  institution: US Federal Reserve Board
+  type: rss
+  urls: [https://www.federalreserve.gov/feeds/press_all.xml]
+  include: 'FOMC|Federal Open Market|minutes|Beige Book|Financial Stability Report|Monetary Policy Report|Senior Loan Officer|economic projections'
+  verified: 2026-12-04
+
+- id: nyfed-liberty-street
+  name: NY Fed – Liberty Street Economics
+  institution: Federal Reserve regional banks (Atlanta, New York, Cleveland, St. Louis)
+  type: rss
+  urls: [https://libertystreeteconomics.newyorkfed.org/feed/]
+  verified: 2026-12-04
+
+- id: ecb-publications
+  name: ECB – publications & blog
+  institution: European Central Bank (ECB)
+  type: rss
+  urls: [https://www.ecb.europa.eu/rss/pub.html, https://www.ecb.europa.eu/rss/blog.html]
+  verified: 2026-12-04
+
+- id: ecb-policy
+  name: ECB – monetary policy decisions
+  institution: European Central Bank (ECB)
+  type: rss
+  urls: [https://www.ecb.europa.eu/rss/press.html]
+  include: 'monetary policy decision|monetary policy statement|account of the monetary policy|macroeconomic projections|Financial Stability Review'
+  verified: 2026-12-04
+
+- id: boe
+  name: Bank of England – publications
+  institution: Bank of England
+  type: rss
+  urls: [https://www.bankofengland.co.uk/rss/publications]
+  verified: 2026-12-04
+
+- id: boj
+  name: Bank of Japan – Outlook, Tankan, policy statements
+  institution: Bank of Japan
+  type: rss
+  urls: [https://www.boj.or.jp/en/rss/whatsnew.xml]
+  include: 'Outlook for Economic Activity|Tankan|Statement on Monetary Policy|Summary of Opinions|Minutes of the Monetary Policy|Financial System Report'
+  note: The BoJ feed is mostly statistics, so it is filtered to policy publications.
+  verified: 2026-12-04
+
+- id: bis
+  name: BIS – publications
+  institution: Bank for International Settlements (BIS)
+  type: rss
+  urls: [https://www.bis.org/doclist/bis_fsi_publs.rss]
+  verified: 2026-12-04
+
+- id: fsb
+  name: Financial Stability Board
+  institution: Financial Stability Board (FSB)
+  type: rss
+  urls: [https://www.fsb.org/feed/]
+  verified: 2026-12-04
+
+- id: rbi-publications
+  name: RBI – publications
+  institution: Reserve Bank of India (RBI)
+  type: rss
+  urls: [https://rbi.org.in/Publication_rss.xml]
+  verified: 2026-12-04
+
+- id: rbi-policy
+  name: RBI – policy statements, FSR, Bulletin
+  institution: Reserve Bank of India (RBI)
+  type: rss
+  urls: [https://rbi.org.in/pressreleases_rss.xml]
+  include: 'Monetary Policy|Governor.s Statement|Financial Stability Report|RBI Bulletin|State of the Economy|Annual Report|Minutes of the Monetary Policy'
+  note: RBI posts many routine press releases (auctions, penalties), so this is filtered.
+  verified: 2026-12-04
+
+- id: boc
+  name: Bank of Canada – publications (MPR, FSR, surveys, staff notes)
+  institution: Bank of Canada
+  type: rss
+  urls:
+    - https://www.bankofcanada.ca/content_type/mpr/feed/
+    - https://www.bankofcanada.ca/content_type/fsr/feed/
+    - https://www.bankofcanada.ca/content_type/publications/feed/
+  verified: 2026-12-04
+
+- id: boc-decisions
+  name: Bank of Canada – rate decisions
+  institution: Bank of Canada
+  type: rss
+  urls: [https://www.bankofcanada.ca/content_type/press-releases/feed/]
+  include: 'policy rate|interest rate|Monetary Policy Report|Financial Stability Report|Business Outlook Survey|Consumer Expectations'
+  verified: 2026-12-04
+
+- id: rba
+  name: RBA – Statement on Monetary Policy & Financial Stability Review
+  institution: Reserve Bank of Australia
+  type: rss
+  urls: [https://www.rba.gov.au/rss/rss-cb-smp.xml, https://www.rba.gov.au/rss/rss-cb-fsr.xml]
+  verified: 2026-12-04
+
+- id: cbo
+  name: CBO – outlooks and budget reviews
+  institution: Congressional Budget Office (CBO)
+  type: rss
+  urls: [https://www.cbo.gov/publications/all/rss.xml]
+  include: 'Outlook|Monthly Budget Review|Long-Term|Economic|Fiscal'
+  note: Filtered to skip individual bill cost estimates.
+  verified: 2026-12-04
+
+- id: eia
+  name: EIA – press releases (incl. Short-Term Energy Outlook)
+  institution: US Energy Information Administration (EIA)
+  type: rss
+  urls: [https://www.eia.gov/rss/press_rss.xml]
+  verified: 2026-12-04
+
+# ---------- Banks (RSS) ----------
+- id: rbc-economics
+  name: RBC Economics
+  institution: RBC Economics & Thought Leadership
+  type: rss
+  urls: [https://www.rbc.com/en/economics/feed/]
+  verified: 2026-12-04
+
+- id: ing-think
+  name: ING THINK – analysis (daily notes filtered out)
+  institution: ING THINK
+  type: rss
+  urls: [https://think.ing.com/rss/]
+  exclude: 'FX Daily|Rates Spark|Morning Bites|Key events|week ahead'
+  verified: 2026-12-04
+
+# ---------- Listing pages (page watcher) ----------
+- id: oaktree-memos
+  name: Howard Marks memos
+  institution: Oaktree Capital Management
+  type: page
+  urls: [https://www.oaktreecapital.com/insights/memos]
+  link_pattern: '^https://www\.oaktreecapital\.com/insights/memo/[^/?#]+/?$'
+  verified: 2026-12-04
+
+- id: apollo-daily-spark
+  name: Apollo – The Daily Spark
+  institution: Apollo Global Management
+  type: page
+  urls: [https://www.apollo.com/insights-news/insights/daily-spark]
+  link_pattern: '^https://www\.apollo\.com/insights-news/insights/daily-spark/[^/?#]+/?$'
+  verified: 2026-12-04
+
+- id: blackrock-bii
+  name: BlackRock Investment Institute
+  institution: BlackRock Investment Institute
+  type: page
+  urls: [https://www.blackrock.com/corporate/insights/blackrock-investment-institute]
+  link_pattern: '^https://www\.blackrock\.com/corporate/insights/blackrock-investment-institute/(outlook|bulletin/[^/?#]+|publications/[^?#]+)/?$'
+  verified: 2026-12-04
+
+- id: morgan-stanley
+  name: Morgan Stanley – Insights articles
+  institution: Morgan Stanley Research
+  type: page
+  urls: [https://www.morganstanley.com/insights]
+  link_pattern: '^https://www\.morganstanley\.com/insights/articles/[^/?#]+/?$'
+  verified: 2026-12-04
+
+- id: wgc
+  name: World Gold Council – research
+  institution: World Gold Council
+  type: page
+  urls: [https://www.gold.org/goldhub/research]
+  link_pattern: '^https://www\.gold\.org/goldhub/research/[^?#]+$'
+  verified: 2026-12-04
+
+- id: td-economics
+  name: TD Economics
+  institution: TD Economics
+  type: page
+  urls: [https://economics.td.com/]
+  link_pattern: '^https://economics\.td\.com/[a-z0-9]+(-[a-z0-9]+)+/?$'
+  exclude: '/(about|contact|privacy|legal|disclaimer|subscribe|our-team|media)'
+  note: TD reuses one URL per series (e.g. ca-employment); a new title such as "(December 2026)" counts as a new report.
+  verified: 2026-12-04
+
+- id: sbi-research
+  name: SBI Research – Ecowrap
+  institution: SBI Research (State Bank of India)
+  type: page
+  urls: [https://sbi.bank.in/en/web/sbi-in-the-news/research-desk]
+  link_pattern: '^https://sbi\.bank\.in/documents/13958/14472/[^?#]+\.pdf'
+  verified: 2026-12-04
+
+- id: gmo
+  name: GMO – research library (featured)
+  institution: GMO
+  type: page
+  urls: [https://www.gmo.com/americas/research-library/]
+  link_pattern: '^https://www\.gmo\.com/americas/research-library/[^/?#]+/?$'
+  note: GMO loads most of its library with JavaScript, so only featured items are visible to the tracker.
+  verified: 2026-12-04
+
+- id: bridgewater
+  name: Bridgewater – research & insights
+  institution: Bridgewater Associates
+  type: page
+  urls: [https://www.bridgewater.com/research-and-insights]
+  link_pattern: '^https://www\.bridgewater\.com/research-and-insights/[^/?#]+/?$'
+  verified: 2026-12-04
+
+- id: kkr
+  name: KKR – insights
+  institution: KKR
+  type: page
+  urls: [https://www.kkr.com/insights]
+  link_pattern: '^https://www\.kkr\.com/insights/[^/?#]+/?$'
+  verified: 2026-12-04
+
+- id: berkshire
+  name: Berkshire Hathaway – shareholder letters
+  institution: Berkshire Hathaway
+  type: page
+  urls: [https://www.berkshirehathaway.com/letters/letters.html]
+  link_pattern: '^https://www\.berkshirehathaway\.com/letters/\d{4}ltr\.pdf$'
+  title_template: 'Berkshire Hathaway shareholder letter ({text})'
+  verified: 2026-12-04
+
+- id: imf
+  name: IMF – flagship publications (WEO, GFSR, Fiscal Monitor)
+  institution: International Monetary Fund (IMF)
+  type: page
+  urls: [https://www.imf.org/en/Publications]
+  link_pattern: '^https://www\.imf\.org/en/Publications/(WEO|GFSR|FM|ESR)/Issues/\d{4}/'
+  note: Unverified – imf.org refused automated requests during setup and may block GitHub's servers too.
+  verified: false

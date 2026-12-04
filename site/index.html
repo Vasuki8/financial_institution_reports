@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finance Research Tracker</title>
+  <meta name="description" content="New reports from central banks, banks and fund houses, linked to the original publishers.">
+  <link rel="alternate" type="application/rss+xml" title="New reports" href="feed.xml">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <div class="brand">
+        <h1>Finance Research Tracker</h1>
+        <p class="tagline">New reports from central banks, banks and fund houses — every link goes to the original publisher.</p>
+      </div>
+      <div class="meta">
+        <span id="updated">Loading…</span>
+        <a class="rss" href="feed.xml" title="Subscribe in a feed reader">RSS feed</a>
+      </div>
+    </div>
+    <nav class="tabs wrap" role="tablist" aria-label="Sections">
+      <button role="tab" id="tab-latest" aria-controls="panel-latest" data-tab="latest">Latest reports <span class="count" id="count-latest"></span></button>
+      <button role="tab" id="tab-directory" aria-controls="panel-directory" data-tab="directory">Directory <span class="count" id="count-directory"></span></button>
+      <button role="tab" id="tab-sources" aria-controls="panel-sources" data-tab="sources">Source health <span class="count" id="count-sources"></span></button>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section id="panel-latest" role="tabpanel" aria-labelledby="tab-latest">
+      <div class="controls">
+        <input type="search" id="q" placeholder="Search titles and institutions" aria-label="Search reports">
+        <select id="f-category" aria-label="Category"></select>
+        <select id="f-region" aria-label="Region"></select>
+        <select id="f-tier" aria-label="Tier"></select>
+        <select id="f-source" aria-label="Source"></select>
+        <label class="toggle"><input type="checkbox" id="f-new"> New this week only</label>
+      </div>
+      <p class="summary" id="latest-summary"></p>
+      <div id="latest-list"></div>
+    </section>
+
+    <section id="panel-directory" role="tabpanel" aria-labelledby="tab-directory" hidden>
+      <div class="controls">
+        <input type="search" id="dq" placeholder="Search institutions, reports, people" aria-label="Search directory">
+        <select id="d-category" aria-label="Category"></select>
+        <select id="d-region" aria-label="Region"></select>
+        <select id="d-tier" aria-label="Tier"></select>
+        <select id="d-access" aria-label="Access"></select>
+        <label class="toggle"><input type="checkbox" id="d-tracked"> Auto-tracked only</label>
+      </div>
+      <p class="summary" id="directory-summary"></p>
+      <div id="directory-list" class="cards"></div>
+    </section>
+
+    <section id="panel-sources" role="tabpanel" aria-labelledby="tab-sources" hidden>
+      <p class="summary">Each source is checked on a schedule by a GitHub Action. A failing or empty source usually means the publisher changed its page or blocked automated requests — see the README to fix or remove it.</p>
+      <div class="table-scroll"><table class="sources">
+        <thead><tr><th>Source</th><th>Status</th><th>Items</th><th>New last run</th><th>Last items found</th><th>Notes</th></tr></thead>
+        <tbody id="sources-body"></tbody>
+      </table></div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>This site lists report titles and links only; it does not copy or host any report. Titles and content belong to their publishers. Client-only and paid research cannot be tracked and appears in the Directory only. Not investment advice.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
