@@ -83,18 +83,29 @@ This prints what it finds and writes nothing. When it looks right, commit the ch
 | Failing – HTTP 404 | The page or feed moved | Find the new address and update `urls` |
 | Nothing found (page source) | The site changed its link format, or now loads its list with JavaScript | Update `link_pattern`; if the list needs JavaScript, this simple tracker can't read it |
 | Nothing found (filtered RSS) | Nothing matched the `include` filter this time | Normal for infrequent reports |
+| "not a readable feed … bot-check page" | The site answered with a web page instead of the feed | The site is blocking automated requests; set `enabled: false` |
+
+To stop checking a source without deleting it, add `enabled: false` to it.
 
 ---
 
 ## Sources included at launch
 
-29 sources were set up (17 RSS feeds, 12 listing pages), and 28 of them were checked by hand on 4 Dec 2026: Federal Reserve, NY Fed (Liberty Street Economics), ECB (two), Bank of England, Bank of Japan, BIS, FSB, RBI (two), Bank of Canada (two), RBA, CBO, EIA, RBC Economics, ING THINK, Howard Marks memos, Apollo Daily Spark, BlackRock Investment Institute, Morgan Stanley, World Gold Council, TD Economics, SBI Research, GMO, Bridgewater, KKR and Berkshire Hathaway letters. The IMF is included but unverified, because imf.org refused automated requests during setup.
+29 sources are configured (17 RSS feeds, 12 listing pages). On the first run from GitHub's servers (4 Dec 2026), 22 worked straight away and collected 361 reports:
 
-They were checked from a different network than GitHub's, so a few may still behave differently on the first run. The Source health page will show which.
+Federal Reserve, NY Fed (Liberty Street Economics), ECB publications, Bank of England, Bank of Japan, BIS, FSB, Bank of Canada (two), RBA, EIA, RBC Economics, ING THINK, Howard Marks memos, Apollo Daily Spark, BlackRock Investment Institute, World Gold Council, TD Economics, GMO, Bridgewater, KKR and Berkshire Hathaway letters.
+
+Two are switched off (`enabled: false`), with the reason in `config/sources.yaml`:
+- **CBO** – its robots.txt asks automated tools not to fetch the feed.
+- **Morgan Stanley** – its site did not answer requests from GitHub's servers.
+
+The rest are being worked on. The Source health page shows their current state and, when a source finds nothing, what the publisher's site actually sent back:
+- **RBI** – blocked requests from GitHub's servers (HTTP 418).
+- **IMF** – the link pattern was updated after the first run.
+- **SBI Research** – nothing matched on the first run.
+- **ECB policy decisions** – nothing matched, which is normal between ECB meetings.
 
 Not included because they need JavaScript, block bots or are paywalled: Goldman Sachs, J.P. Morgan, Vanguard, PIMCO, IEA, CIBC, and all client-only bank research.
-
----
 
 ## Settings you might change
 

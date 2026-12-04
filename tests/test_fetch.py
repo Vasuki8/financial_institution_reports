@@ -226,3 +226,38 @@ def test_rss_title_edit_is_not_a_new_report():
     second = fetch.check_source(src, http).items
     _, counts = fetch.merge(merged, {"f": second}, set(), "2026-12-02T00:00:00+00:00")
     assert counts["f"] == 0
+
+
+def test_empty_results_are_explained():
+    http = FakeHttp({"https://p.example/list": b"<html><a href='/a/b/c/deep-link'>Deep</a><a href='/x'>X</a></html>",
+                     "https://f.example/rss": b"<html><body>Checking your browser</body></html>"})
+    page = fetch.check_source({"id": "p", "type": "page", "urls": ["https://p.example/list"], "link_pattern": "nomatch"}, http)
+    assert page.ok and not page.items and "none of its 2 links matched" in page.error and "deep-link" in page.error
+    feed = fetch.check_source({"id": "f", "type": "rss", "urls": ["https://f.example/rss"]}, http)
+    assert "not a readable feed" in feed.error and "Checking your browser" in feed.error
+    filt = fetch.check_source({"id": "g", "type": "rss", "urls": ["https://p.example/rss"], "include": "zzz"},
+                              FakeHttp({"https://p.example/rss": RSS}))
+    assert "none matched the include/exclude filter" in filt.error
+
+
+def test_disabled_sources_are_skipped(tmp_path):
+    cfg = tmp_path / "s.yaml"
+    cfg.write_text("""
+sources:
+- id: alpha
+  name: Alpha
+  institution: GMO
+  type: rss
+  urls: [https://on.example/rss]
+- id: beta
+  name: Beta
+  institution: GMO
+  type: rss
+  urls: [https://off.example/rss]
+  enabled: false
+""", encoding="utf-8")
+    http = FakeHttp({"https://on.example/rss": RSS})
+    fetch.run(http=http, data_dir=tmp_path / "d", feed_file=tmp_path / "f.xml", sources_file=cfg, log=lambda m: None)
+    assert http.calls == ["https://on.example/rss"]
+    status = json.loads((tmp_path / "d" / "status.json").read_text())["sources"]
+    assert list(status) == ["alpha"]

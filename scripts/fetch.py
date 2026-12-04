@@ -218,6 +218,7 @@ class SourceResult:
 def check_source(src: dict, http: Http) -> SourceResult:
     items: list[dict] = []
     errors: list[str] = []
+    hints: list[str] = []
     status = None
     for url in src["urls"]:
         try:
@@ -233,10 +234,15 @@ def check_source(src: dict, http: Http) -> SourceResult:
                 got = parse_rss(r.content, r.url)
             else:
                 got = parse_page(r.content, r.url, src["link_pattern"], src.get("title_template"))
+            if not got:
+                hints.append(diagnose(src, r))
             items.extend(got)
         except Exception as e:  # keep going: one bad source must not stop the run
             errors.append(f"{type(e).__name__}: {e} ({url})")
+    before = len(items)
     items = apply_filters(items, src.get("include"), src.get("exclude"))
+    if before and not items:
+        hints.append(f"{before} item(s) found, none matched the include/exclude filter")
     # Identity of a report: feeds keep stable URLs, so the URL alone (an edited title is not a
     # new report). Listing pages sometimes reuse one URL per series (e.g. TD's monthly
     # "ca-employment" page), so there URL + title.
@@ -251,7 +257,25 @@ def check_source(src: dict, http: Http) -> SourceResult:
             uniq.append(it)
     uniq = uniq[: int(src.get("max_items", MAX_ITEMS_DEFAULT))]
     ok = not errors or bool(uniq)
-    return SourceResult(ok=ok, items=uniq, error="; ".join(errors) or None, http_status=status)
+    message = "; ".join(errors + ([] if uniq else hints)) or None
+    return SourceResult(ok=ok, items=uniq, error=message, http_status=status)
+
+
+def diagnose(src: dict, r: Response) -> str:
+    """Explain an empty result, so a broken source can be fixed from the Source health page."""
+    ctype = (r.headers.get("Content-Type") or r.headers.get("content-type") or "?").split(";")[0]
+    if src["type"] == "rss":
+        start = clean_text(r.content[:120].decode("utf-8", "replace"))
+        return f"{r.url} returned {ctype} that is not a readable feed (starts: {start[:80]!r}) – possibly a bot-check page"
+    soup = BeautifulSoup(r.content, "html.parser")
+    links = []
+    for a in soup.find_all("a", href=True):
+        u = safe_http_url(urljoin(r.url, a["href"]))
+        if u and u not in links:
+            links.append(u)
+    sample = sorted(links, key=lambda u: -len(urlparse(u).path))[:3]
+    return (f"{r.url} ({ctype}, {len(r.content):,} bytes): none of its {len(links)} links matched link_pattern"
+            + (f"; longest links: {', '.join(sample)}" if sample else " – the list is probably loaded by JavaScript"))
 
 
 # --------------------------------------------------------------- Merge ----
@@ -352,6 +376,8 @@ def load_sources(path: Path = SOURCES_FILE) -> list[dict]:
         for key in ("id", "name", "institution", "type", "urls"):
             if key not in s:
                 raise ValueError(f"source {s.get('id', '?')} is missing '{key}'")
+        if not isinstance(s["id"], str):
+            raise ValueError(f"source id {s['id']!r} must be text – quote it in the YAML (e.g. id: 'on')")
         if s["id"] in ids:
             raise ValueError(f"duplicate source id {s['id']}")
         ids.add(s["id"])
@@ -370,14 +396,16 @@ def load_sources(path: Path = SOURCES_FILE) -> list[dict]:
 def run(only: Iterable[str] | None = None, dry_run: bool = False, http: Http | None = None,
         data_dir: Path = DATA_DIR, feed_file: Path = FEED_FILE, sources_file: Path = SOURCES_FILE,
         log: Callable[[str], None] = print) -> int:
-    sources = load_sources(sources_file)
+    all_sources = load_sources(sources_file)
+    # enabled: false keeps a source in the file without checking it (--only still can, for testing)
+    sources = [s for s in all_sources if s.get("enabled", True) is not False]
     if only:
         wanted = set(only)
-        unknown = wanted - {s["id"] for s in sources}
+        unknown = wanted - {s["id"] for s in all_sources}
         if unknown:
             log(f"unknown source id(s): {', '.join(sorted(unknown))}")
             return 2
-        sources = [s for s in sources if s["id"] in wanted]
+        sources = [s for s in all_sources if s["id"] in wanted]
     http = http or Http()
     stamp = now_iso()
     reports = load_json(data_dir / "reports.json", {"reports": []})["reports"]
@@ -441,9 +469,9 @@ def run(only: Iterable[str] | None = None, dry_run: bool = False, http: Http | N
         return 0
 
     # keep status for sources removed from the config out of the file
-    all_ids = {s["id"] for s in load_sources(sources_file)}
+    all_ids = {s["id"] for s in all_sources if s.get("enabled", True) is not False}
     status = {"generated": stamp, "sources": {k: v for k, v in prev.items() if k in all_ids}}
-    src_meta = {s["id"]: {"name": s["name"], "institution": s["institution"]} for s in load_sources(sources_file)}
+    src_meta = {s["id"]: {"name": s["name"], "institution": s["institution"]} for s in all_sources}
     write_json(data_dir / "reports.json", {"generated": stamp, "sources": src_meta, "reports": merged})
     write_json(data_dir / "status.json", status)
     feed_file.write_text(build_feed(merged, src_meta, os.environ.get("SITE_URL", "")), encoding="utf-8")

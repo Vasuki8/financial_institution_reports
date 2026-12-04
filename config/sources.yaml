@@ -15,6 +15,7 @@
 #   title_template  (page only) e.g. "Berkshire letter ({text})" when link text is too short
 #   max_items       cap per run (default 40)
 #   verified        date the feed/page structure was last checked by hand, or false
+#   enabled         false = keep the entry but stop checking it
 #   note            free text shown on the Source health page
 #
 # Tip: after adding a source, run `python scripts/fetch.py --only <id> --dry-run` to test it.
@@ -129,7 +130,8 @@ sources:
   type: rss
   urls: [https://www.cbo.gov/publications/all/rss.xml]
   include: 'Outlook|Monthly Budget Review|Long-Term|Economic|Fiscal'
-  note: Filtered to skip individual bill cost estimates.
+  enabled: false
+  note: Disabled – cbo.gov's robots.txt asks automated tools not to fetch this feed.
   verified: 2026-12-04
 
 - id: eia
@@ -186,6 +188,8 @@ sources:
   type: page
   urls: [https://www.morganstanley.com/insights]
   link_pattern: '^https://www\.morganstanley\.com/insights/articles/[^/?#]+/?$'
+  enabled: false
+  note: Disabled – morganstanley.com did not answer requests from GitHub's servers (timed out) on 4 Dec 2026.
   verified: 2026-12-04
 
 - id: wgc
@@ -252,7 +256,10 @@ sources:
   name: IMF – flagship publications (WEO, GFSR, Fiscal Monitor)
   institution: International Monetary Fund (IMF)
   type: page
-  urls: [https://www.imf.org/en/Publications]
-  link_pattern: '^https://www\.imf\.org/en/Publications/(WEO|GFSR|FM|ESR)/Issues/\d{4}/'
-  note: Unverified – imf.org refused automated requests during setup and may block GitHub's servers too.
+  urls:
+    - https://www.imf.org/en/Publications/WEO
+    - https://www.imf.org/en/Publications/GFSR
+    - https://www.imf.org/en/Publications/FM
+  link_pattern: '(?i)^https://www\.imf\.org/en/publications/(weo|gfsr|fm)/issues/\d{4}/'
+  note: imf.org now uses lower-case addresses, so the pattern ignores case.
   verified: false
