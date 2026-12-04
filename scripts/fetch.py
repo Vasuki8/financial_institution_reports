@@ -74,6 +74,7 @@ class Http:
         self.delay = delay
         self._last_hit: dict[str, float] = {}
         self._robots: dict[str, RobotFileParser | None] = {}
+        self.robots_refused: dict[str, int] = {}  # site -> HTTP status when robots.txt itself was refused
 
     def _wait(self, host: str) -> None:
         last = self._last_hit.get(host)
@@ -95,6 +96,7 @@ class Http:
                 # any other error means there is no robots.txt.
                 if r.status_code in (401, 403):
                     rp.disallow_all = True
+                    self.robots_refused[parts.netloc] = r.status_code
                 elif r.status_code >= 400:
                     rp = None
                 else:
@@ -275,7 +277,10 @@ def check_source(src: dict, http: Http) -> SourceResult:
     for url in src["urls"]:
         try:
             if not http.allowed(url):
-                errors.append(f"robots.txt disallows {url}")
+                refused = getattr(http, "robots_refused", {}).get(urlparse(url).netloc)
+                errors.append(f"the site refused to serve its robots.txt (HTTP {refused}), which counts as "
+                              f"'keep out' - usually a temporary block on GitHub's servers" if refused
+                              else f"robots.txt disallows {url}")
                 continue
             r = http.get(url)
             status = r.status

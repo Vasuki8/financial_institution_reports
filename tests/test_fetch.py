@@ -215,6 +215,9 @@ def test_robots_rules(monkeypatch):
     assert not http.allowed("https://a.example/private/x")
     assert http.allowed("https://b.example/anything")      # no robots.txt
     assert not http.allowed("https://c.example/anything")  # robots.txt forbidden -> stay out
+    assert http.robots_refused == {"c.example": 403}
+    res = fetch.check_source({"id": "c", "type": "rss", "urls": ["https://c.example/feed"]}, http)
+    assert "refused to serve its robots.txt (HTTP 403)" in res.error
 
 
 def test_rss_title_edit_is_not_a_new_report():
