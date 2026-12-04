@@ -38,14 +38,13 @@ jobs:
       - name: Run tests
         run: python -m pytest -q
 
-      - name: Configure Pages
-        id: pages
-        uses: actions/configure-pages@v6
-
+      # Runs before anything Pages-related, so data is collected and saved
+      # even if GitHub Pages has not been switched on yet.
       - name: Check sources for new reports
-        env:
-          SITE_URL: ${{ steps.pages.outputs.base_url }}
-        run: python scripts/fetch.py
+        run: |
+          owner="${GITHUB_REPOSITORY%%/*}"; name="${GITHUB_REPOSITORY#*/}"
+          export SITE_URL="https://${owner,,}.github.io/${name}/"
+          python scripts/fetch.py
 
       - name: Commit updated data
         run: |
@@ -64,6 +63,8 @@ jobs:
         with:
           path: site
 
+  # Needs Settings -> Pages -> Source: "GitHub Actions". Until then this job fails
+  # with "Not Found"; the update job above still saves the data.
   deploy:
     needs: update
     runs-on: ubuntu-latest
