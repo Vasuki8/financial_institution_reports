@@ -38,7 +38,8 @@
    "access": "Free",
    "voices": null,
    "why": "Consistent G20/advanced-economy forecasts; useful cross-check on IMF numbers.",
-   "url": "https://www.oecd.org"
+   "url": "https://www.oecd.org",
+   "not_tracked": "Its site refuses automated requests from GitHub's servers (HTTP 403)."
   },
   {
    "institution": "Bank for International Settlements (BIS)",
@@ -64,7 +65,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Go-to source for global debt totals and EM portfolio flows.",
-   "url": "https://www.iif.com"
+   "url": "https://www.iif.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "Financial Stability Board (FSB)",
@@ -116,7 +118,8 @@
    "access": "Free",
    "voices": null,
    "why": "Sets the narrative agenda for the year among CEOs and policymakers; not a market forecast.",
-   "url": "https://www.weforum.org"
+   "url": "https://www.weforum.org",
+   "not_tracked": "Its site asks automated tools not to read it (robots.txt), and the tracker respects that."
   },
   {
    "institution": "US Federal Reserve Board",
@@ -220,7 +223,8 @@
    "access": "Free",
    "voices": null,
    "why": "China credit impulse is a key driver of commodities and EM growth.",
-   "url": "http://www.pbc.gov.cn/en/"
+   "url": "http://www.pbc.gov.cn/en/",
+   "not_tracked": "Its site asks automated tools not to read it (robots.txt), and the tracker respects that."
   },
   {
    "institution": "Swiss National Bank",
@@ -259,7 +263,8 @@
    "access": "Free",
    "voices": "V. Anantha Nageswaran (Chief Economic Adviser)",
    "why": "The government's official read on growth, fiscal path and reforms – the baseline for Indian strategists.",
-   "url": "https://www.indiabudget.gov.in"
+   "url": "https://www.indiabudget.gov.in",
+   "not_tracked": "Its site asks automated tools not to read it (robots.txt), and the tracker respects that."
   },
   {
    "institution": "US Treasury",
@@ -285,7 +290,8 @@
    "access": "Free",
    "voices": null,
    "why": "Non-partisan deficit and debt projections that frame the US term-premium debate.",
-   "url": "https://www.cbo.gov"
+   "url": "https://www.cbo.gov",
+   "not_tracked": "Its site asks automated tools not to read it (robots.txt), and the tracker respects that."
   },
   {
    "institution": "National Bureau of Economic Research (NBER)",
@@ -311,7 +317,8 @@
    "access": "Free",
    "voices": null,
    "why": "Primary Canadian data source behind every bank economist's forecast.",
-   "url": "https://www.statcan.gc.ca"
+   "url": "https://www.statcan.gc.ca",
+   "not_tracked": "Its only working feed lists website updates, not The Daily's data releases."
   },
   {
    "institution": "Parliamentary Budget Officer (Canada)",
@@ -350,7 +357,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Most detailed provincial forecasts in Canada.",
-   "url": "https://www.conferenceboard.ca"
+   "url": "https://www.conferenceboard.ca",
+   "not_tracked": "Its site didn't answer automated requests from GitHub's servers (SSLError)."
   },
   {
    "institution": "OSFI (Canada)",
@@ -389,7 +397,8 @@
    "access": "Free",
    "voices": null,
    "why": "Primary Indian macro data (new GDP and CPI base series introduced in 2026).",
-   "url": "https://www.mospi.gov.in"
+   "url": "https://www.mospi.gov.in",
+   "not_tracked": "Its pages come back almost empty to automated readers (a script-only page or a bot check)."
   },
   {
    "institution": "Goldman Sachs Research",
@@ -402,7 +411,8 @@
    "access": "Partly free",
    "voices": "Jan Hatzius (chief economist); Ben Snider (chief US equity strategist); Peter Oppenheimer (chief global equity strategist)",
    "why": "Most-quoted sell-side macro team; its forecasts are de facto consensus for many investors.",
-   "url": "https://www.goldmansachs.com/insights"
+   "url": "https://www.goldmansachs.com/insights",
+   "not_tracked": "Its site refuses automated requests from GitHub's servers (HTTP 403)."
   },
   {
    "institution": "Morgan Stanley Research",
@@ -415,7 +425,8 @@
    "access": "Partly free",
    "voices": "Mike Wilson (CIO & chief US equity strategist)",
    "why": "Wilson's S&P 500 calls and the free daily podcast are widely followed signals of Street thinking.",
-   "url": "https://www.morganstanley.com/insights"
+   "url": "https://www.morganstanley.com/insights",
+   "not_tracked": "Its site timed out when read from GitHub's servers."
   },
   {
    "institution": "BofA Global Research",
@@ -428,7 +439,8 @@
    "access": "Client-only",
    "voices": "Michael Hartnett (chief investment strategist)",
    "why": "The FMS is the best-known gauge of professional positioning – most useful as a contrarian signal at extremes.",
-   "url": "https://business.bofa.com"
+   "url": "https://business.bofa.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "Jefferies",
@@ -441,7 +453,8 @@
    "access": "Client-only",
    "voices": "Christopher Wood (global head of equity strategy)",
    "why": "Hugely influential among Asia and India investors; his model-portfolio changes are widely reported.",
-   "url": "https://www.jefferies.com"
+   "url": "https://www.jefferies.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "RBC Economics & Thought Leadership",
@@ -467,7 +480,8 @@
    "access": "Client-only",
    "voices": "Sanjeev Prasad (MD & co-head)",
    "why": "Its Nifty earnings forecasts and valuation warnings are among the most cited on Dalal Street.",
-   "url": "https://kie.kotak.com"
+   "url": "https://kie.kotak.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "Morgan Stanley – India Equity Strategy",
@@ -480,7 +494,8 @@
    "access": "Client-only",
    "voices": "Ridham Desai (MD & chief India equity strategist)",
    "why": "Most widely reported foreign-broker Sensex targets.",
-   "url": "https://www.morganstanley.com/insights"
+   "url": "https://www.morganstanley.com/insights",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "J.P. Morgan Global Research",
@@ -519,7 +534,8 @@
    "access": "Client-only",
    "voices": null,
    "why": "Known for rigorous, long-form company and sector work, including India.",
-   "url": "https://www.bernsteinresearch.com"
+   "url": "https://www.bernsteinresearch.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "TD Economics",
@@ -545,7 +561,8 @@
    "access": "Free",
    "voices": "Douglas Porter (chief economist)",
    "why": "Readable weekly overview of Canada/US macro.",
-   "url": "https://economics.bmo.com"
+   "url": "https://economics.bmo.com",
+   "not_tracked": "Its site asks automated tools not to read it (robots.txt), and the tracker respects that."
   },
   {
    "institution": "CIBC Capital Markets Economics",
@@ -584,7 +601,8 @@
    "access": "Free",
    "voices": "Soumya Kanti Ghosh (group chief economic adviser)",
    "why": "Free, fast takes on RBI policy, inflation and GDP from India's largest bank.",
-   "url": "https://sbi.bank.in/en/web/sbi-in-the-news/research-desk"
+   "url": "https://sbi.bank.in/en/web/sbi-in-the-news/research-desk",
+   "not_tracked": "Its research page comes back as an empty placeholder to automated readers."
   },
   {
    "institution": "Motilal Oswal Financial Services",
@@ -597,7 +615,8 @@
    "access": "Free",
    "voices": "Raamdeo Agrawal (chairman & co-founder)",
    "why": "30-year study of India's biggest wealth creators – a classic for long-term stock pickers.",
-   "url": "https://www.motilaloswal.com/wealth-creation-study"
+   "url": "https://www.motilaloswal.com/wealth-creation-study",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "Barclays Research",
@@ -610,7 +629,8 @@
    "access": "Client-only",
    "voices": null,
    "why": "Long-running UK/US asset-return dataset; strong rates and credit research.",
-   "url": "https://www.ib.barclays"
+   "url": "https://www.ib.barclays",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "HSBC Global Research",
@@ -623,7 +643,8 @@
    "access": "Client-only",
    "voices": null,
    "why": "Strongest European bank on Asia, India and EM flows.",
-   "url": "https://www.research.hsbc.com"
+   "url": "https://www.research.hsbc.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "Deutsche Bank Research Institute",
@@ -636,7 +657,8 @@
    "access": "Partly free",
    "voices": "Jim Reid (global head of macro & thematic research)",
    "why": "The Long-Term Study (21st edition, Nov 2026) is free and is a superb 200-year returns almanac.",
-   "url": "https://www.dbresearch.com"
+   "url": "https://www.dbresearch.com",
+   "not_tracked": "Its old research site and feed are gone (HTTP 410), and the new pages aren't readable without scripts."
   },
   {
    "institution": "Société Générale Cross Asset Research",
@@ -649,7 +671,8 @@
    "access": "Client-only",
    "voices": "Albert Edwards (global strategist)",
    "why": "Edwards is the best-known perma-bear – read as a disciplined counter-argument to bullish consensus.",
-   "url": "https://www.societegenerale.com"
+   "url": "https://www.societegenerale.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "BNP Paribas Economic Research",
@@ -688,7 +711,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Largest global wealth manager's house view – shapes how private-bank money is positioned.",
-   "url": "https://www.ubs.com"
+   "url": "https://www.ubs.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "Nomura",
@@ -701,7 +725,8 @@
    "access": "Client-only",
    "voices": null,
    "why": "Leading voice on Japan, BoJ policy and Asian macro.",
-   "url": "https://www.nomura.com"
+   "url": "https://www.nomura.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "Evercore ISI",
@@ -714,7 +739,8 @@
    "access": "Client-only",
    "voices": null,
    "why": "Consistently top-ranked US macro/economics team in institutional investor polls.",
-   "url": "https://www.evercore.com"
+   "url": "https://www.evercore.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "Wells Fargo (Economics & Investment Institute)",
@@ -727,7 +753,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Free, clear US macro commentary.",
-   "url": "https://www.wellsfargo.com"
+   "url": "https://www.wellsfargo.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "National Bank Financial – Economics & Strategy",
@@ -740,7 +767,8 @@
    "access": "Free",
    "voices": null,
    "why": "Quebec-centric but solid national coverage.",
-   "url": "https://www.nbc.ca"
+   "url": "https://www.nbc.ca",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "Desjardins Economic Studies",
@@ -753,7 +781,8 @@
    "access": "Free",
    "voices": null,
    "why": "Best source for Quebec-specific forecasts.",
-   "url": "https://www.desjardins.com"
+   "url": "https://www.desjardins.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "Ambit Capital",
@@ -766,7 +795,8 @@
    "access": "Client-only",
    "voices": null,
    "why": "Known for accounting-quality screens on Indian companies.",
-   "url": "https://www.ambit.co"
+   "url": "https://www.ambit.co",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "ICICI Securities",
@@ -779,7 +809,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Large domestic broker; conference transcripts gather India's top fund managers.",
-   "url": "https://www.icicisecurities.com"
+   "url": "https://www.icicisecurities.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "Standard Chartered",
@@ -805,7 +836,8 @@
    "access": "Free",
    "voices": null,
    "why": "Deliberately low-probability tail scenarios – a useful stress-test list, not a forecast.",
-   "url": "https://www.home.saxo"
+   "url": "https://www.home.saxo",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "Rabobank (RaboResearch)",
@@ -818,7 +850,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Top-tier on agricultural commodities and food inflation.",
-   "url": "https://www.rabobank.com"
+   "url": "https://www.rabobank.com",
+   "not_tracked": "Its site asks automated tools not to read it (robots.txt), and the tracker respects that."
   },
   {
    "institution": "CICC (China International Capital Corp.)",
@@ -831,7 +864,8 @@
    "access": "Client-only",
    "voices": null,
    "why": "The leading domestic view on Chinese policy and markets.",
-   "url": "https://en.cicc.com"
+   "url": "https://en.cicc.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "CLSA",
@@ -844,7 +878,8 @@
    "access": "Client-only",
    "voices": null,
    "why": "Long-established Asia-focused broker with large India coverage.",
-   "url": "https://www.clsa.com"
+   "url": "https://www.clsa.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "DBS Group Research",
@@ -857,7 +892,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Southeast Asia and Singapore specialist.",
-   "url": "https://www.dbs.com"
+   "url": "https://www.dbs.com",
+   "not_tracked": "Its site asks automated tools not to read it (robots.txt), and the tracker respects that."
   },
   {
    "institution": "Macquarie",
@@ -870,7 +906,8 @@
    "access": "Client-only",
    "voices": null,
    "why": "Strong on commodities and Asia-Pacific.",
-   "url": "https://www.macquarie.com"
+   "url": "https://www.macquarie.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "BlackRock Investment Institute",
@@ -896,7 +933,8 @@
    "access": "Free",
    "voices": "Joe Davis (global chief economist)",
    "why": "Sober, long-horizon return expectations; good antidote to short-term noise.",
-   "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vanguard-economic-market-outlook.html"
+   "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vanguard-economic-market-outlook.html",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "J.P. Morgan Asset & Wealth Management",
@@ -909,7 +947,8 @@
    "access": "Free",
    "voices": "David Kelly (chief global strategist); Michael Cembalest (chairman of market & investment strategy); John Bilton (LTCMA)",
    "why": "The Guide is the most-used free chart book in the industry; LTCMA (31st edition) is a benchmark for 10–15-year returns.",
-   "url": "https://am.jpmorgan.com"
+   "url": "https://am.jpmorgan.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "PIMCO",
@@ -948,7 +987,8 @@
    "access": "Free",
    "voices": null,
    "why": "Long-horizon active-equity perspective.",
-   "url": "https://www.capitalgroup.com"
+   "url": "https://www.capitalgroup.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "State Street Investment Management (formerly SSGA) & State Street Global Markets",
@@ -961,7 +1001,8 @@
    "access": "Free",
    "voices": null,
    "why": "Custodian data gives a rare view of real institutional risk appetite.",
-   "url": "https://www.ssga.com"
+   "url": "https://www.ssga.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "RBC Global Asset Management",
@@ -974,7 +1015,8 @@
    "access": "Free",
    "voices": null,
    "why": "Canada's largest asset manager's house view.",
-   "url": "https://www.rbcgam.com"
+   "url": "https://www.rbcgam.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "ICICI Prudential AMC",
@@ -987,7 +1029,8 @@
    "access": "Free",
    "voices": "S. Naren (ED & CIO)",
    "why": "Naren's contrarian valuation calls are closely watched by Indian MF investors.",
-   "url": "https://www.icicipruamc.com"
+   "url": "https://www.icicipruamc.com",
+   "not_tracked": "Its site refuses automated requests from GitHub's servers (HTTP 406)."
   },
   {
    "institution": "HDFC AMC",
@@ -1000,7 +1043,8 @@
    "access": "Free",
    "voices": "Navneet Munot (MD & CEO)",
    "why": "One of India's largest fund houses; Munot is a leading voice on financialisation of savings.",
-   "url": "https://www.hdfcfund.com"
+   "url": "https://www.hdfcfund.com",
+   "not_tracked": "Its site asks automated tools not to read it (robots.txt), and the tracker respects that."
   },
   {
    "institution": "Kotak Mahindra AMC",
@@ -1013,7 +1057,8 @@
    "access": "Free",
    "voices": "Nilesh Shah (MD)",
    "why": "Shah is one of the most-quoted fund-industry voices in Indian media.",
-   "url": "https://www.kotakmf.com"
+   "url": "https://www.kotakmf.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "Schroders",
@@ -1026,7 +1071,8 @@
    "access": "Free",
    "voices": null,
    "why": "Transparent, model-driven long-run return assumptions.",
-   "url": "https://www.schroders.com"
+   "url": "https://www.schroders.com",
+   "not_tracked": "Its insights pages came back without any report links when read from GitHub (likely bot protection)."
   },
   {
    "institution": "Amundi Investment Institute",
@@ -1052,7 +1098,8 @@
    "access": "Free",
    "voices": null,
    "why": "Institutional-consultant view used by pension funds.",
-   "url": "https://www.mercer.com"
+   "url": "https://www.mercer.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "Goldman Sachs Asset Management",
@@ -1065,7 +1112,8 @@
    "access": "Free",
    "voices": null,
    "why": "Buy-side complement to GS Research.",
-   "url": "https://am.gs.com"
+   "url": "https://am.gs.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "T. Rowe Price",
@@ -1091,7 +1139,8 @@
    "access": "Free",
    "voices": null,
    "why": "Solid multi-asset and ETF-flow perspective.",
-   "url": "https://www.invesco.com"
+   "url": "https://www.invesco.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "Franklin Templeton Institute",
@@ -1104,7 +1153,8 @@
    "access": "Free",
    "voices": null,
    "why": "Broad cross-asset views, strong on EM.",
-   "url": "https://www.franklintempleton.com"
+   "url": "https://www.franklintempleton.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "AllianceBernstein",
@@ -1117,7 +1167,8 @@
    "access": "Free",
    "voices": null,
    "why": "Strong fixed-income and multi-asset research.",
-   "url": "https://www.alliancebernstein.com"
+   "url": "https://www.alliancebernstein.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "Northern Trust Asset Management",
@@ -1130,7 +1181,8 @@
    "access": "Free",
    "voices": null,
    "why": "Another credible long-run return yardstick.",
-   "url": "https://www.northerntrust.com"
+   "url": "https://www.northerntrust.com",
+   "not_tracked": "Its site didn't answer automated requests from GitHub's servers (ReadTimeout)."
   },
   {
    "institution": "Wellington Management",
@@ -1156,7 +1208,8 @@
    "access": "Free",
    "voices": null,
    "why": "India's largest AMC by assets.",
-   "url": "https://www.sbimf.com"
+   "url": "https://www.sbimf.com",
+   "not_tracked": "Its pages come back almost empty to automated readers (a script-only page or a bot check)."
   },
   {
    "institution": "PPFAS Mutual Fund",
@@ -1169,7 +1222,8 @@
    "access": "Free",
    "voices": "Rajeev Thakkar (CIO)",
    "why": "Value-oriented, unusually transparent commentary.",
-   "url": "https://amc.ppfas.com"
+   "url": "https://amc.ppfas.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "DSP Mutual Fund",
@@ -1195,7 +1249,8 @@
    "access": "Free",
    "voices": null,
    "why": "Large AMC; strong retail and ETF presence.",
-   "url": "https://mf.nipponindiaim.com"
+   "url": "https://mf.nipponindiaim.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "Marcellus Investment Managers",
@@ -1208,7 +1263,8 @@
    "access": "Free",
    "voices": "Saurabh Mukherjea (founder & CIO)",
    "why": "Influential quality-investing philosophy and India long-term themes.",
-   "url": "https://marcellus.in"
+   "url": "https://marcellus.in",
+   "not_tracked": "Its feed stopped updating in 2019, and the newsletter list isn't readable without scripts."
   },
   {
    "institution": "Janus Henderson",
@@ -1221,7 +1277,8 @@
    "access": "Free",
    "voices": null,
    "why": "Useful global dividend tracking.",
-   "url": "https://www.janushenderson.com"
+   "url": "https://www.janushenderson.com",
+   "not_tracked": "Its site asks automated tools not to read it (robots.txt), and the tracker respects that."
   },
   {
    "institution": "Robeco",
@@ -1260,7 +1317,8 @@
    "access": "Free",
    "voices": null,
    "why": "Swiss long-horizon return forecasts.",
-   "url": "https://am.pictet"
+   "url": "https://am.pictet",
+   "not_tracked": "Its site asks automated tools not to read it (robots.txt), and the tracker respects that."
   },
   {
    "institution": "Julius Baer",
@@ -1273,7 +1331,8 @@
    "access": "Free",
    "voices": null,
    "why": "Private-bank lens on wealth and long-term themes.",
-   "url": "https://www.juliusbaer.com"
+   "url": "https://www.juliusbaer.com",
+   "not_tracked": "Its site refuses automated requests from GitHub's servers (HTTP 403)."
   },
   {
    "institution": "Oaktree Capital Management",
@@ -1377,7 +1436,8 @@
    "access": "Free (registration)",
    "voices": null,
    "why": "Valuation-based expected returns across asset classes.",
-   "url": "https://www.researchaffiliates.com"
+   "url": "https://www.researchaffiliates.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "Blackstone",
@@ -1390,7 +1450,8 @@
    "access": "Free",
    "voices": null,
    "why": "View from the largest alternatives manager, esp. real estate and private credit.",
-   "url": "https://www.blackstone.com/insights"
+   "url": "https://www.blackstone.com/insights",
+   "not_tracked": "Its site asks automated tools not to read it (robots.txt), and the tracker respects that."
   },
   {
    "institution": "Man Group (Man Institute)",
@@ -1403,7 +1464,8 @@
    "access": "Free",
    "voices": null,
    "why": "Systematic/quant hedge-fund perspective.",
-   "url": "https://www.man.com"
+   "url": "https://www.man.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "Bloomberg Economics & Bloomberg Intelligence",
@@ -1416,7 +1478,8 @@
    "access": "Paid subscription",
    "voices": null,
    "why": "Terminal-based research; Bloomberg's annual 'everything Wall Street expects' compilation of year-ahead outlooks is a great shortcut.",
-   "url": "https://www.bloomberg.com"
+   "url": "https://www.bloomberg.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "Morningstar Research",
@@ -1429,7 +1492,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Independent stock valuations and the classic study of investor behaviour gaps.",
-   "url": "https://www.morningstar.com"
+   "url": "https://www.morningstar.com",
+   "not_tracked": "Its site refuses automated requests from GitHub's servers (HTTP 403)."
   },
   {
    "institution": "Yardeni Research",
@@ -1442,7 +1506,8 @@
    "access": "Partly free",
    "voices": "Ed Yardeni (president)",
    "why": "Long-running 'Roaring 2020s' bull case; excellent free charts on earnings and valuations.",
-   "url": "https://www.yardeni.com"
+   "url": "https://www.yardeni.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "Moody's Analytics",
@@ -1455,7 +1520,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Widely quoted US macro forecasts and scenario models.",
-   "url": "https://www.moodys.com"
+   "url": "https://www.moodys.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "BCA Research",
@@ -1468,7 +1534,8 @@
    "access": "Paid subscription",
    "voices": null,
    "why": "Montreal-based, 75+-year-old macro house; its annual outlook is a staple of institutional reading.",
-   "url": "https://www.bcaresearch.com"
+   "url": "https://www.bcaresearch.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "CMIE (Centre for Monitoring Indian Economy)",
@@ -1481,7 +1548,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Independent high-frequency India data, especially jobs.",
-   "url": "https://www.cmie.com"
+   "url": "https://www.cmie.com",
+   "not_tracked": "Its site asks automated tools not to read it (robots.txt), and the tracker respects that."
   },
   {
    "institution": "Capital Economics",
@@ -1494,7 +1562,8 @@
    "access": "Paid subscription",
    "voices": null,
    "why": "Independent macro forecasts frequently quoted in financial press.",
-   "url": "https://www.capitaleconomics.com"
+   "url": "https://www.capitaleconomics.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "Oxford Economics",
@@ -1520,7 +1589,8 @@
    "access": "Paid subscription",
    "voices": null,
    "why": "One of the best independent sources on China.",
-   "url": "https://research.gavekal.com"
+   "url": "https://research.gavekal.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "Ned Davis Research",
@@ -1533,7 +1603,8 @@
    "access": "Paid subscription",
    "voices": null,
    "why": "Data-driven market-timing and sentiment indicators.",
-   "url": "https://www.ndr.com"
+   "url": "https://www.ndr.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "Fundstrat Global Advisors",
@@ -1546,7 +1617,8 @@
    "access": "Paid subscription",
    "voices": "Tom Lee (co-founder & head of research)",
    "why": "Prominent bullish voice on US equities and crypto.",
-   "url": "https://fundstrat.com"
+   "url": "https://fundstrat.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "Strategas (Baird)",
@@ -1559,7 +1631,8 @@
    "access": "Paid subscription",
    "voices": null,
    "why": "Policy-to-markets translation.",
-   "url": "https://www.strategas.com"
+   "url": "https://www.strategas.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "CFRA Research",
@@ -1572,7 +1645,8 @@
    "access": "Paid subscription",
    "voices": null,
    "why": "Independent stock and sector ratings.",
-   "url": "https://www.cfraresearch.com"
+   "url": "https://www.cfraresearch.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "Renaissance Capital",
@@ -1598,7 +1672,8 @@
    "access": "Paid subscription",
    "voices": null,
    "why": "Montreal-based macro house.",
-   "url": "https://www.alpinemacro.com"
+   "url": "https://www.alpinemacro.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "MRB Partners",
@@ -1611,7 +1686,8 @@
    "access": "Paid subscription",
    "voices": null,
    "why": "Montreal-based independent macro research.",
-   "url": "https://www.mrbpartners.com"
+   "url": "https://www.mrbpartners.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "Veritas Investment Research",
@@ -1624,7 +1700,8 @@
    "access": "Paid subscription",
    "voices": null,
    "why": "Independent, accounting-focused Canadian equity research.",
-   "url": "https://www.veritascorp.com"
+   "url": "https://www.veritascorp.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "Value Research",
@@ -1650,7 +1727,8 @@
    "access": "Paid subscription",
    "voices": null,
    "why": "Independent European macro house.",
-   "url": "https://www.tslombard.com"
+   "url": "https://www.tslombard.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "CrossBorder Capital",
@@ -1663,7 +1741,8 @@
    "access": "Paid subscription",
    "voices": "Michael Howell (founder & CEO)",
    "why": "The best-known global liquidity-cycle framework.",
-   "url": "https://www.crossbordercapital.com"
+   "url": "https://www.crossbordercapital.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "Absolute Strategy Research",
@@ -1676,7 +1755,8 @@
    "access": "Paid subscription",
    "voices": null,
    "why": "Independent asset-allocation views.",
-   "url": "https://www.absolute-strategy.com"
+   "url": "https://www.absolute-strategy.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "Variant Perception",
@@ -1689,7 +1769,8 @@
    "access": "Paid subscription",
    "voices": null,
    "why": "Leading-indicator approach to the cycle.",
-   "url": "https://www.variantperception.com"
+   "url": "https://www.variantperception.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "Pantheon Macroeconomics",
@@ -1702,7 +1783,8 @@
    "access": "Paid subscription",
    "voices": null,
    "why": "Highly detailed data-release forecasting.",
-   "url": "https://www.pantheonmacro.com"
+   "url": "https://www.pantheonmacro.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "S&P Global Ratings",
@@ -1715,7 +1797,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Rating changes move sovereign and corporate spreads and index eligibility.",
-   "url": "https://www.spglobal.com/ratings"
+   "url": "https://www.spglobal.com/ratings",
+   "not_tracked": "Its site asks automated tools not to read it (robots.txt), and the tracker respects that."
   },
   {
    "institution": "Moody's Ratings",
@@ -1728,7 +1811,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Moody's cut the US to Aa1 in May 2025 – a reminder these actions matter.",
-   "url": "https://www.moodys.com"
+   "url": "https://www.moodys.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "Fitch Ratings",
@@ -1741,7 +1825,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Quarterly global macro outlook plus sovereign ratings.",
-   "url": "https://www.fitchratings.com"
+   "url": "https://www.fitchratings.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "Crisil (an S&P Global company)",
@@ -1754,7 +1839,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "India's largest rating agency and a key macro forecaster.",
-   "url": "https://www.crisil.com"
+   "url": "https://www.crisil.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "Morningstar DBRS",
@@ -1767,7 +1853,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Toronto-based; important for Canadian structured and bank credit.",
-   "url": "https://dbrs.morningstar.com"
+   "url": "https://dbrs.morningstar.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "ICRA (Moody's affiliate)",
@@ -1780,7 +1867,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Frequently quoted on GDP, inflation and banking-sector trends.",
-   "url": "https://www.icra.in"
+   "url": "https://www.icra.in",
+   "not_tracked": "Its research pages returned errors to automated requests from GitHub's servers (HTTP 404, 502)."
   },
   {
    "institution": "CareEdge Ratings",
@@ -1793,7 +1881,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Third major Indian rating agency.",
-   "url": "https://www.careratings.com"
+   "url": "https://www.careratings.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "India Ratings & Research (Fitch Group)",
@@ -1806,7 +1895,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Fitch's Indian arm.",
-   "url": "https://www.indiaratings.co.in"
+   "url": "https://www.indiaratings.co.in",
+   "not_tracked": "Its pages come back almost empty to automated readers (a script-only page or a bot check)."
   },
   {
    "institution": "Institute for Supply Management (ISM)",
@@ -1819,7 +1909,8 @@
    "access": "Free",
    "voices": null,
    "why": "Earliest hard read on the US business cycle each month.",
-   "url": "https://www.ismworld.org"
+   "url": "https://www.ismworld.org",
+   "not_tracked": "Its pages come back almost empty to automated readers (a script-only page or a bot check)."
   },
   {
    "institution": "S&P Global PMI",
@@ -1832,7 +1923,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "The standard global purchasing-managers' surveys.",
-   "url": "https://www.pmi.spglobal.com"
+   "url": "https://www.pmi.spglobal.com",
+   "not_tracked": "Its site asks automated tools not to read it (robots.txt), and the tracker respects that."
   },
   {
    "institution": "FactSet",
@@ -1858,7 +1950,8 @@
    "access": "Free",
    "voices": null,
    "why": "SPIVA shows how often active funds lag their benchmark (incl. India & Canada scorecards).",
-   "url": "https://www.spglobal.com/spdji"
+   "url": "https://www.spglobal.com/spdji",
+   "not_tracked": "Its site asks automated tools not to read it (robots.txt), and the tracker respects that."
   },
   {
    "institution": "MSCI",
@@ -1871,7 +1964,8 @@
    "access": "Free",
    "voices": null,
    "why": "Index weight changes drive large passive flows into and out of countries.",
-   "url": "https://www.msci.com"
+   "url": "https://www.msci.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "The Conference Board",
@@ -1897,7 +1991,8 @@
    "access": "Free",
    "voices": null,
    "why": "Domestic SIP flows are now a key support for Indian equities.",
-   "url": "https://www.amfiindia.com"
+   "url": "https://www.amfiindia.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "LSEG (formerly Refinitiv)",
@@ -1910,7 +2005,8 @@
    "access": "Paid subscription",
    "voices": null,
    "why": "Consensus estimates and fund-flow data underpinning much research.",
-   "url": "https://www.lseg.com"
+   "url": "https://www.lseg.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "EPFR",
@@ -1923,7 +2019,8 @@
    "access": "Paid subscription",
    "voices": null,
    "why": "Source behind most 'money flowing into X' headlines.",
-   "url": "https://epfr.com"
+   "url": "https://epfr.com",
+   "not_tracked": "Its research is for paying subscribers or clients, so there is no public list to watch."
   },
   {
    "institution": "FTSE Russell (LSEG)",
@@ -1936,7 +2033,8 @@
    "access": "Free",
    "voices": null,
    "why": "Index inclusions and reconstitutions move passive money.",
-   "url": "https://www.lseg.com/en/ftse-russell"
+   "url": "https://www.lseg.com/en/ftse-russell",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "University of Michigan Surveys of Consumers",
@@ -1949,7 +2047,8 @@
    "access": "Free",
    "voices": null,
    "why": "Inflation-expectation readings the Fed watches.",
-   "url": "https://www.sca.isr.umich.edu"
+   "url": "https://www.sca.isr.umich.edu",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "Investment Company Institute (ICI)",
@@ -1975,7 +2074,8 @@
    "access": "Free",
    "voices": null,
    "why": "Retail sentiment – most useful at extremes as a contrarian gauge.",
-   "url": "https://www.aaii.com/sentimentsurvey"
+   "url": "https://www.aaii.com/sentimentsurvey",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "CME FedWatch",
@@ -1988,7 +2088,8 @@
    "access": "Free",
    "voices": null,
    "why": "What the market is pricing for the Fed, versus what economists say.",
-   "url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html"
+   "url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html",
+   "not_tracked": "Its site didn't answer automated requests from GitHub's servers (ReadTimeout)."
   },
   {
    "institution": "Canadian Real Estate Association (CREA)",
@@ -2001,7 +2102,8 @@
    "access": "Free",
    "voices": null,
    "why": "Headline Canadian housing data.",
-   "url": "https://www.crea.ca"
+   "url": "https://www.crea.ca",
+   "not_tracked": "Its only feed carries its podcast, not the monthly housing statistics."
   },
   {
    "institution": "National Stock Exchange of India (NSE)",
@@ -2014,7 +2116,8 @@
    "access": "Free",
    "voices": null,
    "why": "Best free source on Indian investor participation and ownership trends.",
-   "url": "https://www.nseindia.com"
+   "url": "https://www.nseindia.com",
+   "not_tracked": "Its site didn't answer automated requests from GitHub's servers (ReadTimeout)."
   },
   {
    "institution": "Boston Consulting Group (BCG)",
@@ -2027,7 +2130,8 @@
    "access": "Free",
    "voices": null,
    "why": "Industry economics of wealth and asset management.",
-   "url": "https://www.bcg.com"
+   "url": "https://www.bcg.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "McKinsey & Company / McKinsey Global Institute",
@@ -2053,7 +2157,8 @@
    "access": "Free",
    "voices": null,
    "why": "The benchmark annual read on PE deals, exits and returns.",
-   "url": "https://www.bain.com"
+   "url": "https://www.bain.com",
+   "not_tracked": "Its insights page builds the article list with scripts; only topic pages are visible."
   },
   {
    "institution": "Capgemini Research Institute",
@@ -2079,7 +2184,8 @@
    "access": "Free",
    "voices": null,
    "why": "Reference data on household wealth and millionaires by country.",
-   "url": "https://www.ubs.com/gwr"
+   "url": "https://www.ubs.com/gwr",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "UBS – Global Investment Returns Yearbook",
@@ -2092,7 +2198,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "The definitive long-run equity/bond/bill return dataset across countries.",
-   "url": "https://www.ubs.com/global/en/investment-bank/insights-and-data/articles/global-investment-returns-yearbook-2026/"
+   "url": "https://www.ubs.com/global/en/investment-bank/insights-and-data/articles/global-investment-returns-yearbook-2026/",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "Preqin (part of BlackRock)",
@@ -2105,7 +2212,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Leading private-markets database.",
-   "url": "https://www.preqin.com"
+   "url": "https://www.preqin.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "PitchBook (Morningstar)",
@@ -2118,7 +2226,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Standard source for venture and PE deal data.",
-   "url": "https://pitchbook.com"
+   "url": "https://pitchbook.com",
+   "not_tracked": "Its site refuses automated requests from GitHub's servers (HTTP 403)."
   },
   {
    "institution": "PwC",
@@ -2131,7 +2240,8 @@
    "access": "Free",
    "voices": null,
    "why": "CEO sentiment and industry structure.",
-   "url": "https://www.pwc.com"
+   "url": "https://www.pwc.com",
+   "not_tracked": "Its site asks automated tools not to read it (robots.txt), and the tracker respects that."
   },
   {
    "institution": "Thinking Ahead Institute (WTW)",
@@ -2144,7 +2254,8 @@
    "access": "Free",
    "voices": null,
    "why": "Sizing of global pension and asset-management industry.",
-   "url": "https://www.thinkingaheadinstitute.org"
+   "url": "https://www.thinkingaheadinstitute.org",
+   "not_tracked": "Its research page links topic hubs rather than individual dated papers."
   },
   {
    "institution": "Cambridge Associates",
@@ -2170,7 +2281,8 @@
    "access": "Free",
    "voices": null,
    "why": "Data-heavy private-markets outlook.",
-   "url": "https://www.hamiltonlane.com"
+   "url": "https://www.hamiltonlane.com",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "Knight Frank",
@@ -2196,7 +2308,8 @@
    "access": "Free",
    "voices": null,
    "why": "Household financial-asset data across ~60 countries.",
-   "url": "https://www.allianz.com"
+   "url": "https://www.allianz.com",
+   "not_tracked": "Its site refuses automated requests from GitHub's servers (HTTP 403)."
   },
   {
    "institution": "Swiss Re Institute",
@@ -2222,7 +2335,8 @@
    "access": "Free",
    "voices": null,
    "why": "Canada's largest pension fund; a 'Maple 8' bellwether.",
-   "url": "https://www.cppinvestments.com"
+   "url": "https://www.cppinvestments.com",
+   "not_tracked": "Its site answers automated requests with an empty holding page (HTTP 202, a bot check)."
   },
   {
    "institution": "Norges Bank Investment Management (NBIM)",
@@ -2248,7 +2362,8 @@
    "access": "Free",
    "voices": null,
    "why": "Long-horizon return reporting and outlook commentary.",
-   "url": "https://www.gic.com.sg"
+   "url": "https://www.gic.com.sg",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "Temasek",
@@ -2261,7 +2376,8 @@
    "access": "Free",
    "voices": null,
    "why": "Asia-focused sovereign investor's positioning and themes.",
-   "url": "https://www.temasek.com.sg"
+   "url": "https://www.temasek.com.sg",
+   "not_tracked": "Its site asks automated tools not to read it (robots.txt), and the tracker respects that."
   },
   {
    "institution": "International Energy Agency (IEA)",
@@ -2274,7 +2390,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Global oil supply/demand balance – the main counterweight to OPEC's view.",
-   "url": "https://www.iea.org"
+   "url": "https://www.iea.org",
+   "not_tracked": "Its site asks automated tools not to read it (robots.txt), and the tracker respects that."
   },
   {
    "institution": "OPEC",
@@ -2287,7 +2404,8 @@
    "access": "Free",
    "voices": null,
    "why": "Producer-side view; compare with IEA to see the policy gap.",
-   "url": "https://www.opec.org"
+   "url": "https://www.opec.org",
+   "not_tracked": "Its site asks automated tools not to read it (robots.txt), and the tracker respects that."
   },
   {
    "institution": "World Gold Council",
@@ -2326,7 +2444,8 @@
    "access": "Free",
    "voices": null,
    "why": "Reference historical energy dataset.",
-   "url": "https://www.energyinst.org/statistical-review"
+   "url": "https://www.energyinst.org/statistical-review",
+   "not_tracked": "Its site asks automated tools not to read it (robots.txt), and the tracker respects that."
   },
   {
    "institution": "FAO (UN Food and Agriculture Organization)",
@@ -2352,7 +2471,8 @@
    "access": "Free",
    "voices": null,
    "why": "Moves grain and oilseed prices.",
-   "url": "https://www.usda.gov/oce/commodity/wasde"
+   "url": "https://www.usda.gov/oce/commodity/wasde",
+   "not_tracked": "Its site asks automated tools not to read it (robots.txt), and the tracker respects that."
   },
   {
    "institution": "Glassnode",
@@ -2365,7 +2485,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "On-chain positioning and holder behaviour.",
-   "url": "https://insights.glassnode.com"
+   "url": "https://insights.glassnode.com",
+   "not_tracked": "Its site refuses automated requests from GitHub's servers (HTTP 403)."
   },
   {
    "institution": "Coinbase Institutional",
@@ -2430,7 +2551,8 @@
    "access": "Free",
    "voices": null,
    "why": "Aggressively optimistic disruptive-innovation forecasts; read as the bull case.",
-   "url": "https://www.ark-invest.com"
+   "url": "https://www.ark-invest.com",
+   "not_tracked": "Its site refuses automated requests from GitHub's servers (HTTP 403)."
   },
   {
    "institution": "CoinShares",
@@ -2456,7 +2578,8 @@
    "access": "Free",
    "voices": null,
    "why": "Commercial real estate cycles by market.",
-   "url": "https://www.cbre.com/insights"
+   "url": "https://www.cbre.com/insights",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "JLL Research",
@@ -2482,7 +2605,8 @@
    "access": "Free",
    "voices": null,
    "why": "Headline US housing turnover and prices.",
-   "url": "https://www.nar.realtor"
+   "url": "https://www.nar.realtor",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "CMHC (Canada Mortgage and Housing Corp.)",
@@ -2495,7 +2619,8 @@
    "access": "Free",
    "voices": null,
    "why": "Official Canadian housing outlook.",
-   "url": "https://www.cmhc-schl.gc.ca"
+   "url": "https://www.cmhc-schl.gc.ca",
+   "not_tracked": "No feed, and its list of reports isn't in the page itself (it's loaded by scripts or behind a search), so there's nothing reliable to watch."
   },
   {
    "institution": "ANAROCK",
@@ -2508,7 +2633,8 @@
    "access": "Partly free",
    "voices": null,
    "why": "Most-cited source on Indian housing sales and inventory.",
-   "url": "https://www.anarock.com"
+   "url": "https://www.anarock.com",
+   "not_tracked": "Its site asks automated tools not to read it (robots.txt), and the tracker respects that."
   }
  ]
 }
