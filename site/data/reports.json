@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T21:45:14+00:00",
+ "generated": "2026-12-04T21:51:18+00:00",
  "sources": {
   "fed": {
    "name": "Federal Reserve – FOMC, minutes, Beige Book, FSR",
@@ -116,6 +116,150 @@
   "imf": {
    "name": "IMF – flagship publications (WEO, GFSR, Fiscal Monitor)",
    "institution": "International Monetary Fund (IMF)"
+  },
+  "worldbank": {
+   "name": "World Bank – publications",
+   "institution": "World Bank"
+  },
+  "wto": {
+   "name": "WTO – trade outlooks & statistics",
+   "institution": "World Trade Organization (WTO)"
+  },
+  "unctad": {
+   "name": "UNCTAD – publications",
+   "institution": "UNCTAD"
+  },
+  "us-treasury": {
+   "name": "US Treasury – refunding, borrowing & fiscal releases",
+   "institution": "US Treasury"
+  },
+  "pbo-canada": {
+   "name": "Parliamentary Budget Officer (Canada)",
+   "institution": "Parliamentary Budget Officer (Canada)"
+  },
+  "cdhowe": {
+   "name": "C.D. Howe Institute – publications",
+   "institution": "C.D. Howe Institute"
+  },
+  "osfi": {
+   "name": "OSFI – news & risk publications",
+   "institution": "OSFI (Canada)"
+  },
+  "sebi": {
+   "name": "SEBI – studies, reports & consultation papers",
+   "institution": "SEBI"
+  },
+  "citi-gps": {
+   "name": "Citi – insights & Citi GPS",
+   "institution": "Citi Research / Citi GPS"
+  },
+  "cibc-economics": {
+   "name": "CIBC – Thought Leadership articles",
+   "institution": "CIBC Capital Markets Economics"
+  },
+  "standard-chartered": {
+   "name": "Standard Chartered – insights",
+   "institution": "Standard Chartered"
+  },
+  "fidelity-institutional": {
+   "name": "Fidelity – market commentary & outlooks",
+   "institution": "Fidelity Investments – Asset Allocation Research"
+  },
+  "amundi": {
+   "name": "Amundi Investment Institute",
+   "institution": "Amundi Investment Institute"
+  },
+  "bnpp-am": {
+   "name": "BNP Paribas Asset Management – views",
+   "institution": "BNP Paribas Asset Management (incl. AXA IM since Jul 2025)"
+  },
+  "robeco": {
+   "name": "Robeco – insights",
+   "institution": "Robeco"
+  },
+  "dsp-mf": {
+   "name": "DSP Mutual Fund – market insights & blog",
+   "institution": "DSP Mutual Fund"
+  },
+  "aqr": {
+   "name": "AQR – research",
+   "institution": "AQR Capital Management"
+  },
+  "nbim": {
+   "name": "Norges Bank Investment Management – news & insights",
+   "institution": "Norges Bank Investment Management (NBIM)"
+  },
+  "oxford-economics": {
+   "name": "Oxford Economics",
+   "institution": "Oxford Economics"
+  },
+  "factset": {
+   "name": "FactSet Insight (Earnings Insight)",
+   "institution": "FactSet"
+  },
+  "ici": {
+   "name": "Investment Company Institute – flows & research",
+   "institution": "Investment Company Institute (ICI)"
+  },
+  "conference-board": {
+   "name": "The Conference Board – publications",
+   "institution": "The Conference Board"
+  },
+  "renaissance-ipo": {
+   "name": "Renaissance Capital – IPO news",
+   "institution": "Renaissance Capital"
+  },
+  "value-research": {
+   "name": "Value Research – stories",
+   "institution": "Value Research"
+  },
+  "mckinsey": {
+   "name": "McKinsey – insights (economics & finance)",
+   "institution": "McKinsey & Company / McKinsey Global Institute"
+  },
+  "bain": {
+   "name": "Bain & Company – insights",
+   "institution": "Bain & Company"
+  },
+  "cambridge-associates": {
+   "name": "Cambridge Associates – insights",
+   "institution": "Cambridge Associates"
+  },
+  "thinking-ahead": {
+   "name": "Thinking Ahead Institute – research papers",
+   "institution": "Thinking Ahead Institute (WTW)"
+  },
+  "swiss-re": {
+   "name": "Swiss Re Institute – research",
+   "institution": "Swiss Re Institute"
+  },
+  "fao": {
+   "name": "FAO – Food Price Index & food outlooks",
+   "institution": "FAO (UN Food and Agriculture Organization)"
+  },
+  "coinbase-institutional": {
+   "name": "Coinbase Institutional – research",
+   "institution": "Coinbase Institutional"
+  },
+  "galaxy": {
+   "name": "Galaxy Research",
+   "institution": "Galaxy Research"
+  },
+  "fidelity-digital-assets": {
+   "name": "Fidelity Digital Assets – research",
+   "institution": "Fidelity Digital Assets"
+  },
+  "coinshares": {
+   "name": "CoinShares – research",
+   "institution": "CoinShares"
+  },
+  "chainalysis": {
+   "name": "Chainalysis – blog",
+   "institution": "Chainalysis"
+  },
+  "jll": {
+   "name": "JLL – insights",
+   "institution": "JLL Research"
   }
  },
  "reports": [
