@@ -1,4 +1,560 @@
 {
- "generated": null,
- "sources": {}
+ "generated": "2026-12-04T21:22:25+00:00",
+ "sources": {
+  "fed": {
+   "name": "Federal Reserve – FOMC, minutes, Beige Book, FSR",
+   "institution": "US Federal Reserve Board",
+   "type": "rss",
+   "urls": [
+    "https://www.federalreserve.gov/feeds/press_all.xml"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "ok",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": "2026-12-04T21:22:25+00:00",
+   "items_found": 5,
+   "new_items": 0,
+   "message": null,
+   "http_status": 200
+  },
+  "nyfed-liberty-street": {
+   "name": "NY Fed – Liberty Street Economics",
+   "institution": "Federal Reserve regional banks (Atlanta, New York, Cleveland, St. Louis)",
+   "type": "rss",
+   "urls": [
+    "https://libertystreeteconomics.newyorkfed.org/feed/"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "ok",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": "2026-12-04T21:22:25+00:00",
+   "items_found": 40,
+   "new_items": 0,
+   "message": null,
+   "http_status": 200
+  },
+  "ecb-publications": {
+   "name": "ECB – publications & blog",
+   "institution": "European Central Bank (ECB)",
+   "type": "rss",
+   "urls": [
+    "https://www.ecb.europa.eu/rss/pub.html",
+    "https://www.ecb.europa.eu/rss/blog.html"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "ok",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": "2026-12-04T21:22:25+00:00",
+   "items_found": 30,
+   "new_items": 0,
+   "message": null,
+   "http_status": 200
+  },
+  "ecb-policy": {
+   "name": "ECB – monetary policy decisions",
+   "institution": "European Central Bank (ECB)",
+   "type": "rss",
+   "urls": [
+    "https://www.ecb.europa.eu/rss/press.html"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "empty",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": null,
+   "items_found": 0,
+   "new_items": 0,
+   "message": "No matching items this run. Normal for filtered or infrequent feeds; if it persists for a page source, its link_pattern may need updating.",
+   "http_status": 200
+  },
+  "boe": {
+   "name": "Bank of England – publications",
+   "institution": "Bank of England",
+   "type": "rss",
+   "urls": [
+    "https://www.bankofengland.co.uk/rss/publications"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "ok",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": "2026-12-04T21:22:25+00:00",
+   "items_found": 40,
+   "new_items": 0,
+   "message": null,
+   "http_status": 200
+  },
+  "boj": {
+   "name": "Bank of Japan – Outlook, Tankan, policy statements",
+   "institution": "Bank of Japan",
+   "type": "rss",
+   "urls": [
+    "https://www.boj.or.jp/en/rss/whatsnew.xml"
+   ],
+   "verified": "2026-12-04",
+   "note": "The BoJ feed is mostly statistics, so it is filtered to policy publications.",
+   "state": "ok",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": "2026-12-04T21:22:25+00:00",
+   "items_found": 3,
+   "new_items": 0,
+   "message": null,
+   "http_status": 200
+  },
+  "bis": {
+   "name": "BIS – publications",
+   "institution": "Bank for International Settlements (BIS)",
+   "type": "rss",
+   "urls": [
+    "https://www.bis.org/doclist/bis_fsi_publs.rss"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "ok",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": "2026-12-04T21:22:25+00:00",
+   "items_found": 20,
+   "new_items": 0,
+   "message": null,
+   "http_status": 200
+  },
+  "fsb": {
+   "name": "Financial Stability Board",
+   "institution": "Financial Stability Board (FSB)",
+   "type": "rss",
+   "urls": [
+    "https://www.fsb.org/feed/"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "ok",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": "2026-12-04T21:22:25+00:00",
+   "items_found": 10,
+   "new_items": 0,
+   "message": null,
+   "http_status": 200
+  },
+  "rbi-publications": {
+   "name": "RBI – publications",
+   "institution": "Reserve Bank of India (RBI)",
+   "type": "rss",
+   "urls": [
+    "https://rbi.org.in/Publication_rss.xml"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "error",
+   "seeded": false,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": null,
+   "last_items": null,
+   "items_found": 0,
+   "new_items": 0,
+   "message": "HTTP 418 from https://rbi.org.in/Publication_rss.xml",
+   "http_status": 418
+  },
+  "rbi-policy": {
+   "name": "RBI – policy statements, FSR, Bulletin",
+   "institution": "Reserve Bank of India (RBI)",
+   "type": "rss",
+   "urls": [
+    "https://rbi.org.in/pressreleases_rss.xml"
+   ],
+   "verified": "2026-12-04",
+   "note": "RBI posts many routine press releases (auctions, penalties), so this is filtered.",
+   "state": "empty",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": null,
+   "items_found": 0,
+   "new_items": 0,
+   "message": "No matching items this run. Normal for filtered or infrequent feeds; if it persists for a page source, its link_pattern may need updating.",
+   "http_status": 200
+  },
+  "boc": {
+   "name": "Bank of Canada – publications (MPR, FSR, surveys, staff notes)",
+   "institution": "Bank of Canada",
+   "type": "rss",
+   "urls": [
+    "https://www.bankofcanada.ca/content_type/mpr/feed/",
+    "https://www.bankofcanada.ca/content_type/fsr/feed/",
+    "https://www.bankofcanada.ca/content_type/publications/feed/"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "ok",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": "2026-12-04T21:22:25+00:00",
+   "items_found": 29,
+   "new_items": 0,
+   "message": null,
+   "http_status": 200
+  },
+  "boc-decisions": {
+   "name": "Bank of Canada – rate decisions",
+   "institution": "Bank of Canada",
+   "type": "rss",
+   "urls": [
+    "https://www.bankofcanada.ca/content_type/press-releases/feed/"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "ok",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": "2026-12-04T21:22:25+00:00",
+   "items_found": 4,
+   "new_items": 0,
+   "message": null,
+   "http_status": 200
+  },
+  "rba": {
+   "name": "RBA – Statement on Monetary Policy & Financial Stability Review",
+   "institution": "Reserve Bank of Australia",
+   "type": "rss",
+   "urls": [
+    "https://www.rba.gov.au/rss/rss-cb-smp.xml",
+    "https://www.rba.gov.au/rss/rss-cb-fsr.xml"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "ok",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": "2026-12-04T21:22:25+00:00",
+   "items_found": 2,
+   "new_items": 0,
+   "message": null,
+   "http_status": 200
+  },
+  "cbo": {
+   "name": "CBO – outlooks and budget reviews",
+   "institution": "Congressional Budget Office (CBO)",
+   "type": "rss",
+   "urls": [
+    "https://www.cbo.gov/publications/all/rss.xml"
+   ],
+   "verified": "2026-12-04",
+   "note": "Filtered to skip individual bill cost estimates.",
+   "state": "error",
+   "seeded": false,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": null,
+   "last_items": null,
+   "items_found": 0,
+   "new_items": 0,
+   "message": "robots.txt disallows https://www.cbo.gov/publications/all/rss.xml",
+   "http_status": null
+  },
+  "eia": {
+   "name": "EIA – press releases (incl. Short-Term Energy Outlook)",
+   "institution": "US Energy Information Administration (EIA)",
+   "type": "rss",
+   "urls": [
+    "https://www.eia.gov/rss/press_rss.xml"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "ok",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": "2026-12-04T21:22:25+00:00",
+   "items_found": 13,
+   "new_items": 0,
+   "message": null,
+   "http_status": 200
+  },
+  "rbc-economics": {
+   "name": "RBC Economics",
+   "institution": "RBC Economics & Thought Leadership",
+   "type": "rss",
+   "urls": [
+    "https://www.rbc.com/en/economics/feed/"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "ok",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": "2026-12-04T21:22:25+00:00",
+   "items_found": 12,
+   "new_items": 0,
+   "message": null,
+   "http_status": 200
+  },
+  "ing-think": {
+   "name": "ING THINK – analysis (daily notes filtered out)",
+   "institution": "ING THINK",
+   "type": "rss",
+   "urls": [
+    "https://think.ing.com/rss/"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "ok",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": "2026-12-04T21:22:25+00:00",
+   "items_found": 8,
+   "new_items": 0,
+   "message": null,
+   "http_status": 200
+  },
+  "oaktree-memos": {
+   "name": "Howard Marks memos",
+   "institution": "Oaktree Capital Management",
+   "type": "page",
+   "urls": [
+    "https://www.oaktreecapital.com/insights/memos"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "ok",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": "2026-12-04T21:22:25+00:00",
+   "items_found": 37,
+   "new_items": 0,
+   "message": null,
+   "http_status": 200
+  },
+  "apollo-daily-spark": {
+   "name": "Apollo – The Daily Spark",
+   "institution": "Apollo Global Management",
+   "type": "page",
+   "urls": [
+    "https://www.apollo.com/insights-news/insights/daily-spark"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "ok",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": "2026-12-04T21:22:25+00:00",
+   "items_found": 10,
+   "new_items": 0,
+   "message": null,
+   "http_status": 200
+  },
+  "blackrock-bii": {
+   "name": "BlackRock Investment Institute",
+   "institution": "BlackRock Investment Institute",
+   "type": "page",
+   "urls": [
+    "https://www.blackrock.com/corporate/insights/blackrock-investment-institute"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "ok",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": "2026-12-04T21:22:25+00:00",
+   "items_found": 6,
+   "new_items": 0,
+   "message": null,
+   "http_status": 200
+  },
+  "morgan-stanley": {
+   "name": "Morgan Stanley – Insights articles",
+   "institution": "Morgan Stanley Research",
+   "type": "page",
+   "urls": [
+    "https://www.morganstanley.com/insights"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "error",
+   "seeded": false,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": null,
+   "last_items": null,
+   "items_found": 0,
+   "new_items": 0,
+   "message": "RuntimeError: request failed: HTTPSConnectionPool(host='www.morganstanley.com', port=443): Read timed out. (read timeout=25) (https://www.morganstanley.com/insights)",
+   "http_status": null
+  },
+  "wgc": {
+   "name": "World Gold Council – research",
+   "institution": "World Gold Council",
+   "type": "page",
+   "urls": [
+    "https://www.gold.org/goldhub/research"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "ok",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": "2026-12-04T21:22:25+00:00",
+   "items_found": 12,
+   "new_items": 0,
+   "message": null,
+   "http_status": 200
+  },
+  "td-economics": {
+   "name": "TD Economics",
+   "institution": "TD Economics",
+   "type": "page",
+   "urls": [
+    "https://economics.td.com/"
+   ],
+   "verified": "2026-12-04",
+   "note": "TD reuses one URL per series (e.g. ca-employment); a new title such as \"(December 2026)\" counts as a new report.",
+   "state": "ok",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": "2026-12-04T21:22:25+00:00",
+   "items_found": 12,
+   "new_items": 0,
+   "message": null,
+   "http_status": 200
+  },
+  "sbi-research": {
+   "name": "SBI Research – Ecowrap",
+   "institution": "SBI Research (State Bank of India)",
+   "type": "page",
+   "urls": [
+    "https://sbi.bank.in/en/web/sbi-in-the-news/research-desk"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "empty",
+   "seeded": false,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": null,
+   "items_found": 0,
+   "new_items": 0,
+   "message": "No matching items this run. Normal for filtered or infrequent feeds; if it persists for a page source, its link_pattern may need updating.",
+   "http_status": 200
+  },
+  "gmo": {
+   "name": "GMO – research library (featured)",
+   "institution": "GMO",
+   "type": "page",
+   "urls": [
+    "https://www.gmo.com/americas/research-library/"
+   ],
+   "verified": "2026-12-04",
+   "note": "GMO loads most of its library with JavaScript, so only featured items are visible to the tracker.",
+   "state": "ok",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": "2026-12-04T21:22:25+00:00",
+   "items_found": 3,
+   "new_items": 0,
+   "message": null,
+   "http_status": 200
+  },
+  "bridgewater": {
+   "name": "Bridgewater – research & insights",
+   "institution": "Bridgewater Associates",
+   "type": "page",
+   "urls": [
+    "https://www.bridgewater.com/research-and-insights"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "ok",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": "2026-12-04T21:22:25+00:00",
+   "items_found": 40,
+   "new_items": 0,
+   "message": null,
+   "http_status": 200
+  },
+  "kkr": {
+   "name": "KKR – insights",
+   "institution": "KKR",
+   "type": "page",
+   "urls": [
+    "https://www.kkr.com/insights"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "ok",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": "2026-12-04T21:22:25+00:00",
+   "items_found": 4,
+   "new_items": 0,
+   "message": null,
+   "http_status": 200
+  },
+  "berkshire": {
+   "name": "Berkshire Hathaway – shareholder letters",
+   "institution": "Berkshire Hathaway",
+   "type": "page",
+   "urls": [
+    "https://www.berkshirehathaway.com/letters/letters.html"
+   ],
+   "verified": "2026-12-04",
+   "note": null,
+   "state": "ok",
+   "seeded": true,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": "2026-12-04T21:22:25+00:00",
+   "items_found": 21,
+   "new_items": 0,
+   "message": null,
+   "http_status": 200
+  },
+  "imf": {
+   "name": "IMF – flagship publications (WEO, GFSR, Fiscal Monitor)",
+   "institution": "International Monetary Fund (IMF)",
+   "type": "page",
+   "urls": [
+    "https://www.imf.org/en/Publications"
+   ],
+   "verified": null,
+   "note": "Unverified – imf.org refused automated requests during setup and may block GitHub's servers too.",
+   "state": "empty",
+   "seeded": false,
+   "last_attempt": "2026-12-04T21:22:25+00:00",
+   "last_success": "2026-12-04T21:22:25+00:00",
+   "last_items": null,
+   "items_found": 0,
+   "new_items": 0,
+   "message": "No matching items this run. Normal for filtered or infrequent feeds; if it persists for a page source, its link_pattern may need updating.",
+   "http_status": 200
+  }
+ }
 }

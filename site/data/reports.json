@@ -1,5 +1,3372 @@
 {
- "generated": null,
- "sources": {},
- "reports": []
+ "generated": "2026-12-04T21:22:25+00:00",
+ "sources": {
+  "fed": {
+   "name": "Federal Reserve – FOMC, minutes, Beige Book, FSR",
+   "institution": "US Federal Reserve Board"
+  },
+  "nyfed-liberty-street": {
+   "name": "NY Fed – Liberty Street Economics",
+   "institution": "Federal Reserve regional banks (Atlanta, New York, Cleveland, St. Louis)"
+  },
+  "ecb-publications": {
+   "name": "ECB – publications & blog",
+   "institution": "European Central Bank (ECB)"
+  },
+  "ecb-policy": {
+   "name": "ECB – monetary policy decisions",
+   "institution": "European Central Bank (ECB)"
+  },
+  "boe": {
+   "name": "Bank of England – publications",
+   "institution": "Bank of England"
+  },
+  "boj": {
+   "name": "Bank of Japan – Outlook, Tankan, policy statements",
+   "institution": "Bank of Japan"
+  },
+  "bis": {
+   "name": "BIS – publications",
+   "institution": "Bank for International Settlements (BIS)"
+  },
+  "fsb": {
+   "name": "Financial Stability Board",
+   "institution": "Financial Stability Board (FSB)"
+  },
+  "rbi-publications": {
+   "name": "RBI – publications",
+   "institution": "Reserve Bank of India (RBI)"
+  },
+  "rbi-policy": {
+   "name": "RBI – policy statements, FSR, Bulletin",
+   "institution": "Reserve Bank of India (RBI)"
+  },
+  "boc": {
+   "name": "Bank of Canada – publications (MPR, FSR, surveys, staff notes)",
+   "institution": "Bank of Canada"
+  },
+  "boc-decisions": {
+   "name": "Bank of Canada – rate decisions",
+   "institution": "Bank of Canada"
+  },
+  "rba": {
+   "name": "RBA – Statement on Monetary Policy & Financial Stability Review",
+   "institution": "Reserve Bank of Australia"
+  },
+  "cbo": {
+   "name": "CBO – outlooks and budget reviews",
+   "institution": "Congressional Budget Office (CBO)"
+  },
+  "eia": {
+   "name": "EIA – press releases (incl. Short-Term Energy Outlook)",
+   "institution": "US Energy Information Administration (EIA)"
+  },
+  "rbc-economics": {
+   "name": "RBC Economics",
+   "institution": "RBC Economics & Thought Leadership"
+  },
+  "ing-think": {
+   "name": "ING THINK – analysis (daily notes filtered out)",
+   "institution": "ING THINK"
+  },
+  "oaktree-memos": {
+   "name": "Howard Marks memos",
+   "institution": "Oaktree Capital Management"
+  },
+  "apollo-daily-spark": {
+   "name": "Apollo – The Daily Spark",
+   "institution": "Apollo Global Management"
+  },
+  "blackrock-bii": {
+   "name": "BlackRock Investment Institute",
+   "institution": "BlackRock Investment Institute"
+  },
+  "morgan-stanley": {
+   "name": "Morgan Stanley – Insights articles",
+   "institution": "Morgan Stanley Research"
+  },
+  "wgc": {
+   "name": "World Gold Council – research",
+   "institution": "World Gold Council"
+  },
+  "td-economics": {
+   "name": "TD Economics",
+   "institution": "TD Economics"
+  },
+  "sbi-research": {
+   "name": "SBI Research – Ecowrap",
+   "institution": "SBI Research (State Bank of India)"
+  },
+  "gmo": {
+   "name": "GMO – research library (featured)",
+   "institution": "GMO"
+  },
+  "bridgewater": {
+   "name": "Bridgewater – research & insights",
+   "institution": "Bridgewater Associates"
+  },
+  "kkr": {
+   "name": "KKR – insights",
+   "institution": "KKR"
+  },
+  "berkshire": {
+   "name": "Berkshire Hathaway – shareholder letters",
+   "institution": "Berkshire Hathaway"
+  },
+  "imf": {
+   "name": "IMF – flagship publications (WEO, GFSR, Fiscal Monitor)",
+   "institution": "International Monetary Fund (IMF)"
+  }
+ },
+ "reports": [
+  {
+   "id": "3dd058b76f50868c",
+   "title": "Inflation worries driving BoC and Fed interest rate hikes",
+   "url": "https://www.rbc.com/en/economics/forward-guidance/inflation-worries-driving-boc-and-fed-interest-rate-hikes/",
+   "source": "rbc-economics",
+   "published": "2026-12-04T16:45:09+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "0305b8c7bf21cf30",
+   "title": "Surprising November payroll decline won’t deter the Fed from hiking",
+   "url": "https://www.rbc.com/en/economics/us-analysis/us-data-flashes/surprising-november-payroll-decline-wont-deter-the-fed-from-hiking/",
+   "source": "rbc-economics",
+   "published": "2026-12-04T15:48:08+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4b3e4b477ba99818",
+   "title": "Firmer Canadian jobs report cements BoC December rate hike",
+   "url": "https://www.rbc.com/en/economics/canadian-analysis/data-flashes/firmer-canadian-jobs-report-cements-boc-december-rate-hike/",
+   "source": "rbc-economics",
+   "published": "2026-12-04T14:55:03+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "66e61b144ce88855",
+   "title": "New legislation makes US data centres pay and speeds up energy permitting",
+   "url": "https://think.ing.com/articles/new-legislation-makes-us-data-centres-pay-and-speeds-up-energy-permitting/",
+   "source": "ing-think",
+   "published": "2026-12-04T14:45:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "03542285da8d5fec",
+   "title": "Fuel and food prices contribute to restrained Czech inflation",
+   "url": "https://think.ing.com/articles/fuel-and-food-prices-contribute-to-restrained-czech-inflation/",
+   "source": "ing-think",
+   "published": "2026-12-04T14:41:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e083e693b2aba095",
+   "title": "Estimating second-round effects in the UK with the Bernanke-Blanchard model",
+   "url": "https://www.bankofengland.co.uk/macro-technical-paper/2026/estimating-second-round-effects-in-the-uk-with-the-bernanke-blanchard-model",
+   "source": "boe",
+   "published": "2026-12-04T14:01:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "869a6cb41cc61598",
+   "title": "Dire straits: maritime oil supply shocks and inflation",
+   "url": "https://www.bankofengland.co.uk/working-paper/2026/dire-straits-maritime-oil-supply-shocks-and-inflation",
+   "source": "boe",
+   "published": "2026-12-04T14:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "69c2c1af347131b1",
+   "title": "Forecasting macroeconomic risks in the UK",
+   "url": "https://www.bankofengland.co.uk/macro-technical-paper/2026/forecasting-macroeconomic-risks-in-the-uk",
+   "source": "boe",
+   "published": "2026-12-04T14:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a788fbff52a22e6b",
+   "title": "US payrolls fall amidst weak wage growth",
+   "url": "https://think.ing.com/articles/us-payrolls-fall-amidst-weak-wage-growth/",
+   "source": "ing-think",
+   "published": "2026-12-04T13:58:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ce78ac96b8437cee",
+   "title": "THINK Ahead: An optimist’s guide to US inflation in six charts",
+   "url": "https://think.ing.com/opinions/think-ahead-an-optimist-guide-to-us-inflation-in-six-charts/",
+   "source": "ing-think",
+   "published": "2026-12-04T13:30:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "719a5edef29e8bb6",
+   "title": "Swiss National Bank preview: Inflation offers no case for a rate hike",
+   "url": "https://think.ing.com/articles/swiss-national-bank-preview-inflation-offers-no-case-for-a-rate-hike/",
+   "source": "ing-think",
+   "published": "2026-12-04T11:45:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "1c24e4cee28a355b",
+   "title": "Kazakhstan’s rate hold reinforces credibility as inflation delays further easing",
+   "url": "https://think.ing.com/snaps/kazakhstans-rate-hold-reinforces-credibility-as-inflation-delays-further-easing/",
+   "source": "ing-think",
+   "published": "2026-12-04T11:20:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "80c9904ae269061d",
+   "title": "Europe’s quiet tech champions",
+   "url": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261204~7d92320b0c.en.html",
+   "source": "ecb-publications",
+   "published": "2026-12-04T10:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "bee6494eab7580ee",
+   "title": "RBI front-loads tightening as growth holds up, but limited room for further hikes",
+   "url": "https://think.ing.com/snaps/rbi-front-loads-tightening-as-growth-holds-up-but-limited-room-for-further-hikes/",
+   "source": "ing-think",
+   "published": "2026-12-04T09:40:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a0c452795a4f2749",
+   "title": "Monthly Decision Maker Panel data - November 2026",
+   "url": "https://www.bankofengland.co.uk/decision-maker-panel/2026/november-2026",
+   "source": "boe",
+   "published": "2026-12-04T09:30:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "f79c0fe3ae06dae8",
+   "title": "French industry to the rescue as the economy struggles",
+   "url": "https://think.ing.com/articles/french-industry-to-the-rescue-as-the-economy-struggles/",
+   "source": "ing-think",
+   "published": "2026-12-04T09:23:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "14122ca9c03dad34",
+   "title": "AI firms’ FX borrowing",
+   "url": "https://www.bis.org/publications/bulletin-142-ai-firms-fx-borrowing",
+   "source": "bis",
+   "published": "2026-12-04T00:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "213c56489f0e5f46",
+   "title": "The term structure of dollar funding",
+   "url": "https://www.bis.org/publications/working-paper-1404-term-structure-dollar-funding",
+   "source": "bis",
+   "published": "2026-12-04T00:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "652400ff99565224",
+   "title": "Bank of England Weekly Report 2 December 2026",
+   "url": "https://www.bankofengland.co.uk/weekly-report/2026/2-december-2026",
+   "source": "boe",
+   "published": "2026-12-03T15:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "2318339bc1e4104f",
+   "title": "Artificial Intelligence Consortium Report 2026",
+   "url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026",
+   "source": "boe",
+   "published": "2026-12-03T10:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "524b976c3019b7de",
+   "title": "FSB Regional Consultative Group for the Middle East and North Africa meets in Cairo",
+   "url": "https://www.fsb.org/2026/12/fsb-regional-consultative-group-for-the-middle-east-and-north-africa-meets-in-cairo/",
+   "source": "fsb",
+   "published": "2026-12-03T08:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "43e8502b355a6d75",
+   "title": "Foreign demand for stablecoins and the US dollar",
+   "url": "https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar",
+   "source": "bis",
+   "published": "2026-12-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "7622a0c891456328",
+   "title": "Ready for crisis: Are we the cranes of today? Turning resolution frameworks into effective action",
+   "url": "https://www.fsb.org/2026/12/ready-for-crisis-are-we-the-cranes-of-today-turning-resolution-frameworks-into-effective-action/",
+   "source": "fsb",
+   "published": "2026-12-02T08:30:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "028b272d808b1d7f",
+   "title": "Bank of England submission to the Treasury Committee Inquiry:",
+   "url": "https://www.bankofengland.co.uk/paper/2026/boe-submission-to-the-treasury-committee-inquiry",
+   "source": "boe",
+   "published": "2026-12-02T00:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "b08da1c78ebd2758",
+   "title": "Monetary policy in a world of high debt: the role of the central bank’s balance sheet",
+   "url": "https://www.bis.org/publications/working-paper-1403-monetary-policy-world-high-debt-role-central-banks-balance-sheet",
+   "source": "bis",
+   "published": "2026-12-02T00:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4b26deb92f480ac8",
+   "title": "US themes for 2027: The cost of resilience",
+   "url": "https://www.rbc.com/en/economics/us-analysis/us-featured-analysis/us-themes-for-2027-the-cost-of-resilience/",
+   "source": "rbc-economics",
+   "published": "2026-12-01T19:37:34+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "220921996f095935",
+   "title": "The Bank of Canada and the Canadian economy",
+   "url": "https://www.bankofcanada.ca/2026/12/the-bank-of-canada-and-the-canadian-economy/",
+   "source": "boc",
+   "published": "2026-12-01T14:54:06+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c4131673a9fe7553",
+   "title": "RTGS and CHAPS annual update 2026",
+   "url": "https://www.bankofengland.co.uk/report/2026/annual-update-2026",
+   "source": "boe",
+   "published": "2026-12-01T11:35:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "de7ee06c888297cd",
+   "title": "Itchy feet, tighter budget? How households are adapting their summer holiday plans",
+   "url": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261201~7701d71c22.en.html",
+   "source": "ecb-publications",
+   "published": "2026-12-01T10:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e787970041fc7aa4",
+   "title": "A global long-run quarterly GDP database: sources, construction and validation",
+   "url": "https://www.bis.org/publications/working-paper-1402-global-long-run-quarterly-gdp-database-sources-construction-and-validation",
+   "source": "bis",
+   "published": "2026-12-01T00:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "bb4ea68346f86f33",
+   "title": "Canadian GDP growth slows in Q3 but underlying demand remains resilient",
+   "url": "https://www.rbc.com/en/economics/canadian-analysis/data-flashes/canadian-gdp-growth-slows-in-q3-but-underlying-demand-remains-resilient/",
+   "source": "rbc-economics",
+   "published": "2026-11-30T14:27:39+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a80531aabfa1b3eb",
+   "title": "A multivariate scenario simulator",
+   "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3314~d53b357635.en.pdf",
+   "source": "ecb-publications",
+   "published": "2026-11-30T10:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "16599128f547a5fc",
+   "title": "OTC Derivatives Market Reforms: Implementation progress in 2026",
+   "url": "https://www.fsb.org/2026/11/otc-derivatives-market-reforms-implementation-progress-in-2026/",
+   "source": "fsb",
+   "published": "2026-11-30T09:37:38+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "bb09cb2e991996fd",
+   "title": "When China buys, not when it sells: the divergent global inflation effects of Chinese shocks",
+   "url": "https://www.bis.org/publications/working-paper-1401-when-china-buys-not-when-it-sells-divergent-global-inflation-effects-chinese-shocks",
+   "source": "bis",
+   "published": "2026-11-30T00:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "0de319975b334b55",
+   "title": "Canada’s GDP, jobs data to test case for December rate hike",
+   "url": "https://www.rbc.com/en/economics/forward-guidance/canadas-gdp-jobs-data-to-test-case-for-december-rate-hike/",
+   "source": "rbc-economics",
+   "published": "2026-11-27T14:34:56+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "1a099f0130a74e14",
+   "title": "Government bond issuance surprises and the term structure of interest rates in the UK",
+   "url": "https://www.bankofengland.co.uk/working-paper/2026/government-bond-issuance-surprises-and-the-term-structure-of-interest-rates-in-the-uk",
+   "source": "boe",
+   "published": "2026-11-27T14:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "cbb27bfa86523dee",
+   "title": "Synthetic controls meet Lucas! Unifying causal effects and structural decompositions",
+   "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3313~bef94fc3fa.en.pdf",
+   "source": "ecb-publications",
+   "published": "2026-11-27T10:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "3f29f0280d4de44e",
+   "title": "AI, jobs and prices: what euro area consumers expect",
+   "url": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261127~81118f8ec0.en.html",
+   "source": "ecb-publications",
+   "published": "2026-11-27T10:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c89395a22bc8f859",
+   "title": "Banking across borders: where to lend from differs by sector",
+   "url": "https://www.bis.org/publications/working-paper-1400-banking-across-borders-where-lend-differs-sector",
+   "source": "bis",
+   "published": "2026-11-27T00:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "41049fbdbfe2e211",
+   "title": "Bank of England Weekly Report 25 November 2026",
+   "url": "https://www.bankofengland.co.uk/weekly-report/2026/25-november-2026",
+   "source": "boe",
+   "published": "2026-11-26T15:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d1e0da80bb0fff98",
+   "title": "Financial Stability in Focus: Outcomes of the FPC’s review of the bank capital framework",
+   "url": "https://www.bankofengland.co.uk/financial-stability-in-focus/2026/fsif-outcomes-of-the-fpcs-review-of-the-bank-capital-framework",
+   "source": "boe",
+   "published": "2026-11-26T10:30:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "893abf3318dab9f6",
+   "title": "Financial Stability Report - November 2026",
+   "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+   "source": "boe",
+   "published": "2026-11-26T10:30:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d95d3e9f8df2725d",
+   "title": "The carrot, the stick and the yardstick: big techs’ implications for open finance",
+   "url": "https://www.bis.org/publications/fsi-insight-79-carrot-stick-and-yardstick-big-techs-implications-open-finance",
+   "source": "bis",
+   "published": "2026-11-26T00:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ec0224f48b9a4c9c",
+   "title": "Guidelines on counterparty credit risk management – Executive Summary",
+   "url": "https://www.bis.org/publications/fsi-insight-guidelines-counterparty-credit-risk-management-executive-summary",
+   "source": "bis",
+   "published": "2026-11-26T00:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "8ff3b243e4f5eeed",
+   "title": "Inflation expectations in the context of climate change and the green transition",
+   "url": "https://www.bis.org/publications/working-paper-1399-inflation-expectations-context-climate-change-and-green-transition",
+   "source": "bis",
+   "published": "2026-11-26T00:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a1d0c95b28e5bb13",
+   "title": "US tariffs implemented by any means create the same inflation risk",
+   "url": "https://www.rbc.com/en/economics/us-analysis/us-featured-analysis/us-tariffs-implemented-by-any-means-create-the-same-inflation-risk/",
+   "source": "rbc-economics",
+   "published": "2026-11-25T17:51:30+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e8ee9fcc46654da3",
+   "title": "2026 List of Global Systemically Important Banks (G-SIBs)",
+   "url": "https://www.fsb.org/2026/11/2026-list-of-global-systemically-important-banks-g-sibs/",
+   "source": "fsb",
+   "published": "2026-11-25T17:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "9f9a249da3fa52fa",
+   "title": "FSB publishes 2026 G-SIB list",
+   "url": "https://www.fsb.org/2026/11/fsb-publishes-2026-g-sib-list/",
+   "source": "fsb",
+   "published": "2026-11-25T17:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "82bce5f1c5cddcf4",
+   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+   "source": "fed",
+   "published": "2026-11-24T19:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "63dcc793f982757f",
+   "title": "As Corporate Bond Markets Grow, Is Bank Lending Shrinking?",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/11/as-corporate-bond-markets-grow-is-bank-lending-shrinking/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-11-24T14:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "44e5b08811e252fd",
+   "title": "Introduction to the ECB Token Reference Model - a framework for standardisation discussions",
+   "url": "https://www.ecb.europa.eu//pub/pdf/other/ecb.introproposalTRM2026.en.pdf",
+   "source": "ecb-publications",
+   "published": "2026-11-24T14:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "f2c1075a3a5ab998",
+   "title": "Looking beyond the baseline: how scenario synthesis helps assess risks",
+   "url": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261124~6486644873.en.html",
+   "source": "ecb-publications",
+   "published": "2026-11-24T10:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "2e62fce3c9e7e3b8",
+   "title": "FSB Regional Consultative Group for Asia meets in Sydney",
+   "url": "https://www.fsb.org/2026/11/fsb-regional-consultative-group-for-asia-meets-in-sydney-2/",
+   "source": "fsb",
+   "published": "2026-11-24T06:30:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "6efc5f9ab38480d7",
+   "title": "When the unthinkable happens: perceptions of monetary policy in tail events",
+   "url": "https://www.bis.org/publications/working-paper-1398-when-unthinkable-happens-perceptions-monetary-policy-tail-events",
+   "source": "bis",
+   "published": "2026-11-24T00:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "09adc1623a1672be",
+   "title": "What Do Foreign Trends Tell Us About Future U.S. Labor Force Dynamics?",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/11/what-do-foreign-trends-tell-us-about-future-u-s-labor-force-dynamics/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-11-23T12:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "b6f2dfc0cfbb31f2",
+   "title": "The geography of financial frictions",
+   "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3312~6f0e0bfceb.en.pdf",
+   "source": "ecb-publications",
+   "published": "2026-11-23T10:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "5b3eb250b8b55a51",
+   "title": "FSB publishes 2026 list of insurers subject to resolution standards",
+   "url": "https://www.fsb.org/2026/11/fsb-publishes-2026-list-of-insurers-subject-to-resolution-standards/",
+   "source": "fsb",
+   "published": "2026-11-23T09:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e117b59643a87214",
+   "title": "PCE to confirm the inflation problem, labor pulse still strong",
+   "url": "https://www.rbc.com/en/economics/us-week-ahead/pce-to-confirm-the-inflation-problem-labor-pulse-still-strong/",
+   "source": "rbc-economics",
+   "published": "2026-11-20T16:51:22+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "cc09f0416cb97d79",
+   "title": "When vacancies become cheap: vacancy posting costs and equilibrium labour market tightness",
+   "url": "https://www.bankofengland.co.uk/working-paper/2026/when-vacancies-become-cheap-vacancy-posting-costs-and-equilibrium-labour-market-tightness",
+   "source": "boe",
+   "published": "2026-11-20T14:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c098831bd11dc48a",
+   "title": "First look at Canada’s economy in Q4 with manufacturing and wholesales",
+   "url": "https://www.rbc.com/en/economics/forward-guidance/first-look-at-canadas-economy-in-q4-with-manufacturing-and-wholesales/",
+   "source": "rbc-economics",
+   "published": "2026-11-20T13:59:46+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "1f7f899d46f50633",
+   "title": "November US Executive Briefing: Resilience up in the economy but so are costs",
+   "url": "https://www.rbc.com/en/economics/us-analysis/us-featured-analysis/november-executive-briefing-resilience-up-in-the-us-economy-but-so-are-costs/",
+   "source": "rbc-economics",
+   "published": "2026-11-19T17:51:28+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4117599d7bdb91bf",
+   "title": "Bank of England Weekly Report 18 November 2026",
+   "url": "https://www.bankofengland.co.uk/weekly-report/2026/18-november-2026",
+   "source": "boe",
+   "published": "2026-11-19T14:12:46+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "52a3732b44666fb1",
+   "title": "Quarterly Financial Report - Third Quarter 2026",
+   "url": "https://www.bankofcanada.ca/2026/11/quarterly-financial-report-third-quarter-2026/",
+   "source": "boc",
+   "published": "2026-11-19T10:00:36+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "02f8c2eb23e3cc37",
+   "title": "Transatlantic securitisation gap revisited: comparing EU and US securitisation architectures",
+   "url": "https://www.ecb.europa.eu//pub/pdf/scpops/ecb.op403.en.pdf",
+   "source": "ecb-publications",
+   "published": "2026-11-19T10:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "befe1c81597817ca",
+   "title": "Podcast: The 10-Minute Take",
+   "url": "https://www.rbc.com/en/economics/the-10-minute-take/",
+   "source": "rbc-economics",
+   "published": "2026-11-19T00:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "06777f5985956eca",
+   "title": "Q3 Canadian consumer signals: Spending still edging higher despite headwinds",
+   "url": "https://www.rbc.com/en/economics/canadian-analysis/rbc-consumer-spending-tracker/q3-canadian-consumer-signals-spending-still-edging-higher-despite-headwinds/",
+   "source": "rbc-economics",
+   "published": "2026-11-18T21:36:24+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4412ec6eba739ecf",
+   "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+   "source": "fed",
+   "published": "2026-11-18T19:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c33045a3a162636e",
+   "title": "Financial stability risks from large IPOs, equity issuance and passive investing",
+   "url": "https://www.ecb.europa.eu//press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_03~46e116aeb8.en.html",
+   "source": "ecb-publications",
+   "published": "2026-11-18T09:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "98740f0c62934a89",
+   "title": "Financial stability implications of AI adoption in the financial industry and the real economy",
+   "url": "https://www.ecb.europa.eu//press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_01~dd6e15a84a.en.html",
+   "source": "ecb-publications",
+   "published": "2026-11-18T09:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "6c67c97297275017",
+   "title": "Financial Stability Review, November 2026",
+   "url": "https://www.ecb.europa.eu//press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
+   "source": "ecb-publications",
+   "published": "2026-11-18T09:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "addca78d7d4c67e4",
+   "title": "FSB sets out its priorities for 2027",
+   "url": "https://www.fsb.org/2026/11/fsb-sets-out-its-priorities-for-2027/",
+   "source": "fsb",
+   "published": "2026-11-17T16:00:32+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ca461765313fec2d",
+   "title": "Does the Stock Market Stigmatize Banks that Borrow from the Fed?",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/11/does-the-stock-market-stigmatize-banks-that-borrow-from-the-fed/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-11-17T12:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "fa25ede9e28d68ac",
+   "title": "Monetary policy, segmented capital markets and innovation",
+   "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3311~66cc2a4d65.en.pdf",
+   "source": "ecb-publications",
+   "published": "2026-11-17T10:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d70eff2ff3ffdb35",
+   "title": "Eleventh edition of the Regulatory Initiatives Grid",
+   "url": "https://www.bankofengland.co.uk/report/regulatory-initiatives-grid",
+   "source": "boe",
+   "published": "2026-11-17T07:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "795790f3386aa134",
+   "title": "Immigrants' skills and capital deepening: evidence from Chile",
+   "url": "https://www.bis.org/publications/working-paper-1397-immigrants-skills-and-capital-deepening-evidence-chile",
+   "source": "bis",
+   "published": "2026-11-17T00:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "1a38b9ca1637c209",
+   "title": "Can Workers Predict Job Finding and Job Loss?",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/11/can-workers-predict-job-finding-and-job-loss/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-11-16T12:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "1dc9aec0c3ab7c49",
+   "title": "Ensuring the resilience of CCPs: near-final policy statement",
+   "url": "https://www.bankofengland.co.uk/paper/2026/ps/ensuring-the-resilience-of-ccps-near-final-policy-statement",
+   "source": "boe",
+   "published": "2026-11-16T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "83f8fdcbcc6f3875",
+   "title": "The impact of default waterfall positioning on pro-rata second skin-in-the-game requirements for central counterparties",
+   "url": "https://www.bankofengland.co.uk/paper/2026/the-impact-of-default-waterfall-positioning-on-pro-rata-second-ssitg-requirements-for-ccp",
+   "source": "boe",
+   "published": "2026-11-16T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "cd2eebe620a5e0db",
+   "title": "Near-final Supervisory statement on CCP margin",
+   "url": "https://www.bankofengland.co.uk/paper/2026/ss/near-final-supervisory-statement-on-ccp-margin",
+   "source": "boe",
+   "published": "2026-11-16T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "64e82b968173a092",
+   "title": "Near-final statement of policy: The Bank of England’s approach to supervisory processes (model changes, recognition orders and variations of recognition orders) and margin permissions",
+   "url": "https://www.bankofengland.co.uk/paper/2026/sop/near-final-statement-of-policy-the-boes-approach-to-supervisory-processes-and-margin-permissions",
+   "source": "boe",
+   "published": "2026-11-16T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "81bfeb1d945d0852",
+   "title": "Near-final statement of policy: The Bank of England’s approach to comparable compliance permissions",
+   "url": "https://www.bankofengland.co.uk/paper/2026/sop/near-final-statement-of-policy-the-boes-approach-to-comparable-compliance",
+   "source": "boe",
+   "published": "2026-11-16T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "5454ff02b3099d78",
+   "title": "Near-final Statement of Policy: The Bank of England’s approach to permissions in relation to CCP rules (disclosure, outsourcing and interoperability arrangements permissions)",
+   "url": "https://www.bankofengland.co.uk/paper/2026/sop/near-final-sop-boes-approach-to-permissions-in-relation-to-ccp-rules",
+   "source": "boe",
+   "published": "2026-11-16T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "652609bab4f5a1c3",
+   "title": "Near-final Statement of policy: The Bank of England’s approach to tiering non-UK CCPs",
+   "url": "https://www.bankofengland.co.uk/paper/2026/sop/near-final-statement-of-policy-the-boes-approach-to-tiering-non-uk-ccps",
+   "source": "boe",
+   "published": "2026-11-16T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "970b224e1713c3df",
+   "title": "Statement of Policy: The Bank of England's approach to using its requirements and permissions powers to facilitate mobilisation of new CCPs",
+   "url": "https://www.bankofengland.co.uk/paper/2026/sop/the-boes-approach-to-requirements-and-permissions-to-facilitate-mobilisation-of-new-ccps",
+   "source": "boe",
+   "published": "2026-11-16T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "0d12b74c21b4ffa3",
+   "title": "The Bank of England’s approach to using its requirements and permissions powers to facilitate mobilisation of new CCPs: Policy statement",
+   "url": "https://www.bankofengland.co.uk/paper/2026/ps/the-boes-approach-to-requirements-and-permissions-to-facilitate-mobilisation-of-new-ccps-ps",
+   "source": "boe",
+   "published": "2026-11-16T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "83e3632f56f71cec",
+   "title": "Statement of policy: The Bank of England’s approach to rule permissions and waivers",
+   "url": "https://www.bankofengland.co.uk/paper/2026/sop/statement-of-policy-the-boes-approach-to-rule-permissions-waivers",
+   "source": "boe",
+   "published": "2026-11-16T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "297e763dd9fdbab9",
+   "title": "The Bank of England’s approach to rule permissions and waivers: Policy statement",
+   "url": "https://www.bankofengland.co.uk/paper/2026/ps/the-boes-approach-to-rule-permissions-and-waivers-ps",
+   "source": "boe",
+   "published": "2026-11-16T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "338a3f3cfdd79621",
+   "title": "Decoding the cyber-AI nexus",
+   "url": "https://www.ecb.europa.eu//press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_02~8cca80a3c3.en.html",
+   "source": "ecb-publications",
+   "published": "2026-11-16T09:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "cd4844d2e66d3778",
+   "title": "Virtual outreach event on FSB Regulatory and Supervisory Modernisation Principles",
+   "url": "https://www.fsb.org/2026/11/virtual-outreach-event-on-fsb-regulatory-and-supervisory-modernisation-principles/",
+   "source": "fsb",
+   "published": "2026-11-16T09:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "81bede92cc70b896",
+   "title": "Highlights of the Outlook for Economic Activity and Prices (October 2026)",
+   "url": "http://www.boj.or.jp/en/mopo/outlook/highlight/ten202610.htm",
+   "source": "boj",
+   "published": "2026-11-16T08:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "03cbff53d442b38d",
+   "title": "Further work by jurisdictional authorities and private sector necessary to enhance cross-border payments",
+   "url": "https://www.fsb.org/2026/11/further-work-by-jurisdictional-authorities-and-private-sector-necessary-to-enhance-cross-border-payments/",
+   "source": "fsb",
+   "published": "2026-11-16T03:00:01+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "af30d4f81b83ad6b",
+   "title": "The impact of monetary policy on productivity",
+   "url": "https://www.ecb.europa.eu//pub/pdf/scpops/ecb.op402.en.pdf",
+   "source": "ecb-publications",
+   "published": "2026-11-15T23:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "0b9c4aa72d94afb6",
+   "title": "Project Meridian FX APAC: Policy Report",
+   "url": "https://www.bankofengland.co.uk/payments/payments-innovation/wholesale-experiments-programme/project-meridian-fx-apac-policy-report",
+   "source": "boe",
+   "published": "2026-11-13T09:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "f644a77422f6754d",
+   "title": "Project Meridian FX APAC: Technical Report",
+   "url": "https://www.bankofengland.co.uk/payments/payments-innovation/wholesale-experiments-programme/project-meridian-fx-apac-technical-report",
+   "source": "boe",
+   "published": "2026-11-13T09:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "88421c2a0e8c2fe3",
+   "title": "Project Meridian FX APAC: Executive summary and introduction",
+   "url": "https://www.bankofengland.co.uk/payments/payments-innovation/wholesale-experiments-programme/project-meridian-fx-apac-executive-summary-and-introduction",
+   "source": "boe",
+   "published": "2026-11-13T09:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "66c8cda1a7f9839c",
+   "title": "\"Eppur si muove\": convergence within and between countries",
+   "url": "https://www.bis.org/publications/working-paper-1396-eppur-si-muove-convergence-within-and-between-countries",
+   "source": "bis",
+   "published": "2026-11-13T00:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e470c9d0f265f6b4",
+   "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+   "source": "fed",
+   "published": "2026-11-12T17:45:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "272feaa88c44c496",
+   "title": "Bank of England Weekly Report 11 November 2026",
+   "url": "https://www.bankofengland.co.uk/weekly-report/2026/11-november-2026",
+   "source": "boe",
+   "published": "2026-11-12T15:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ad650937e0a0342f",
+   "title": "Banking System Vulnerability: 2026 Update",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/11/banking-system-vulnerability-2026-update/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-11-12T13:25:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "971f36f0c1d9c202",
+   "title": "The macroeconomic effects of defence spending: what impact beyond GDP?",
+   "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3310~6ef5699d9a.en.pdf",
+   "source": "ecb-publications",
+   "published": "2026-11-12T10:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "3af55cc2e4c34d26",
+   "title": "Reading the room: what Reddit tells us about retail investor sentiment",
+   "url": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261112~a4c8b903d9.en.html",
+   "source": "ecb-publications",
+   "published": "2026-11-12T10:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "17f548716face7ff",
+   "title": "Economic Bulletin Issue 7, 2026",
+   "url": "https://www.ecb.europa.eu//press/economic-bulletin/html/eb202607.en.html",
+   "source": "ecb-publications",
+   "published": "2026-11-12T09:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d1d7f545a2a0963f",
+   "title": "Artificial intelligence and European firms: the cost of market-based financing",
+   "url": "https://www.ecb.europa.eu//press/economic-bulletin/focus/2026/html/ecb.ebbox202607_06~a36e367caf.en.html",
+   "source": "ecb-publications",
+   "published": "2026-11-12T09:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "5ca5a52f476f6748",
+   "title": "What share of public services employment is contributed by the private sector?",
+   "url": "https://www.ecb.europa.eu//press/economic-bulletin/focus/2026/html/ecb.ebbox202607_03~efdc9cea95.en.html",
+   "source": "ecb-publications",
+   "published": "2026-11-12T09:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "5942b64400d00c05",
+   "title": "The gig economy and digital payments",
+   "url": "https://www.bis.org/publications/paper-177-gig-economy-and-digital-payments",
+   "source": "bis",
+   "published": "2026-11-12T00:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4f3d32d221f293ef",
+   "title": "MaRCo@BIS: AI-agentic econometric analysis for central bankers",
+   "url": "https://www.bis.org/publications/working-paper-1395-marcobis-ai-agentic-econometric-analysis-central-bankers",
+   "source": "bis",
+   "published": "2026-11-12T00:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d67b8a3ccf29311a",
+   "title": "How the sovereign debt crisis shaped wealth inequality in the euro area",
+   "url": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261111~ee77dcd0d0.en.html",
+   "source": "ecb-publications",
+   "published": "2026-11-11T10:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "917c0dffee969de1",
+   "title": "Ready-to-run global liquidity stress tests for banks and banking systems",
+   "url": "https://www.bis.org/publications/working-paper-1394-ready-to-run-global-liquidity-stress-tests-banks-and-banking-systems",
+   "source": "bis",
+   "published": "2026-11-11T00:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "052bb2a3018abcf9",
+   "title": "EIA raises November natural gas storage forecast after warm start to month",
+   "url": "https://www.eia.gov/pressroom/releases/press594.php",
+   "source": "eia",
+   "published": "2026-11-10T17:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "39acd6c3cc97196e",
+   "title": "A Look at the Wider Divide in Credit Card Delinquency by Income",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/11/a-look-at-the-wider-divide-in-credit-card-delinquency-by-income/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-11-10T16:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "3280dc325b29ffc6",
+   "title": "Summary of Governing Council deliberations: Fixed announcement date of October&nbsp;28, 2026",
+   "url": "https://www.bankofcanada.ca/2026/11/summary-of-governing-council-deliberations-fixed-announcement-date-of-october-28-2026/",
+   "source": "boc",
+   "published": "2026-11-10T13:30:18+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "41b49ee8a685873b",
+   "title": "Asset Purchase Facility Quarterly Report - 2026 Q3",
+   "url": "https://www.bankofengland.co.uk/asset-purchase-facility/2026/2026-q3",
+   "source": "boe",
+   "published": "2026-11-10T12:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "5d5b6fab40d911cc",
+   "title": "US monetary policy, macroeconomic news and the global secular decline of interest rates",
+   "url": "https://www.bis.org/publications/working-paper-1393-us-monetary-policy-macroeconomic-news-and-global-secular-decline-interest-rates",
+   "source": "bis",
+   "published": "2026-11-10T00:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "2e0129f004595cbe",
+   "title": "Summary of Opinions at the Monetary Policy Meeting on October 29 and 30, 2026",
+   "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261030.pdf",
+   "source": "boj",
+   "published": "2026-11-09T23:50:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "b8e7e4f28a6fee04",
+   "title": "Has U.S. Monetary Policy Really Improved? A 150‑Year Perspective",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/11/has-u-s-monetary-policy-really-improved-a-150-year-perspective/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-11-09T12:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "300643788e08e550",
+   "title": "Market Participants Survey—Third Quarter of 2026",
+   "url": "https://www.bankofcanada.ca/2026/11/market-participants-survey-third-quarter-of-2026/",
+   "source": "boc",
+   "published": "2026-11-09T10:30:56+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a0e52e5f1489b76f",
+   "title": "Price efficiency in securities lending",
+   "url": "https://www.bankofengland.co.uk/working-paper/2026/price-efficiency-in-securities-lending",
+   "source": "boe",
+   "published": "2026-11-06T14:01:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "5ff89044172fb098",
+   "title": "The aggregate and distributional implications of credit shocks on housing and rental markets",
+   "url": "https://www.bankofengland.co.uk/working-paper/2026/the-aggregate-and-distributional-implications-of-credit-shocks-on-housing-and-rental-markets",
+   "source": "boe",
+   "published": "2026-11-06T14:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "336d7679d6851cb0",
+   "title": "Market Participants Survey results - November 2026",
+   "url": "https://www.bankofengland.co.uk/markets/market-intelligence/survey-results/2026/market-participants-survey-results-november-2026",
+   "source": "boe",
+   "published": "2026-11-06T12:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e6946757b46d58f4",
+   "title": "Gaining (and losing) currency: a global database of currencies, 1850-2026",
+   "url": "https://www.bis.org/publications/working-paper-1392-gaining-and-losing-currency-global-database-currencies-1850-2026",
+   "source": "bis",
+   "published": "2026-11-06T00:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ffc63c2c813ae7c0",
+   "title": "Bank of England Weekly Report 4 November 2026",
+   "url": "https://www.bankofengland.co.uk/weekly-report/2026/4-november-2026",
+   "source": "boe",
+   "published": "2026-11-05T15:17:30+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "9bf8f9a25c965bb3",
+   "title": "The U.S. Oil Sector’s Role in Restraining Prices",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/11/the-u-s-oil-sectors-role-in-restraining-prices/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-11-05T12:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "dee0653d2e605ebf",
+   "title": "Monetary Policy Report - November 2026",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-report/2026/november-2026",
+   "source": "boe",
+   "published": "2026-11-05T12:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "615ba487960de49a",
+   "title": "Minutes of the Monetary Policy Meeting on September 17 and 18, 2026",
+   "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g260918.pdf",
+   "source": "boj",
+   "published": "2026-11-04T23:50:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4f39c81d3edb465d",
+   "title": "How Market Position Shapes Credit Card Interest Rates",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/11/how-market-position-shapes-credit-card-interest-rates/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-11-04T12:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "5d8030679fb709b5",
+   "title": "Christine Lagarde: A warning from Europe's hot summer",
+   "url": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261104~78299c3eaf.en.html",
+   "source": "ecb-publications",
+   "published": "2026-11-04T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4f23005f355298fb",
+   "title": "Response to the RPIB consultation on the Design of the Future Retail Payments Infrastructure",
+   "url": "https://www.bankofengland.co.uk/paper/2026/cp/response-to-the-rpib-consultation",
+   "source": "boe",
+   "published": "2026-11-04T10:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "255457a852e50ca7",
+   "title": "Scenarios for future banking: implications for profitability, liquidity and solvency",
+   "url": "https://www.bis.org/publications/scenarios-future-banking-implications-profitability-liquidity-and-solvency",
+   "source": "bis",
+   "published": "2026-11-04T00:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "fbb0b6d267bebe84",
+   "title": "SEPA: Europe’s unsung hero",
+   "url": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261103~b8d18d23bf.en.html",
+   "source": "ecb-publications",
+   "published": "2026-11-03T10:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "103aa236ecf6913a",
+   "title": "Statements on Monetary Policy",
+   "url": "https://www.rba.gov.au/publications/smp/2026/nov/",
+   "source": "rba",
+   "published": "2026-11-03T03:30:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "7358ee72d776a189",
+   "title": "Prewar US business cycles under uncertainty: reconstructing quarterly GDP before 1947",
+   "url": "https://www.bis.org/publications/working-paper-1390-prewar-us-business-cycles-under-uncertainty-reconstructing-quarterly-gdp-1947",
+   "source": "bis",
+   "published": "2026-11-03T00:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "13b8a9332e73b427",
+   "title": "How Do Banking Supervisors Deal with Failing Banks?",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/11/how-do-banking-supervisors-deal-with-failing-banks/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-11-02T12:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "9a0a8d3d8efa2e9c",
+   "title": "Catching the repricing wave: insights from daily online supermarket prices",
+   "url": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261102~871cc494e2.en.html",
+   "source": "ecb-publications",
+   "published": "2026-11-02T10:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d1851d2c994f7fdd",
+   "title": "Evaluating New LinkedIn Labor Market Tightness Indicators",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/10/evaluating-new-linkedin-labor-market-tightness-indicators/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-10-30T14:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "df201b04a0829a1b",
+   "title": "Monthly Decision Maker Panel data - October 2026",
+   "url": "https://www.bankofengland.co.uk/decision-maker-panel/2026/october-2026",
+   "source": "boe",
+   "published": "2026-10-30T09:30:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "f3ba334032dc95a5",
+   "title": "Agents' summary of business conditions - October 2026",
+   "url": "https://www.bankofengland.co.uk/agents-summary/2026/october-2026",
+   "source": "boe",
+   "published": "2026-10-30T09:30:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "1c076ebe855ecea0",
+   "title": "Bank of England Weekly Report 28 October 2026",
+   "url": "https://www.bankofengland.co.uk/weekly-report/2026/28-october-2026",
+   "source": "boe",
+   "published": "2026-10-29T15:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "0179fbe08edb9b50",
+   "title": "Federal Reserve issues FOMC statement",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+   "source": "fed",
+   "published": "2026-10-28T18:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e5865bc496b6e624",
+   "title": "Bank of Canada raises the policy rate by 25 basis points to 2½%",
+   "url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
+   "source": "boc-decisions",
+   "published": "2026-10-28T09:47:20+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ea635eccfbd50524",
+   "title": "Monetary Policy Report—October 2026",
+   "url": "https://www.bankofcanada.ca/publications/mpr/mpr-2026-10-28/",
+   "source": "boc",
+   "published": "2026-10-28T09:46:34+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "6d23393cc9156b5d",
+   "title": "Resilience of the euro area economy – weathering one shock, preparing for the next",
+   "url": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261021~1c5ec8f223.en.html",
+   "source": "ecb-publications",
+   "published": "2026-10-21T09:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c0637f5d8b0465c7",
+   "title": "Has food inflation lost its bite?",
+   "url": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261020~b21516b402.en.html",
+   "source": "ecb-publications",
+   "published": "2026-10-20T09:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "9ada70712efe8ef4",
+   "title": "Business Outlook Survey—Third Quarter of 2026",
+   "url": "https://www.bankofcanada.ca/2026/10/business-outlook-survey-third-quarter-of-2026/",
+   "source": "boc",
+   "published": "2026-10-19T11:30:51+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "2e0649c3687c59a6",
+   "title": "Canadian Survey of Consumer Expectations—Third Quarter of 2026",
+   "url": "https://www.bankofcanada.ca/2026/10/canadian-survey-of-consumer-expectations-third-quarter-of-2026/",
+   "source": "boc",
+   "published": "2026-10-19T11:30:45+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "dd23ecf4a909e1be",
+   "title": "A Nobel Prize for microeconomic foundations of macroeconomic stabilisation",
+   "url": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261019~b833d15fce.en.html",
+   "source": "ecb-publications",
+   "published": "2026-10-19T09:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4287351053078584",
+   "title": "Revenue per Worker Is Up. Are Firms Getting a Larger Share?",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/10/revenue-per-worker-is-up-are-firms-getting-a-larger-share/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-10-15T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a6a5d6e547cabf8a",
+   "title": "Has the AI Boom Impacted the U.S. Current Account?",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/10/has-the-ai-boom-impacted-the-u-s-current-account/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-10-14T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "648633b9802590b6",
+   "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
+   "source": "fed",
+   "published": "2026-10-13T18:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "61da500fa387e2d9",
+   "title": "Prices, Prices, Prices: Overall Inflation and the Costs You Care About",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/10/prices-prices-prices-overall-inflation-and-the-costs-you-care-about/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-10-09T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "3281d5de296d1b19",
+   "title": "Demographic changes are reshaping the Canadian economy",
+   "url": "https://www.bankofcanada.ca/2026/10/demographic-changes-are-reshaping-the-canadian-economy/",
+   "source": "boc",
+   "published": "2026-10-08T14:30:55+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "8851b3987a96ff20",
+   "title": "AI Adoption and Employment Expectations: Evidence from a Survey of Small Business Owners",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/10/ai-adoption-and-employment-expectations-evidence-from-a-survey-of-small-business-owners/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-10-08T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "21ab1fa51ca05e03",
+   "title": "Why should the ECB care about the unequal effects of climate change?",
+   "url": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261008~dbf4f59782.en.html",
+   "source": "ecb-publications",
+   "published": "2026-10-08T09:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "8d7e42c095050a99",
+   "title": "Firm Heterogeneity and the Response of Investment to Monetary Policy",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/10/firm-heterogeneity-and-the-response-of-investment-to-monetary-policy/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-10-07T13:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a335395895feee42",
+   "title": "EIA expects a mixed picture for winter fuel costs this year",
+   "url": "https://www.eia.gov/pressroom/releases/press593.php",
+   "source": "eia",
+   "published": "2026-10-06T17:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "0e7e6a70d6330693",
+   "title": "How Fast Do Tariffs Pass Through into Consumer Prices?",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/10/how-fast-do-tariffs-pass-through-into-consumer-prices/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-10-06T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "61064a6b13943388",
+   "title": "Funding the AI revolution: evidence from euro area sectors",
+   "url": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261006~35bf3c24cb.en.html",
+   "source": "ecb-publications",
+   "published": "2026-10-06T09:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "49ede57ca5d0d905",
+   "title": "Insured, but Still on the Hook: Who Bears the Most Risk in Homeowner’s Insurance?",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/10/insured-but-still-on-the-hook-who-bears-the-most-risk-in-homeowners-insurance/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-10-05T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "206bf7dae1b00215",
+   "title": "How firms are planning to finance AI adoption",
+   "url": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261002~7e82912ad5.en.html",
+   "source": "ecb-publications",
+   "published": "2026-10-02T09:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "0b275b96f0fb2495",
+   "title": "Navigating Geoeconomic Risk in the U.S. Stock Market",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/10/navigating-geoeconomic-risk-in-the-u-s-stock-market/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-10-01T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "2b2cff0a597548de",
+   "title": "The Role of Repos in Monetary Policy Implementation",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/09/the-role-of-repos-in-monetary-policy-implementation/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-09-30T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "96bf52eb10372314",
+   "title": "Follow the Cash! Microstructure of Repo Markets",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/09/follow-the-cash-microstructure-of-repo-markets/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-09-29T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "226c13ee2df6724a",
+   "title": "Who’s Borrowing and Lending in Repo Markets?",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/09/whos-borrowing-and-lending-in-repo-markets/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-09-28T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "44432103a72020ac",
+   "title": "Global trade is changing how the Canadian economy works",
+   "url": "https://www.bankofcanada.ca/2026/09/global-trade-is-changing-how-the-canadian-economy-works/",
+   "source": "boc",
+   "published": "2026-09-24T01:00:10+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "9e1be4398ff8812e",
+   "title": "Treasury Trading at the Close",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/09/treasury-trading-at-the-close/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-09-22T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4eca26a80e42c00b",
+   "title": "The New York Fed DSGE Model Forecast—September 2026",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/09/the-new-york-fed-dsge-model-forecast-september-2026/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-09-18T13:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "8beb79b7b0d5c319",
+   "title": "The AI transformation",
+   "url": "https://www.bankofcanada.ca/2026/09/the-ai-transformation/",
+   "source": "boc",
+   "published": "2026-09-18T11:00:01+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "82c245c3d692a28d",
+   "title": "EIA expects record electricity generation in 2026 and 2027",
+   "url": "https://www.eia.gov/pressroom/releases/press592.php",
+   "source": "eia",
+   "published": "2026-09-09T17:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "26ddcf45896e2744",
+   "title": "Jackson Hole: Exploring the Financial Frontier",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/09/jackson-hole-exploring-the-financial-frontier/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-09-03T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "f884f65ae00f64ea",
+   "title": "Are Central Banks Moving Out of Dollar Assets?",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/09/are-central-banks-moving-out-of-dollar-assets/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-09-02T14:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "3e4e7ccef3cab899",
+   "title": "Bank of Canada maintains the policy rate at 2¼%",
+   "url": "https://www.bankofcanada.ca/2026/09/fad-press-release-2026-09-02/",
+   "source": "boc-decisions",
+   "published": "2026-09-02T09:47:53+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "288f7b78a9f84e36",
+   "title": "Businesses Are Using AI to Transform Work, Not Cut Jobs",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/09/businesses-are-using-ai-to-transform-work-not-cut-jobs/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-09-01T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ff83ce51da0c6264",
+   "title": "Has Broader Stock Market Participation Changed How Interest Rates Affect the Economy?",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/08/has-broader-stock-market-participation-changed-how-interest-rates-affect-the-economy/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-08-19T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "9c020149b52a9c8f",
+   "title": "Does the Equity Term Structure Respond to Monetary Policy Shocks?",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/08/does-the-equity-term-structure-respond-to-monetary-policy-shocks/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-08-12T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a1d70390d7e23e7e",
+   "title": "EIA expects highest natural gas inventories in a decade heading into winter",
+   "url": "https://www.eia.gov/pressroom/releases/press591.php",
+   "source": "eia",
+   "published": "2026-08-11T17:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e7d78d58d8ef601a",
+   "title": "How Distressed Are Consumers? Reconciling Diverging Credit Card Delinquency Measures",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/08/how-distressed-are-consumers-reconciling-diverging-credit-card-delinquency-measures/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-08-11T15:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "634f83326d0ab11c",
+   "title": "Stripping STRIPs Trading Activity",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/08/stripping-strips-trading-activity/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-08-10T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e5b275ca3e911f61",
+   "title": "Why Do Fewer Renters Expect to Move?",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/08/why-do-fewer-renters-expect-to-move/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-08-06T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "458d63d9cc2a47c3",
+   "title": "AI’s Impact on Labor and Hiring",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/08/ais-impact-on-labor-and-hiring/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-08-05T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "8ffc73048536d1ad",
+   "title": "A Window into Bond Investors’ Uncertainty About R‑Star",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/08/a-window-into-bond-investors-uncertainty-about-r-star/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-08-04T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "510d51b150008a44",
+   "title": "Stablecoins and (Non)Crypto Shocks: A 2026 Update",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/07/stablecoins-and-noncrypto-shocks-a-2026-update/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-07-31T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "39edbc9d8743fbf8",
+   "title": "Bank of Canada publishes its 2027 schedule for policy interest rate announcements and other major publications",
+   "url": "https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rate-announcements-other-major-publications/",
+   "source": "boc-decisions",
+   "published": "2026-07-27T10:00:38+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e044fbeb73a81e68",
+   "title": "Nonbank Subsidiaries and the Hidden Fragility of Internal Capital Markets Reallocation",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/07/nonbank-subsidiaries-and-the-hidden-fragility-of-internal-capital-markets-reallocation/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-07-17T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "af800cafcef8f492",
+   "title": "How Basel III Changes Where Capital Sits: Nonbank Subsidiaries as Equity Reservoirs",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/07/how-basel-iii-changes-where-capital-sits-nonbank-subsidiaries-as-equity-reservoirs/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-07-16T13:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "df97bc278fac05e2",
+   "title": "Capitalizing on Nonbanks: Regulatory Arbitrage Within Bank Holding Companies",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/07/capitalizing-on-nonbanks-regulatory-arbitrage-within-bank-holding-companies/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-07-15T17:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "7c18508e176ae498",
+   "title": "Bank of Canada maintains the policy rate at 2¼%",
+   "url": "https://www.bankofcanada.ca/2026/07/fad-press-release-2026-07-15/",
+   "source": "boc-decisions",
+   "published": "2026-07-15T09:47:46+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "00d3f0e77fe98c05",
+   "title": "Monetary Policy Report—July 2026",
+   "url": "https://www.bankofcanada.ca/publications/mpr/mpr-2026-07-15/",
+   "source": "boc",
+   "published": "2026-07-15T09:46:58+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ead11f935ba2ae2d",
+   "title": "Effect of Tariffs on U.S. Small Businesses",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/07/effect-of-tariffs-on-u-s-small-businesses/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-07-09T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "54ec276c3bce4aaa",
+   "title": "More Tariff Pass‑Through Is in the Pipeline",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/07/more-tariff-pass-through-is-in-the-pipeline/",
+   "source": "nyfed-liberty-street",
+   "published": "2026-07-08T11:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e7885a0082bbd3bd",
+   "title": "EIA increases global oil production forecast after the opening of the Strait of Hormuz",
+   "url": "https://www.eia.gov/pressroom/releases/press590.php",
+   "source": "eia",
+   "published": "2026-07-07T17:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "b46c7d88e0dcce5c",
+   "title": "EIA expects a drop in global oil demand will limit price increases from Hormuz disruptions",
+   "url": "https://www.eia.gov/pressroom/releases/press589.php",
+   "source": "eia",
+   "published": "2026-06-09T17:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "027a2210702123ff",
+   "title": "Financial Stability Report—2026",
+   "url": "https://www.bankofcanada.ca/publications/financial-stability-report/financial-stability-report-2026/",
+   "source": "boc",
+   "published": "2026-05-28T10:00:40+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e35d14a0024be564",
+   "title": "EIA updates forecast amid continued Mideast disruption; will publish new energy security datasets",
+   "url": "https://www.eia.gov/pressroom/releases/press588.php",
+   "source": "eia",
+   "published": "2026-05-12T17:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d3af198269f328a1",
+   "title": "Monetary Policy Report—April 2026",
+   "url": "https://www.bankofcanada.ca/publications/mpr/mpr-2026-04-29/",
+   "source": "boc",
+   "published": "2026-04-29T09:46:05+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "39fb674150ac382c",
+   "title": "EIA releases the Annual Energy Outlook 2026",
+   "url": "https://www.eia.gov/pressroom/releases/press587.php",
+   "source": "eia",
+   "published": "2026-04-08T20:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "000968d07fa512da",
+   "title": "Hormuz closure and related production outages are key drivers in EIA's latest forecast",
+   "url": "https://www.eia.gov/pressroom/releases/press586.php",
+   "source": "eia",
+   "published": "2026-04-07T17:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "2494e66e0bca28ac",
+   "title": "EIA launches pilot survey on energy use at data centers",
+   "url": "https://www.eia.gov/pressroom/releases/press585.php",
+   "source": "eia",
+   "published": "2026-03-25T16:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "eac7d5ab9d6d3762",
+   "title": "Financial Stability Review - March 2026",
+   "url": "https://www.rba.gov.au/publications/fsr/2026/mar/",
+   "source": "rba",
+   "published": "2026-03-19T00:30:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a668bc5f374f0ae7",
+   "title": "EIA releases latest Short-Term Energy Outlook amid Middle East conflict",
+   "url": "https://www.eia.gov/pressroom/releases/press584.php",
+   "source": "eia",
+   "published": "2026-03-10T17:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "b6392faa754e3868",
+   "title": "EIA raises natural gas price forecast following increased heating demand amid severe winter weather",
+   "url": "https://www.eia.gov/pressroom/releases/press583.php",
+   "source": "eia",
+   "published": "2026-02-10T17:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "3399110e734f54bf",
+   "title": "Monetary Policy Report—January 2026",
+   "url": "https://www.bankofcanada.ca/publications/mpr/mpr-2026-01-28/",
+   "source": "boc",
+   "published": "2026-01-28T09:46:43+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d415c3b40a2afe77",
+   "title": "EIA forecasts strongest four-year growth in U.S. electricity demand since 2000, fueled by data centers",
+   "url": "https://www.eia.gov/pressroom/releases/press582.php",
+   "source": "eia",
+   "published": "2026-01-13T17:00:00+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "55cc4af895bc3cb2",
+   "title": "Monetary Policy Report—October 2025",
+   "url": "https://www.bankofcanada.ca/publications/mpr/mpr-2025-10-29/",
+   "source": "boc",
+   "published": "2025-10-29T09:46:33+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "fab15451b0010c06",
+   "title": "Monetary Policy Report—July 2025",
+   "url": "https://www.bankofcanada.ca/publications/mpr/mpr-2025-07-30/",
+   "source": "boc",
+   "published": "2025-07-30T09:46:48+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "407a099ff0d59fc6",
+   "title": "Financial Stability Report—2025",
+   "url": "https://www.bankofcanada.ca/2025/05/financial-stability-report-2025/",
+   "source": "boc",
+   "published": "2025-05-08T10:00:16+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "94e7f744faace859",
+   "title": "Monetary Policy Report—April 2025",
+   "url": "https://www.bankofcanada.ca/publications/mpr/mpr-2025-04-16/",
+   "source": "boc",
+   "published": "2025-04-16T09:46:32+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "2b60ed84e284ba35",
+   "title": "Monetary Policy Report—January 2025",
+   "url": "https://www.bankofcanada.ca/publications/mpr/mpr-2025-01-29/",
+   "source": "boc",
+   "published": "2025-01-29T09:46:49+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d427e09201c90416",
+   "title": "Monetary Policy Report—October 2024",
+   "url": "https://www.bankofcanada.ca/publications/mpr/mpr-2024-10-23/",
+   "source": "boc",
+   "published": "2024-10-23T09:46:53+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d7bb49a2e0986a6a",
+   "title": "Monetary Policy Report—July 2024",
+   "url": "https://www.bankofcanada.ca/2024/07/mpr-2024-07-24/",
+   "source": "boc",
+   "published": "2024-07-24T09:46:23+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "776a70f1c28d7c44",
+   "title": "Financial Stability Report—2024",
+   "url": "https://www.bankofcanada.ca/2024/05/financial-stability-report-2024/",
+   "source": "boc",
+   "published": "2024-05-09T10:00:15+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "6f9072f402e60698",
+   "title": "Financial System Review—2023",
+   "url": "https://www.bankofcanada.ca/2023/05/financial-system-review-2023/",
+   "source": "boc",
+   "published": "2023-05-18T10:00:53+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "aac41e398a189dc6",
+   "title": "Financial System Review—2022",
+   "url": "https://www.bankofcanada.ca/2022/06/financial-system-review-2022/",
+   "source": "boc",
+   "published": "2022-06-09T10:00:28+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "89e256d7c9836d43",
+   "title": "Financial System Review Summary—2021",
+   "url": "https://www.bankofcanada.ca/2021/05/financial-system-review-summary-2021/",
+   "source": "boc",
+   "published": "2021-05-20T10:00:58+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "2797d501f3bd124b",
+   "title": "Financial System Review—2021",
+   "url": "https://www.bankofcanada.ca/2021/05/financial-system-review-2021/",
+   "source": "boc",
+   "published": "2021-05-20T10:00:01+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "93bbf0ad1959f5dc",
+   "title": "Financial System Review Summary—2020",
+   "url": "https://www.bankofcanada.ca/2020/05/financial-system-review-summary-2020/",
+   "source": "boc",
+   "published": "2020-05-14T10:00:58+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "5704edd1bf194005",
+   "title": "Financial System Review—2020",
+   "url": "https://www.bankofcanada.ca/2020/05/financial-system-review-2020/",
+   "source": "boc",
+   "published": "2020-05-14T10:00:07+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "1b370f0671f26446",
+   "title": "Financial System Review Summary—2019",
+   "url": "https://www.bankofcanada.ca/2019/05/fsr-summary-2019/",
+   "source": "boc",
+   "published": "2019-05-16T10:30:49+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "224d33bb2145b935",
+   "title": "A Layman Thinks About AI",
+   "url": "https://www.oaktreecapital.com/insights/memo/a-layman-thinks-about-ai",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "6b7ff737ad87c20c",
+   "title": "Shall We Repeal the Laws of Economics – Part III",
+   "url": "https://www.oaktreecapital.com/insights/memo/shall-we-repeal-the-laws-of-economics---part-iii",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "605b447c6fbd586d",
+   "title": "What’s Going on in Private Credit?",
+   "url": "https://www.oaktreecapital.com/insights/memo/whats-going-on-in-private-credit",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d79f8993aa73354a",
+   "title": "AI Hurtles Ahead",
+   "url": "https://www.oaktreecapital.com/insights/memo/ai-hurtles-ahead",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "5f7548b42b62aaa4",
+   "title": "Is It a Bubble?",
+   "url": "https://www.oaktreecapital.com/insights/memo/is-it-a-bubble",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "8e22a97379773f18",
+   "title": "Cockroaches in the Coal Mine",
+   "url": "https://www.oaktreecapital.com/insights/memo/cockroaches-in-the-coal-mine",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "0c02bc4edf82bef3",
+   "title": "A Look Under the Hood",
+   "url": "https://www.oaktreecapital.com/insights/memo/a-look-under-the-hood",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "5dc0a79ca2ccafac",
+   "title": "The Best of . . .",
+   "url": "https://www.oaktreecapital.com/insights/memo/the-best-of",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4a471cc99f896d22",
+   "title": "The Calculus of Value",
+   "url": "https://www.oaktreecapital.com/insights/memo/the-calculus-of-value",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "db2835a2732cfd21",
+   "title": "More on Repealing the Laws of Economics",
+   "url": "https://www.oaktreecapital.com/insights/memo/more-on-repealing-the-laws-of-economics",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "11cd50a7a44c091e",
+   "title": "Nobody Knows (Yet Again)",
+   "url": "https://www.oaktreecapital.com/insights/memo/nobody-knows-yet-again",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "81a3a1b3bc7d8f00",
+   "title": "Gimme Credit",
+   "url": "https://www.oaktreecapital.com/insights/memo/gimme-credit",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "f20213ef2fe24535",
+   "title": "On Bubble Watch",
+   "url": "https://www.oaktreecapital.com/insights/memo/on-bubble-watch",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "0e6487636a1eea1d",
+   "title": "Ruminating on Asset Allocation",
+   "url": "https://www.oaktreecapital.com/insights/memo/ruminating-on-asset-allocation",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "bd10881cfc5a9cde",
+   "title": "Shall We Repeal the Laws of Economics?",
+   "url": "https://www.oaktreecapital.com/insights/memo/shall-we-repeal-the-laws-of-economics",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e6acaf6540838d73",
+   "title": "Mr. Market Miscalculates",
+   "url": "https://www.oaktreecapital.com/insights/memo/mr-market-miscalculates",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "8303da80ea6e5132",
+   "title": "The Folly of Certainty",
+   "url": "https://www.oaktreecapital.com/insights/memo/the-folly-of-certainty",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e296a863d2739599",
+   "title": "The Impact of Debt",
+   "url": "https://www.oaktreecapital.com/insights/memo/the-impact-of-debt",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a3a5594f91afad80",
+   "title": "The Indispensability of Risk",
+   "url": "https://www.oaktreecapital.com/insights/memo/the-indispensability-of-risk",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "790dc5952ea71594",
+   "title": "Easy Money",
+   "url": "https://www.oaktreecapital.com/insights/memo/easy-money",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "95079467089d0b5a",
+   "title": "Further Thoughts on Sea Change",
+   "url": "https://www.oaktreecapital.com/insights/memo/further-thoughts-on-sea-change",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a939eb2cb535256c",
+   "title": "Fewer Losers, or More Winners?",
+   "url": "https://www.oaktreecapital.com/insights/memo/fewer-losers-or-more-winners",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "5aa494c327fa9ed2",
+   "title": "Taking the Temperature",
+   "url": "https://www.oaktreecapital.com/insights/memo/taking-the-temperature",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "8f35ccfb98f5e0ab",
+   "title": "Lessons from Silicon Valley Bank",
+   "url": "https://www.oaktreecapital.com/insights/memo/lessons-from-silicon-valley-bank",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "51b3448a5b69cb4f",
+   "title": "Sea Change",
+   "url": "https://www.oaktreecapital.com/insights/memo/sea-change",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "710845043a0461d3",
+   "title": "What Really Matters?",
+   "url": "https://www.oaktreecapital.com/insights/memo/what-really-matters",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "57331416b3e38de5",
+   "title": "The Illusion of Knowledge",
+   "url": "https://www.oaktreecapital.com/insights/memo/the-illusion-of-knowledge",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "46e5e301bb772713",
+   "title": "I Beg to Differ",
+   "url": "https://www.oaktreecapital.com/insights/memo/i-beg-to-differ",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "44b08ceb95fac36e",
+   "title": "Conversation at Panmure House",
+   "url": "https://www.oaktreecapital.com/insights/memo/conversation-at-panmure-house",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "62463c125f43de13",
+   "title": "Bull Market Rhymes",
+   "url": "https://www.oaktreecapital.com/insights/memo/bull-market-rhymes",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a43b2d11f0dc26c5",
+   "title": "The Pendulum in International Affairs",
+   "url": "https://www.oaktreecapital.com/insights/memo/the-pendulum-in-international-affairs",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "2755d62faebf368e",
+   "title": "Selling Out",
+   "url": "https://www.oaktreecapital.com/insights/memo/selling-out",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "1320000ee5c17f9f",
+   "title": "The Winds of Change",
+   "url": "https://www.oaktreecapital.com/insights/memo/the-winds-of-change",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "3aab602693dba7d4",
+   "title": "Thinking About Macro",
+   "url": "https://www.oaktreecapital.com/insights/memo/thinking-about-macro",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "aea0a6be5aa0c6cc",
+   "title": "2020 in Review",
+   "url": "https://www.oaktreecapital.com/insights/memo/2020-in-review",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "f48bf9e449a109fe",
+   "title": "Something of Value",
+   "url": "https://www.oaktreecapital.com/insights/memo/something-of-value",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "905db2b368576eb3",
+   "title": "Coming into Focus",
+   "url": "https://www.oaktreecapital.com/insights/memo/coming-into-focus",
+   "source": "oaktree-memos",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "1f6b132daf711767",
+   "title": "The AI Concentration Problem",
+   "url": "https://www.apollo.com/insights-news/insights/daily-spark/The-AI-Concentration-Problem",
+   "source": "apollo-daily-spark",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4760991d9e16a084",
+   "title": "Peak Growth in AI Capex May Be Behind Us",
+   "url": "https://www.apollo.com/insights-news/insights/daily-spark/peak-growth-in-ai-capex-may-be-behind-us",
+   "source": "apollo-daily-spark",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ed28bc25aceb9d9d",
+   "title": "What Does the End of Circular Financing Mean for the Fed?",
+   "url": "https://www.apollo.com/insights-news/insights/daily-spark/what-does-the-end-of-circular-financing-mean-for-the-fed",
+   "source": "apollo-daily-spark",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a510f67f80696c31",
+   "title": "The FOMC Is Repeating the ECB's 2011 Mistake",
+   "url": "https://www.apollo.com/insights-news/insights/daily-spark/the-fomc-is-repeating-the-ecbs-2011-mistake",
+   "source": "apollo-daily-spark",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "960cbf66f1eef83c",
+   "title": "Higher for Longer Weighing on Unicorn Valuations",
+   "url": "https://www.apollo.com/insights-news/insights/daily-spark/Higher-for-longer-weighing-on-unicorn-valuations",
+   "source": "apollo-daily-spark",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a65fcc453c417647",
+   "title": "Europe’s Fiscal Picture Has Flipped Completely",
+   "url": "https://www.apollo.com/insights-news/insights/daily-spark/europes-fiscal-picture-has-flipped-completely",
+   "source": "apollo-daily-spark",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "0a9e4c2a6156d164",
+   "title": "US Energy Consumption per Capita Has Fallen Since the 1970s Peak",
+   "url": "https://www.apollo.com/insights-news/insights/daily-spark/us-energy-consumption-per-capita-has-fallen-since-the-1970s-peak",
+   "source": "apollo-daily-spark",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "3efc4488784dc8a7",
+   "title": "Stablecoin Expansion Reverses",
+   "url": "https://www.apollo.com/insights-news/insights/daily-spark/Stablecoin-Expansion-Reverses",
+   "source": "apollo-daily-spark",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "20b95f82d2a3a2f3",
+   "title": "Few Workers Max Out Their 401(k)",
+   "url": "https://www.apollo.com/insights-news/insights/daily-spark/few-workers-max-out-their-40k",
+   "source": "apollo-daily-spark",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "7aab23c3134fada0",
+   "title": "China’s Power Buildout Is Leaving the US Behind",
+   "url": "https://www.apollo.com/insights-news/insights/daily-spark/china-power-build-out-is-leaving-the-us-behind",
+   "source": "apollo-daily-spark",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "3b30d57b8390d8dd",
+   "title": "2027 Global Investment Outlook",
+   "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
+   "source": "blackrock-bii",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "43bd23d0ac052493",
+   "title": "U.S. midterms: what they mean for investors",
+   "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/bulletin/us-midterms-2026",
+   "source": "blackrock-bii",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "271ae6e6b5fd987a",
+   "title": "India: follow the money",
+   "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/global-insights",
+   "source": "blackrock-bii",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "17d0f56f3e6179ec",
+   "title": "Resilience reshapes the GCC’s investment cycle",
+   "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/global-insights/middle-east-august-2026",
+   "source": "blackrock-bii",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "039e1a9c6b47e73b",
+   "title": "Income restored",
+   "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/higher-bond-yields-fixed-income-restored",
+   "source": "blackrock-bii",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "55d7e47503b21538",
+   "title": "Energy security in a world shaped by supply",
+   "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/energy-security-ai-power-demand",
+   "source": "blackrock-bii",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "824a09d2cf47b9a8",
+   "title": "Skip to main content",
+   "url": "https://www.gold.org/goldhub/research/library",
+   "source": "wgc",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "24c2436aa35b9f22",
+   "title": "Monthly ETF Commentary",
+   "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/11",
+   "source": "wgc",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "61356d9f73996d38",
+   "title": "Gold Market Commentary",
+   "url": "https://www.gold.org/goldhub/research/gold-market-commentary-october-2026",
+   "source": "wgc",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "dc2a0888b7932e2e",
+   "title": "Gold Demand Trends: Q3 2026",
+   "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026",
+   "source": "wgc",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "1660ecf3a7df3266",
+   "title": "Gold Demand Trends: India Focus Q3 2026",
+   "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-india-focus-q3-2026",
+   "source": "wgc",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "fbaa1df36de40e46",
+   "title": "Gold Mid-Year Outlook 2026: Point break",
+   "url": "https://www.gold.org/goldhub/research/gold-mid-year-outlook-2026",
+   "source": "wgc",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "3a48ff6c0ff20395",
+   "title": "Central Banks Survey 2026",
+   "url": "https://www.gold.org/goldhub/research/central-bank-gold-reserves-survey-2026",
+   "source": "wgc",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a8549fa240b19ebf",
+   "title": "Gold the safe haven versus silver the wildcard",
+   "url": "https://www.gold.org/goldhub/research/gold-safe-haven-versus-silver-wildcard",
+   "source": "wgc",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "79a809ddd8612ca9",
+   "title": "Why gold in 2026? A cross-asset perspective",
+   "url": "https://www.gold.org/goldhub/research/why-gold-2026-cross-asset-perspective",
+   "source": "wgc",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "b207a548d39bccb4",
+   "title": "Gold as a strategic asset: 2026 edition",
+   "url": "https://www.gold.org/goldhub/research/relevance-of-gold-as-a-strategic-asset",
+   "source": "wgc",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ea8e2a1530b3686c",
+   "title": "Gold Outlook 2026",
+   "url": "https://www.gold.org/goldhub/research/gold-outlook-2026",
+   "source": "wgc",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "5ee10a273cffe3b4",
+   "title": "Gold: an HQLA in all but name",
+   "url": "https://www.gold.org/goldhub/research/gold-an-hqla-in-all-but-name",
+   "source": "wgc",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d72dc1cc6af66bfc",
+   "title": "Economy Housing Affordability: The Bumpy Road to Recovery Hits a Hurdle November 26, 2026",
+   "url": "https://economics.td.com/ca-housing-affordability",
+   "source": "td-economics",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "adce1ed4fd284e51",
+   "title": "Future Ready Economy COP31 Climate Talks End Without a Deal November 24, 2026",
+   "url": "https://economics.td.com/cop31-climate-talks",
+   "source": "td-economics",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "5afeee3605dcf76b",
+   "title": "Updated Publications Questions? We've Got Answers: Addressing Issues Impacting the Economic and Financial Outlook November 24, 2026",
+   "url": "https://economics.td.com/ca-questions-answers",
+   "source": "td-economics",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "b84e2acce4d17542",
+   "title": "Latest Research Canadian Consumers: Bending, Not Breaking Canadian consumers are holding up reasonably well, with solid spending growth and tentative signs of stabilizing insolvency rates, although pockets of credit stress remain. November 19, 2026",
+   "url": "https://economics.td.com/can-consumers-2026",
+   "source": "td-economics",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "cc360f1860d276b1",
+   "title": "Updated Publications Federal Budget 2026 – Money In, Money Out November 05, 2026",
+   "url": "https://economics.td.com/canadian-federal-budget",
+   "source": "td-economics",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ccc76af72556d75e",
+   "title": "Updated Publications Weekly Bottom Line December 04, 2026",
+   "url": "https://economics.td.com/ca-weekly-bottom-line",
+   "source": "td-economics",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d137d3d50c5565d6",
+   "title": "Updated Publications Canadian Consumer Price Index (October 2026) November 16, 2026",
+   "url": "https://economics.td.com/ca-cpi",
+   "source": "td-economics",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "87d6ec91e26eac7b",
+   "title": "Latest Research Dollars and Sense - The Bank of Canada Takes Out Inflation Insurance October 29, 2026",
+   "url": "https://economics.td.com/ca-dollar-and-sense",
+   "source": "td-economics",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "bf349f433f41b19d",
+   "title": "Economy How Much Can Europe Help Canada Diversify Its Trade? October 28, 2026",
+   "url": "https://economics.td.com/ca-canada-eu-trade",
+   "source": "td-economics",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "06373b3b55cb0049",
+   "title": "Labour Canadian Employment (November 2026) December 04, 2026",
+   "url": "https://economics.td.com/ca-employment",
+   "source": "td-economics",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c1c562af9f1fbd81",
+   "title": "Commentaries Canadian Quarterly GDP (Q3 2026) November 30, 2026",
+   "url": "https://economics.td.com/ca-real-gdp",
+   "source": "td-economics",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "8d6c8bd72051cec5",
+   "title": "Consumer Canadian Retail Sales (September 2026) November 20, 2026",
+   "url": "https://economics.td.com/ca-retail-sales",
+   "source": "td-economics",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "9798039c216c2971",
+   "title": "GMO Quarterly Letter",
+   "url": "https://www.gmo.com/americas/research-library/a-catalyst-for-the-ai-bubble-break_gmoquarterlyletter/",
+   "source": "gmo",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "8914f2fde16d7964",
+   "title": "Insights The Electricity Tipping Point & the Next Ener... By Lucas White July 23, 2026 Surging electricity demand is reshaping the energy landscape, creating opportunities for investors across a wide variety of industries. Read More",
+   "url": "https://www.gmo.com/americas/research-library/the-electricity-tipping-point--the-next-energy-boom_insights/",
+   "source": "gmo",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "3351c122c27bebf1",
+   "title": "Insights Targeting Outcomes By Tina Vandersteel July 15, 2026 Emerging market debt is broad and inefficient. We examine when a total return, cash‑plus approach may better align portfolios with desired outcomes. Read More",
+   "url": "https://www.gmo.com/americas/research-library/targeting-outcomes_insights/",
+   "source": "gmo",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c9228ea0647b72d3",
+   "title": "Modern Mercantilism",
+   "url": "https://www.bridgewater.com/research-and-insights/modern-mercantilism",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "fef19dbb38615703",
+   "title": "Portfolio Challenges",
+   "url": "https://www.bridgewater.com/research-and-insights/portfolio-challenges",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "25d73f7d0e7c00f1",
+   "title": "Artificial Intelligence",
+   "url": "https://www.bridgewater.com/research-and-insights/artificial-intelligence",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "029bd7e21b2ad66d",
+   "title": "Managing CIO Greg Jensen Shares Our Global Outlook",
+   "url": "https://www.bridgewater.com/research-and-insights/managing-cio-greg-jensen-shares-our-global-outlook",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a302340769b478ea",
+   "title": "Carbon Pricing’s Impact on Global Industry Is Quietly Growing",
+   "url": "https://www.bridgewater.com/research-and-insights/carbon-pricings-impact-on-global-industry-is-quietly-growing",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "19c256ef354b6875",
+   "title": "Our Thoughts on What Is Likely the Most Important Policy Decision of Our Lifetime",
+   "url": "https://www.bridgewater.com/research-and-insights/our-thoughts-on-what-is-likely-the-most-important-policy-decision-of-our-lifetime",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4c0b9365cba5cfd2",
+   "title": "Taking Stock of the New Paradigm, with Co-CIO Karen Karniol-Tambour",
+   "url": "https://www.bridgewater.com/research-and-insights/taking-stock-of-the-new-paradigm-with-co-cio-karen-karniol-tambour",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "96477301a11bfe14",
+   "title": "Pulitzer Prize Winner Dan Yergin on How the Iran War Is Reshaping the Energy Map, and the Race to Power AI",
+   "url": "https://www.bridgewater.com/research-and-insights/pulitzer-prize-winner-dan-yergin-on-how-the-iran-war-is-reshaping-the-energy-map-and-the-race-to-power-ai",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a3719d6edd136634",
+   "title": "Karen Karniol-Tambour on Investing in a More Fragmented World",
+   "url": "https://www.bridgewater.com/research-and-insights/karen-karniol-tambour-on-investing-in-a-more-fragmented-world",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "74a93da944fc19c0",
+   "title": "Two Resource Grabs Reshaping Markets: Modern Mercantilism and AI",
+   "url": "https://www.bridgewater.com/research-and-insights/two-resource-grabs-reshaping-markets-modern-mercantilism-and-ai",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a2f79b6f7fdfc232",
+   "title": "Building Resilient Portfolios in a Changing Global Environment",
+   "url": "https://www.bridgewater.com/research-and-insights/building-resilient-portfolios-in-a-changing-global-environment",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a601dafe24ef9e1c",
+   "title": "Global Outlook: Our CIOs on Modern Mercantilism, AI, and Managing Money Today",
+   "url": "https://www.bridgewater.com/research-and-insights/global-outlook-our-cios-on-modern-mercantilism-ai-and-managing-money-today",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c51210dbcc393a70",
+   "title": "The Macro Implications of the AI Capex Boom",
+   "url": "https://www.bridgewater.com/research-and-insights/the-macro-implications-of-the-ai-capex-boom",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ac584a0750752fce",
+   "title": "Google’s Gemini 3 Means AI’s “Resource Grab” Phase Is On",
+   "url": "https://www.bridgewater.com/research-and-insights/googles-gemini-3-means-ais-resource-grab-phase-is-on",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c40f4d4e3b5f72f8",
+   "title": "How Canada Is Responding to American Mercantilism",
+   "url": "https://www.bridgewater.com/research-and-insights/how-canada-is-responding-to-american-mercantilism",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "f6ccce58ea4cd707",
+   "title": "Power Politics: Energy Self-Sufficiency in a Modern Mercantilist World",
+   "url": "https://www.bridgewater.com/research-and-insights/power-politics-energy-self-sufficiency-in-a-modern-mercantilist-world",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4576ccc50eb525bb",
+   "title": "Taking Stock of the Gold Rally",
+   "url": "https://www.bridgewater.com/research-and-insights/taking-stock-of-the-gold-rally",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "0c0ca00969b24e4c",
+   "title": "A New Era of Higher Inflation Risks",
+   "url": "https://www.bridgewater.com/research-and-insights/a-new-era-of-higher-inflation-risks",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "474e46efccffd863",
+   "title": "What Would It Take to Bring Back US Manufacturing? Part 1: America’s Structural Headwinds",
+   "url": "https://www.bridgewater.com/research-and-insights/what-would-it-take-to-bring-back-us-manufacturing-part-1-americas-structural-headwinds",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "32e149758bbbebfb",
+   "title": "What Would It Take to Bring Back US Manufacturing? Part 2: Making American Manufacturing More Productive",
+   "url": "https://www.bridgewater.com/research-and-insights/what-would-it-take-to-bring-back-us-manufacturing-part-2-making-american-manufacturing-more-productive",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "403acf1de48bd6ef",
+   "title": "Assessing the Vulnerabilities in Portfolios—and What to Do About Them",
+   "url": "https://www.bridgewater.com/research-and-insights/assessing-the-vulnerabilities-in-portfolios-and-what-to-do-about-them",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "7316e0f6671dd474",
+   "title": "Is the Green Energy Transition Dead?",
+   "url": "https://www.bridgewater.com/research-and-insights/is-the-green-energy-transition-dead",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "b844a211a47e3894",
+   "title": "AI Today and Tomorrow",
+   "url": "https://www.bridgewater.com/research-and-insights/ai-today-and-tomorrow",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "f0fdf4f46ac54ef8",
+   "title": "Ray Dalio Shares His Latest on the Five Big Forces from the OceanXplorer",
+   "url": "https://www.bridgewater.com/research-and-insights/ray-dalio-shares-his-latest-on-the-five-big-forces-from-the-oceanxplorer",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c2e7643f4993ff71",
+   "title": "Temasek CIO Rohit Sipahimalani and Bridgewater Co-CIO Bob Prince on Building a Resilient Equity Portfolio",
+   "url": "https://www.bridgewater.com/research-and-insights/temasek-cio-rohit-sipahimalani-and-bridgewater-co-cio-bob-prince-on-building-a-resilient-equity-portfolio",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "461e57402898efaa",
+   "title": "US Exceptionalism: Drivers of Equity Outperformance and What's Needed for a Repeat",
+   "url": "https://www.bridgewater.com/research-and-insights/us-exceptionalism-drivers-of-equity-outperformance-and-whats-needed-for-a-repeat",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "414464fa75864f50",
+   "title": "GIC and Bridgewater Identify the Major Issues Facing Investors in the Years Ahead",
+   "url": "https://www.bridgewater.com/research-and-insights/gic-and-bridgewater-identify-the-major-issues-facing-investors-in-the-years-ahead",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ad088534649d2d96",
+   "title": "Is an AI Bubble Ahead of Us or Behind Us?",
+   "url": "https://www.bridgewater.com/research-and-insights/is-an-ai-bubble-ahead-of-us-or-behind-us",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "8ea3efde754c995b",
+   "title": "World Bank President Ajay Banga Speaks with CEO Nir Bar Dea on the Future of Development in Africa",
+   "url": "https://www.bridgewater.com/research-and-insights/world-bank-president-ajay-banga-speaks-with-ceo-nir-bar-dea-on-the-future-of-development-in-africa",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "5a60b737b75de274",
+   "title": "Changing Sub-Saharan Africa’s Growth Trajectory",
+   "url": "https://www.bridgewater.com/research-and-insights/changing-sub-saharan-africas-growth-trajectory",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "83d8acde696aea1d",
+   "title": "Future Fund CIO Ben Samild on Building a Resilient Total Portfolio",
+   "url": "https://www.bridgewater.com/research-and-insights/future-fund-cio-ben-samild-on-building-a-resilient-total-portfolio",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "b22a83ee5a95bad3",
+   "title": "Managing Money in the New Investment Paradigm",
+   "url": "https://www.bridgewater.com/research-and-insights/managing-money-in-the-new-investment-paradigm",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d00d069b4777fb6a",
+   "title": "The Life Cycle of Market Champions",
+   "url": "https://www.bridgewater.com/research-and-insights/the-life-cycle-of-market-champions",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "fb9e7be6c13064ac",
+   "title": "Are We on the Brink of an AI Investment Arms Race?",
+   "url": "https://www.bridgewater.com/research-and-insights/are-we-on-the-brink-of-an-ai-investment-arms-race",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c1438890f5d615fe",
+   "title": "Exploring the Implications of Sub-Saharan Africa's Demographic Explosion",
+   "url": "https://www.bridgewater.com/research-and-insights/exploring-the-implications-of-sub-saharan-africas-demographic-explosion",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "0476fce9ca62ad8d",
+   "title": "Do We Have the Technologies Necessary to Reduce Global Emissions?",
+   "url": "https://www.bridgewater.com/research-and-insights/do-we-have-the-technologies-necessary-to-reduce-global-emissions",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "8ecd3338608f77db",
+   "title": "Bridgewater Alum Paul Podolsky on What Russia Tells Us About the Future of the Global Order—and What It Means for Investors",
+   "url": "https://www.bridgewater.com/research-and-insights/bridgewater-alum-paul-podolsky-on-what-russia-tells-us-about-the-future-of-the-global-order-and-what-it-means-for-investors",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "0002a58c35a04e58",
+   "title": "Assessing the Implications of a Productivity Miracle",
+   "url": "https://www.bridgewater.com/research-and-insights/assessing-the-implications-of-a-productivity-miracle",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e38cfd549ee18572",
+   "title": "Exploring How AI Will Impact the Economy",
+   "url": "https://www.bridgewater.com/research-and-insights/exploring-how-ai-will-impact-the-economy",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "988f6ab68010cee2",
+   "title": "Sustainable Investing",
+   "url": "https://www.bridgewater.com/research-and-insights/sustainable-investing",
+   "source": "bridgewater",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a66cfd87d3b369e7",
+   "title": "Macro Insights Global Wealth Investment Playbook October 2026",
+   "url": "https://www.kkr.com/insights/investment-playbook",
+   "source": "kkr",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "023836b04bb5aac9",
+   "title": "Investment Insights The Mega Themes Driving Asia’s (Still) Untapped Private Capital Opportunity November 2026",
+   "url": "https://www.kkr.com/insights/asias-private-capital-opportunity",
+   "source": "kkr",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ae1f71f802777240",
+   "title": "Investment Insights 2026 Sports Media Update November 2026",
+   "url": "https://www.kkr.com/insights/arctos-sports-media-update-2026",
+   "source": "kkr",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "40cc80131954d7b8",
+   "title": "Investment Insights Investing in Asia Pacific Infrastructure: Debunking Common Misconceptions November 2026",
+   "url": "https://www.kkr.com/insights/asia-pacific-infrastructure-investing-myths",
+   "source": "kkr",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "1b7a78d3cb66b7d2",
+   "title": "Berkshire Hathaway shareholder letter (2004)",
+   "url": "https://www.berkshirehathaway.com/letters/2004ltr.pdf",
+   "source": "berkshire",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "0a18fd318a44c6cf",
+   "title": "Berkshire Hathaway shareholder letter (2005)",
+   "url": "https://www.berkshirehathaway.com/letters/2005ltr.pdf",
+   "source": "berkshire",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "1dfcd4234addb904",
+   "title": "Berkshire Hathaway shareholder letter (2006)",
+   "url": "https://www.berkshirehathaway.com/letters/2006ltr.pdf",
+   "source": "berkshire",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4ced0ae248403008",
+   "title": "Berkshire Hathaway shareholder letter (2007)",
+   "url": "https://www.berkshirehathaway.com/letters/2007ltr.pdf",
+   "source": "berkshire",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d60d66b979222d10",
+   "title": "Berkshire Hathaway shareholder letter (2008)",
+   "url": "https://www.berkshirehathaway.com/letters/2008ltr.pdf",
+   "source": "berkshire",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4220f92b0bcaea4b",
+   "title": "Berkshire Hathaway shareholder letter (2009)",
+   "url": "https://www.berkshirehathaway.com/letters/2009ltr.pdf",
+   "source": "berkshire",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "73f101d8cc92f8cd",
+   "title": "Berkshire Hathaway shareholder letter (2010)",
+   "url": "https://www.berkshirehathaway.com/letters/2010ltr.pdf",
+   "source": "berkshire",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "bf85fafff75dbe61",
+   "title": "Berkshire Hathaway shareholder letter (2011)",
+   "url": "https://www.berkshirehathaway.com/letters/2011ltr.pdf",
+   "source": "berkshire",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ac7b54ae6934a8dd",
+   "title": "Berkshire Hathaway shareholder letter (2012)",
+   "url": "https://www.berkshirehathaway.com/letters/2012ltr.pdf",
+   "source": "berkshire",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c14bd9e60b08c550",
+   "title": "Berkshire Hathaway shareholder letter (2013)",
+   "url": "https://www.berkshirehathaway.com/letters/2013ltr.pdf",
+   "source": "berkshire",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "5744ec29f5ba7908",
+   "title": "Berkshire Hathaway shareholder letter (2014)",
+   "url": "https://www.berkshirehathaway.com/letters/2014ltr.pdf",
+   "source": "berkshire",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c85ec84a0129cba7",
+   "title": "Berkshire Hathaway shareholder letter (2015)",
+   "url": "https://www.berkshirehathaway.com/letters/2015ltr.pdf",
+   "source": "berkshire",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "7506ea183f8b4b65",
+   "title": "Berkshire Hathaway shareholder letter (2016)",
+   "url": "https://www.berkshirehathaway.com/letters/2016ltr.pdf",
+   "source": "berkshire",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "497367df2043d586",
+   "title": "Berkshire Hathaway shareholder letter (2017)",
+   "url": "https://www.berkshirehathaway.com/letters/2017ltr.pdf",
+   "source": "berkshire",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "b08a052ff69928e9",
+   "title": "Berkshire Hathaway shareholder letter (2018)",
+   "url": "https://www.berkshirehathaway.com/letters/2018ltr.pdf",
+   "source": "berkshire",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "b42d28a7eb640f76",
+   "title": "Berkshire Hathaway shareholder letter (2019)",
+   "url": "https://www.berkshirehathaway.com/letters/2019ltr.pdf",
+   "source": "berkshire",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "119a2e0295f2431e",
+   "title": "Berkshire Hathaway shareholder letter (2020)",
+   "url": "https://www.berkshirehathaway.com/letters/2020ltr.pdf",
+   "source": "berkshire",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "319329baee56f71d",
+   "title": "Berkshire Hathaway shareholder letter (2021)",
+   "url": "https://www.berkshirehathaway.com/letters/2021ltr.pdf",
+   "source": "berkshire",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "2956493ab14a74f7",
+   "title": "Berkshire Hathaway shareholder letter (2022)",
+   "url": "https://www.berkshirehathaway.com/letters/2022ltr.pdf",
+   "source": "berkshire",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "3ffac6281837853f",
+   "title": "Berkshire Hathaway shareholder letter (2023)",
+   "url": "https://www.berkshirehathaway.com/letters/2023ltr.pdf",
+   "source": "berkshire",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "dfb9f6d0831ab81e",
+   "title": "Berkshire Hathaway shareholder letter (2024)",
+   "url": "https://www.berkshirehathaway.com/letters/2024ltr.pdf",
+   "source": "berkshire",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  }
+ ]
 }

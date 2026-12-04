@@ -2,7 +2,8 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
 <title>Finance Research Tracker – new reports</title>
-<link>https://github.com/</link>
+<link>https://vasuki8.github.io/financial_institution_reports/</link>
 <description>New reports from central banks, banks and fund houses. Links go to the original publishers.</description>
+<atom:link href="https://vasuki8.github.io/financial_institution_reports/feed.xml" rel="self" type="application/rss+xml"/>
 </channel>
 </rss>
