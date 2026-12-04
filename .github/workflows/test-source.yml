@@ -1,0 +1,45 @@
+name: Test a source
+
+# Run from the Actions tab ("Run workflow") to see what GitHub's servers get from a
+# feed or page before adding it to config/sources.yaml. Writes nothing to the repo.
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Feed or page URL to probe (leave empty to test source ids instead)"
+        required: false
+        default: ""
+      pattern:
+        description: "Optional link_pattern to try on a page"
+        required: false
+        default: ""
+      ids:
+        description: "Optional source ids from sources.yaml, space-separated (dry run)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Probe
+        env:
+          URL: ${{ inputs.url }}
+          PATTERN: ${{ inputs.pattern }}
+          IDS: ${{ inputs.ids }}
+        run: |
+          if [ -n "$URL" ]; then
+            if [ -n "$PATTERN" ]; then python scripts/fetch.py --probe "$URL" --pattern "$PATTERN"
+            else python scripts/fetch.py --probe "$URL"; fi
+          fi
+          if [ -n "$IDS" ]; then python scripts/fetch.py --only $IDS --dry-run; fi

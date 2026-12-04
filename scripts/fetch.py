@@ -478,11 +478,47 @@ def run(only: Iterable[str] | None = None, dry_run: bool = False, http: Http | N
     return 0
 
 
+def probe(url: str, pattern: str | None = None, log: Callable[[str], None] = print, http: Http | None = None) -> int:
+    """Fetch one URL and show what the tracker would see. Writes nothing."""
+    http = http or Http()
+    log(f"robots.txt allows: {http.allowed(url)}")
+    r = http.get(url)
+    ctype = (r.headers.get("Content-Type") or r.headers.get("content-type") or "?")
+    log(f"HTTP {r.status}  {ctype}  {len(r.content):,} bytes  final URL: {r.url}")
+    log("starts: " + repr(clean_text(r.content[:300].decode('utf-8', 'replace'))))
+    items = parse_rss(r.content, r.url)
+    if items:
+        log(f"\nReadable as a feed – {len(items)} items:")
+        for it in items[:15]:
+            log(f"  - {it['title'][:100]}  <{it['url']}>  {it.get('published') or ''}")
+        return 0
+    soup = BeautifulSoup(r.content, "html.parser")
+    links = []
+    for a in soup.find_all("a", href=True):
+        u = safe_http_url(urljoin(r.url, a["href"]))
+        if u and u not in [l[0] for l in links]:
+            links.append((u, clean_text(a.get_text(" "))[:80]))
+    if pattern:
+        got = parse_page(r.content, r.url, pattern)
+        log(f"\nNot a feed. {len(got)} of {len(links)} links match the pattern:")
+        for it in got[:20]:
+            log(f"  - {it['title'][:100]}  <{it['url']}>")
+    else:
+        log(f"\nNot a feed. {len(links)} links on the page; the 25 with the longest paths:")
+        for u, t in sorted(links, key=lambda x: -len(urlparse(x[0]).path))[:25]:
+            log(f"  - {t}  <{u}>")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--only", nargs="+", metavar="ID", help="check only these source ids")
     ap.add_argument("--dry-run", action="store_true", help="print what would be found; write nothing")
+    ap.add_argument("--probe", metavar="URL", help="show what the tracker sees at one URL (writes nothing)")
+    ap.add_argument("--pattern", metavar="REGEX", help="with --probe: list the links matching this link_pattern")
     args = ap.parse_args(argv)
+    if args.probe:
+        return probe(args.probe, args.pattern)
     return run(only=args.only, dry_run=args.dry_run)
 
 

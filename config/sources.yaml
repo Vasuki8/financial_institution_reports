@@ -216,6 +216,8 @@ sources:
   type: page
   urls: [https://sbi.bank.in/en/web/sbi-in-the-news/research-desk]
   link_pattern: '^https://sbi\.bank\.in/documents/13958/14472/[^?#]+\.pdf'
+  enabled: false
+  note: Disabled – sbi.bank.in sends GitHub's servers a 247-byte placeholder page instead of the research list.
   verified: 2026-12-04
 
 - id: gmo

@@ -261,3 +261,13 @@ sources:
     assert http.calls == ["https://on.example/rss"]
     status = json.loads((tmp_path / "d" / "status.json").read_text())["sources"]
     assert list(status) == ["alpha"]
+
+
+def test_probe_reports_feed_and_page():
+    out = []
+    http = FakeHttp({"https://f.example/rss": RSS, "https://p.example/": PAGE})
+    fetch.probe("https://f.example/rss", log=out.append, http=http)
+    assert any("Readable as a feed" in l for l in out)
+    out.clear()
+    fetch.probe("https://p.example/", r"/insights/memo/", log=out.append, http=http)
+    assert any("links match the pattern" in l for l in out) and any("Is It a Bubble?" in l for l in out)
