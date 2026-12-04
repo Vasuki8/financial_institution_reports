@@ -14,6 +14,8 @@
 #   exclude         regex; drop items whose "title url" matches it (case-insensitive)
 #   title_template  (page only) e.g. "Berkshire letter ({text})" when link text is too short
 #   title_clean     regex; text matching it is removed from titles (e.g. a date prefix)
+#   title_from      (page only) "url" = build the title from the report's address, for cards whose
+#                   title and summary run together
 #   max_items       cap per run (default 40)
 #   verified        date the feed/page structure was last checked by hand, or false
 #   enabled         false = keep the entry but stop checking it
@@ -370,7 +372,7 @@ sources:
   type: page
   urls: [https://institutional.fidelity.com/advisors/insights]
   link_pattern: '^https://institutional\.fidelity\.com/advisors/insights/topics/[^/]+/[^/?#]+/?$'
-  title_clean: '^(Featured Outlook|Research|Investing Ideas|Perspective)\s*:?\s+'
+  title_from: url  # each card's title and summary run together, so the address gives the cleaner title
   exclude: 'scams?\b'
   verified: 2026-12-04
 
@@ -576,5 +578,5 @@ sources:
   type: page
   urls: [https://www.jll.com/en-us/insights]
   link_pattern: '^https://www\.jll\.com/en-us/insights/[^/?#]*-[^/?#]*-[^/?#]*-[^/?#]+/?$'
-  title_clean: '\s*arrow_forward$'
+  title_from: url  # cards mix "Read the article" links with title-plus-summary links
   verified: 2026-12-04

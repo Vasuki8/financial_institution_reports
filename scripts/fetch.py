@@ -166,7 +166,9 @@ GENERIC_LINK_TEXT = re.compile(
 def better_title(text: str, url: str) -> str:
     """Swap link text that names nothing ("Read the report", the bare address, a "…" stub) for the address's last part."""
     slug = title_from_url(url)
-    if not text or GENERIC_LINK_TEXT.match(text) or text.rstrip("/") == url.rstrip("/"):
+    if not text:
+        return text  # image-only links are dropped, not guessed at
+    if GENERIC_LINK_TEXT.match(text) or text.rstrip("/") == url.rstrip("/"):
         return slug
     if re.search(r"(…|\.\.\.)$", text) and len(slug) > len(text.rstrip("….")) - 2:
         return slug
@@ -185,9 +187,12 @@ def parse_page(content: bytes, base_url: str, link_pattern: str, title_template:
     pat = re.compile(link_pattern)
     best: dict[str, str] = {}
     order: list[str] = []
+    page_url = urldefrag(base_url)[0].rstrip("/")
     for a in soup.find_all("a", href=True):
+        if a["href"].strip().startswith("#"):
+            continue  # "Skip to main content" and other in-page jumps
         url = safe_http_url(urljoin(base_url, a["href"]))
-        if not url or not pat.search(url):
+        if not url or not pat.search(url) or url.rstrip("/") == page_url:
             continue
         # A card link often wraps a label, a heading and a blurb; the heading is the title.
         heading = a.find(["h1", "h2", "h3", "h4", "h5"])
@@ -268,6 +273,9 @@ def check_source(src: dict, http: Http) -> SourceResult:
             items.extend(got)
         except Exception as e:  # keep going: one bad source must not stop the run
             errors.append(f"{type(e).__name__}: {e} ({url})")
+    if src.get("title_from") == "url":
+        for it in items:  # for cards whose title and blurb run together in one link
+            it["title"] = title_from_url(it["url"])
     if src.get("title_clean"):
         cleaner = re.compile(src["title_clean"])
         for it in items:

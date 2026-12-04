@@ -313,3 +313,15 @@ def test_card_heading_is_title_and_stubs_fall_back_to_url():
     """
     items = fetch.parse_page(page, "https://c.example/", r"/insights/")
     assert [i["title"] for i in items] == ["Tokenization 2030", "Ceo succession practices 2026", "Bare link title"]
+
+
+def test_in_page_links_and_title_from_url():
+    page = (b'<a href="#main">Skip to main content</a><a href="/research/library">Research library home</a>'
+            b'<a href="/research/library/gold-outlook-2027">Gold Outlook 2027 What lies ahead for gold next year</a>'
+            b'<a href="/research/library/empty-icon"><img src="x.png"></a>')
+    items = fetch.parse_page(page, "https://g.example/research/library", r"/research/library")
+    assert [i["url"] for i in items] == ["https://g.example/research/library/gold-outlook-2027"]
+    http = FakeHttp({"https://g.example/research/library": page})
+    res = fetch.check_source({"id": "g", "type": "page", "urls": ["https://g.example/research/library"],
+                              "link_pattern": "/research/library/", "title_from": "url"}, http)
+    assert [i["title"] for i in res.items] == ["Gold outlook 2027"]
