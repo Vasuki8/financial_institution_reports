@@ -237,7 +237,25 @@ def test_empty_results_are_explained():
     assert "not a readable feed" in feed.error and "Checking your browser" in feed.error
     filt = fetch.check_source({"id": "g", "type": "rss", "urls": ["https://p.example/rss"], "include": "zzz"},
                               FakeHttp({"https://p.example/rss": RSS}))
-    assert "none matched the include/exclude filter" in filt.error
+    assert "none matched the include/exclude filter" in filt.error and filt.filtered_out == 3
+
+
+def test_filtered_out_feed_counts_as_working(tmp_path):
+    cfg = tmp_path / "s.yaml"
+    cfg.write_text("""
+sources:
+- id: alpha
+  name: Alpha
+  institution: GMO
+  type: rss
+  urls: [https://on.example/rss]
+  include: zzz
+""", encoding="utf-8")
+    fetch.run(http=FakeHttp({"https://on.example/rss": RSS}), data_dir=tmp_path / "d", feed_file=tmp_path / "f.xml",
+              sources_file=cfg, log=lambda m: None)
+    st = json.loads((tmp_path / "d" / "status.json").read_text())
+    entry = st["sources"]["alpha"] if isinstance(st.get("sources"), dict) else st["alpha"]
+    assert entry["state"] == "ok" and "matched the filter" in entry["message"]
 
 
 def test_disabled_sources_are_skipped(tmp_path):
@@ -285,3 +303,13 @@ def test_generic_link_text_uses_url():
     page = b'<a href="/article/canadian-housing-anatomy-of-a-correction/">Read the report</a>'
     items = fetch.parse_page(page, "https://c.example/", r"/article/")
     assert items[0]["title"] == "Canadian housing anatomy of a correction"
+
+
+def test_card_heading_is_title_and_stubs_fall_back_to_url():
+    page = b"""
+    <a href="/insights/tokenization-2030"><span>Sustainability</span><h3>Tokenization 2030</h3><p>The tokenization of assets</p></a>
+    <a href="/insights/ceo-succession-practices-2026">CEO Succession Practices in \xe2\x80\xa6</a>
+    <a href="https://c.example/insights/bare-link-title">https://c.example/insights/bare-link-title</a>
+    """
+    items = fetch.parse_page(page, "https://c.example/", r"/insights/")
+    assert [i["title"] for i in items] == ["Tokenization 2030", "Ceo succession practices 2026", "Bare link title"]

@@ -276,7 +276,7 @@ sources:
   type: page
   urls: [https://www.worldbank.org/en/research, https://www.worldbank.org/en/publication/global-economic-prospects]
   link_pattern: '^https://www\.worldbank\.org/en/publication/[^/?#]+/?$'
-  enabled: false  # TRIAL
+  exclude: '^(Selected Topics|Publications?|Overview)\s'
   verified: 2026-12-04
 
 - id: wto
@@ -285,7 +285,6 @@ sources:
   type: rss
   urls: [https://www.wto.org/library/rss/latest_news_e.xml]
   include: 'forecast|outlook|statistic|barometer|trade growth|monitoring report|tariff profiles|world trade report'
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 - id: unctad
@@ -294,7 +293,6 @@ sources:
   type: page
   urls: [https://unctad.org/publications]
   link_pattern: '^https://unctad\.org/publication/[^/?#]+/?$'
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 - id: us-treasury
@@ -304,7 +302,6 @@ sources:
   urls: [https://home.treasury.gov/index.xml]
   include: 'refunding|borrowing estimate|TBAC|Borrowing Advisory|Monthly Treasury Statement|Treasury International Capital|debt limit|fiscal'
   note: Filtered – most Treasury releases are sanctions and readouts.
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 - id: pbo-canada
@@ -313,7 +310,6 @@ sources:
   type: rss
   urls: [https://www.pbo-dpb.ca/en/feed.xml]
   exclude: '^IR\d+'
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 - id: cdhowe
@@ -321,7 +317,6 @@ sources:
   institution: C.D. Howe Institute
   type: rss
   urls: [https://cdhowe.org/publication/feed/]
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 - id: osfi
@@ -330,7 +325,6 @@ sources:
   type: rss
   urls: [https://www.osfi-bsif.gc.ca/en/rss.xml]
   exclude: 'Pension Plans? for|Death Benefit|Account as at|InfoPensions|media availability|to speak|^Remarks'
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 - id: sebi
@@ -340,7 +334,6 @@ sources:
   urls: [https://www.sebi.gov.in/sebirss.xml]
   include: 'study|report|bulletin|consultation paper|analysis|survey'
   note: Filtered – SEBI's feed is mostly enforcement orders.
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 # Banks
@@ -350,9 +343,8 @@ sources:
   type: page
   urls: [https://www.citigroup.com/global/insights]
   link_pattern: '^https://www\.citigroup\.com/global/insights/[^/?#]+/?$'
-  exclude: '/insights/(citigps|citi-institute|global-markets-and-economy|technology-and-innovation|sustainability|consumer|policy)/?$|^Subscribe'
+  exclude: '/insights/(citigps|citi-institute|global-markets-and-economy|technology-and-innovation|sustainability|consumer|policy|all|must-c|citi-institute-qa|research-citi-podcasts)/?$|podcast|^Subscribe'
   title_clean: '^(Technology & Innovation|Global Markets and Economy|Sustainability|Consumer|Policy & Regulation|Financial Services|Geopolitics)\s+'
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 - id: cibc-economics
@@ -362,7 +354,6 @@ sources:
   urls: [https://thoughtleadership.cibc.com/]
   link_pattern: '^https://thoughtleadership\.cibc\.com/article/[^/?#]+/?$'
   title_clean: '^Read (the )?article:\s*'
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 - id: standard-chartered
@@ -370,7 +361,6 @@ sources:
   institution: Standard Chartered
   type: rss
   urls: [https://www.sc.com/en/feed/]
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 # Asset managers & alternatives
@@ -380,7 +370,8 @@ sources:
   type: page
   urls: [https://institutional.fidelity.com/advisors/insights]
   link_pattern: '^https://institutional\.fidelity\.com/advisors/insights/topics/[^/]+/[^/?#]+/?$'
-  enabled: false  # TRIAL
+  title_clean: '^(Featured Outlook|Research|Investing Ideas|Perspective)\s*:?\s+'
+  exclude: 'scams?\b'
   verified: 2026-12-04
 
 - id: amundi
@@ -388,7 +379,6 @@ sources:
   institution: Amundi Investment Institute
   type: rss
   urls: [https://research-center.amundi.com/rss.xml]
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 - id: bnpp-am
@@ -396,7 +386,6 @@ sources:
   institution: BNP Paribas Asset Management (incl. AXA IM since Jul 2025)
   type: rss
   urls: [https://www.bnpparibas-am.com/feed/]
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 - id: robeco
@@ -405,7 +394,6 @@ sources:
   type: page
   urls: [https://www.robeco.com/en-int/insights]
   link_pattern: '^https://www\.robeco\.com/en-int/insights/\d{4}/\d{2}/[^/?#]+/?$'
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 - id: dsp-mf
@@ -414,7 +402,7 @@ sources:
   type: page
   urls: [https://www.dspim.com/]
   link_pattern: '^https://www\.dspim\.com/blog/[^/]+/[^/?#]+/?$'
-  enabled: false  # TRIAL
+  exclude: '/blog/(announcements|products)/'
   verified: 2026-12-04
 
 - id: aqr
@@ -423,7 +411,6 @@ sources:
   type: page
   urls: [https://www.aqr.com/Insights]
   link_pattern: '^https://www\.aqr\.com/Insights/(Research|Perspectives)/[^?#]+/[^/?#]+$'
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 - id: nbim
@@ -434,7 +421,6 @@ sources:
   link_pattern: '^https://www\.nbim\.no/en/news-and-insights/[^?#]+/\d{4}/[^/?#]+/?$'
   exclude: 'propert|office|retail investment|logistics|dispos|acquir|settlement|class action|joint venture'
   note: Property deals and legal notices are filtered out.
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 # Independent research & data
@@ -443,7 +429,6 @@ sources:
   institution: Oxford Economics
   type: rss
   urls: [https://www.oxfordeconomics.com/feed/]
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 - id: factset
@@ -451,7 +436,6 @@ sources:
   institution: FactSet
   type: rss
   urls: [https://insight.factset.com/rss.xml]
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 - id: ici
@@ -461,7 +445,6 @@ sources:
   urls: [https://www.ici.org/rss.xml]
   include: 'flow|fact book|trends|money market|ETF|assets|research|report|survey'
   note: Filtered – ICI's feed also carries committee agendas and staff pages.
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 - id: conference-board
@@ -470,7 +453,7 @@ sources:
   type: page
   urls: [https://www.conference-board.org/]
   link_pattern: '^https://www\.conference-board\.org/publications/[^/?#]*-[^/?#]*-[^/?#]*-[^/?#]+/?$'
-  enabled: false  # TRIAL
+  exclude: '\bTool\b|tool-database|trackers?/?$'
   verified: 2026-12-04
 
 - id: renaissance-ipo
@@ -479,7 +462,6 @@ sources:
   type: page
   urls: [https://www.renaissancecapital.com/IPO-Center/News]
   link_pattern: '^https://www\.renaissancecapital\.com/IPO-Center/News/\d+/[^/?#]+'
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 - id: value-research
@@ -487,7 +469,6 @@ sources:
   institution: Value Research
   type: rss
   urls: [https://www.valueresearchonline.com/rss/]
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 # Wealth, consulting, private markets, insurance
@@ -498,7 +479,6 @@ sources:
   urls: [https://www.mckinsey.com/insights/rss]
   include: '\b(econom\w*|financ\w*|bank\w*|private markets?|capital markets?|invest\w*|asset management|wealth|productivity|trade|inflation)\b|Global Institute|mckinsey-global-institute'
   note: Filtered to economics and finance topics.
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 - id: bain
@@ -508,7 +488,8 @@ sources:
   urls: [https://www.bain.com/insights/]
   link_pattern: '^https://www\.bain\.com/insights/[^/?#]*-[^/?#]*-[^/?#]*-[^/?#]+/?$'
   exclude: '/insights/(topics|series)/|consulting-services-insights'
-  enabled: false  # TRIAL
+  enabled: false  # the insights page builds its article list with JavaScript; only topic hubs are in the HTML
+  note: Not tracked - article list is built with JavaScript.
   verified: 2026-12-04
 
 - id: cambridge-associates
@@ -516,7 +497,6 @@ sources:
   institution: Cambridge Associates
   type: rss
   urls: [https://www.cambridgeassociates.com/feed/]
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 - id: thinking-ahead
@@ -525,7 +505,8 @@ sources:
   type: page
   urls: [https://www.thinkingaheadinstitute.org/research-papers/]
   link_pattern: '^https://www\.thinkingaheadinstitute\.org/research-papers/[^/?#]+/?$'
-  enabled: false  # TRIAL
+  enabled: false  # the page links topic hubs, not individual papers
+  note: Not tracked - page lists topic hubs, not dated papers.
   verified: 2026-12-04
 
 - id: swiss-re
@@ -535,7 +516,6 @@ sources:
   urls: [https://www.swissre.com/institute/research/]
   link_pattern: '^https://www\.swissre\.com/institute/research/[^/]+/[^?#]+'
   title_clean: '^Read More about:\s*'
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 # Commodities
@@ -545,7 +525,6 @@ sources:
   type: rss
   urls: [https://www.fao.org/feeds/fao-newsroom-rss]
   include: 'Food Price Index|Food Outlook|Crop Prospects|food prices|cereal'
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 # Crypto
@@ -555,7 +534,6 @@ sources:
   type: page
   urls: [https://www.coinbase.com/institutional/research-insights/research]
   link_pattern: '^https://www\.coinbase\.com/institutional/research-insights/research/[^?#]+/[^/?#]+$'
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 - id: galaxy
@@ -565,7 +543,6 @@ sources:
   urls: [https://www.galaxy.com/insights/research/]
   link_pattern: '^https://www\.galaxy\.com/insights/research/[^/?#]+/?$'
   title_clean: '^Research\s*•\s*\w+ \d{1,2}, \d{4}\s*'
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 - id: fidelity-digital-assets
@@ -573,7 +550,6 @@ sources:
   institution: Fidelity Digital Assets
   type: rss
   urls: [https://www.fidelitydigitalassets.com/rss.xml]
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 - id: coinshares
@@ -583,7 +559,7 @@ sources:
   urls: [https://coinshares.com/research]
   link_pattern: '^https://coinshares\.com/insights/research-data/[^/?#]+/?$'
   exclude: 'Equities update|Market update'
-  enabled: false  # TRIAL
+  title_clean: '\s+\d{1,2} \w{3} \d{4}\b.*$'
   verified: 2026-12-04
 
 - id: chainalysis
@@ -591,7 +567,6 @@ sources:
   institution: Chainalysis
   type: rss
   urls: [https://www.chainalysis.com/feed/]
-  enabled: false  # TRIAL
   verified: 2026-12-04
 
 # Real estate
@@ -602,5 +577,4 @@ sources:
   urls: [https://www.jll.com/en-us/insights]
   link_pattern: '^https://www\.jll\.com/en-us/insights/[^/?#]*-[^/?#]*-[^/?#]*-[^/?#]+/?$'
   title_clean: '\s*arrow_forward$'
-  enabled: false  # TRIAL
   verified: 2026-12-04

@@ -163,6 +163,16 @@ GENERIC_LINK_TEXT = re.compile(
     r"download( the)?( report| pdf)?|more|details|click here|explore|see more|full report|report)\W*$", re.I)
 
 
+def better_title(text: str, url: str) -> str:
+    """Swap link text that names nothing ("Read the report", the bare address, a "…" stub) for the address's last part."""
+    slug = title_from_url(url)
+    if not text or GENERIC_LINK_TEXT.match(text) or text.rstrip("/") == url.rstrip("/"):
+        return slug
+    if re.search(r"(…|\.\.\.)$", text) and len(slug) > len(text.rstrip("….")) - 2:
+        return slug
+    return text
+
+
 def title_from_url(url: str) -> str:
     slug = [s for s in urlparse(url).path.split("/") if s][-1] if urlparse(url).path.strip("/") else url
     slug = re.sub(r"\.(html?|aspx?|php|pdf)$", "", slug)
@@ -179,7 +189,11 @@ def parse_page(content: bytes, base_url: str, link_pattern: str, title_template:
         url = safe_http_url(urljoin(base_url, a["href"]))
         if not url or not pat.search(url):
             continue
-        text = clean_text(a.get_text(" ")) or clean_text(a.get("title")) or clean_text(a.get("aria-label"))
+        # A card link often wraps a label, a heading and a blurb; the heading is the title.
+        heading = a.find(["h1", "h2", "h3", "h4", "h5"])
+        text = clean_text(heading.get_text(" ")) if heading else ""
+        if len(text) < MIN_TITLE_LEN:
+            text = clean_text(a.get_text(" ")) or clean_text(a.get("title")) or clean_text(a.get("aria-label"))
         if url not in best:
             order.append(url)
             best[url] = text
@@ -191,8 +205,8 @@ def parse_page(content: bytes, base_url: str, link_pattern: str, title_template:
     items = []
     for url in order:
         text = best[url][:MAX_TITLE_LEN]
-        if GENERIC_LINK_TEXT.match(text) and not title_template:
-            text = title_from_url(url)  # "Read the report" says nothing; the address usually does
+        if not title_template:
+            text = better_title(text, url)
         title = title_template.format(text=text) if title_template else text
         if len(clean_text(text)) < (1 if title_template else MIN_TITLE_LEN):
             continue
@@ -227,6 +241,7 @@ class SourceResult:
     items: list[dict] = field(default_factory=list)
     error: str | None = None
     http_status: int | None = None
+    filtered_out: int = 0  # items a fully working source returned that the include/exclude filter removed
 
 
 def check_source(src: dict, http: Http) -> SourceResult:
@@ -257,6 +272,8 @@ def check_source(src: dict, http: Http) -> SourceResult:
         cleaner = re.compile(src["title_clean"])
         for it in items:
             it["title"] = clean_text(cleaner.sub(" ", it["title"])) or it["title"]
+            if src["type"] == "page" and not src.get("title_template"):
+                it["title"] = better_title(it["title"], it["url"])
     before = len(items)
     items = apply_filters(items, src.get("include"), src.get("exclude"))
     if before and not items:
@@ -276,7 +293,8 @@ def check_source(src: dict, http: Http) -> SourceResult:
     uniq = uniq[: int(src.get("max_items", MAX_ITEMS_DEFAULT))]
     ok = not errors or bool(uniq)
     message = "; ".join(errors + ([] if uniq else hints)) or None
-    return SourceResult(ok=ok, items=uniq, error=message, http_status=status)
+    return SourceResult(ok=ok, items=uniq, error=message, http_status=status,
+                        filtered_out=0 if errors else before - len(items))
 
 
 def diagnose(src: dict, r: Response) -> str:
@@ -446,6 +464,10 @@ def run(only: Iterable[str] | None = None, dry_run: bool = False, http: Http | N
                 first_run.add(src["id"])
         if not res.ok:
             state, message = "error", res.error
+        elif not res.items and res.filtered_out:
+            # The source answered fine; this run's items just weren't the kind this source keeps.
+            state = "ok"
+            message = f"Working. None of its latest {res.filtered_out} items matched the filter this run."
         elif not res.items:
             state = "empty"
             message = ("No matching items this run. Normal for filtered or infrequent feeds; "
