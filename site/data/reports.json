@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T22:00:56+00:00",
+ "generated": "2026-12-04T22:15:05+00:00",
  "sources": {
   "fed": {
    "name": "Federal Reserve – FOMC, minutes, Beige Book, FSR",
@@ -260,27 +260,49 @@
   "jll": {
    "name": "JLL – insights",
    "institution": "JLL Research"
+  },
+  "nber": {
+   "name": "NBER – new working papers",
+   "institution": "National Bureau of Economic Research (NBER)"
+  },
+  "snb": {
+   "name": "SNB – monetary policy assessments, Quarterly Bulletin & speeches",
+   "institution": "Swiss National Bank"
+  },
+  "scotiabank-economics": {
+   "name": "Scotiabank Economics – publications",
+   "institution": "Scotiabank Economics"
+  },
+  "t-rowe-price": {
+   "name": "T. Rowe Price – insights",
+   "institution": "T. Rowe Price"
+  },
+  "wellington": {
+   "name": "Wellington Management – insights",
+   "institution": "Wellington Management"
+  },
+  "jpm-global-research": {
+   "name": "J.P. Morgan Global Research – public insights",
+   "institution": "J.P. Morgan Global Research"
+  },
+  "pimco": {
+   "name": "PIMCO – insights",
+   "institution": "PIMCO"
+  },
+  "capgemini-research": {
+   "name": "Capgemini Research Institute – research library",
+   "institution": "Capgemini Research Institute"
+  },
+  "bnp-paribas-research": {
+   "name": "BNP Paribas Economic Research – Eco Week, Flash, Insight, Emerging, Perspectives, forecasts",
+   "institution": "BNP Paribas Economic Research"
+  },
+  "knight-frank": {
+   "name": "Knight Frank – research reports",
+   "institution": "Knight Frank"
   }
  },
  "reports": [
-  {
-   "id": "a0776928cf4caac0",
-   "title": "The electricity tipping point the next energy boom",
-   "url": "https://www.gmo.com/americas/research-library/the-electricity-tipping-point--the-next-energy-boom_insights/",
-   "source": "gmo",
-   "published": null,
-   "first_seen": "2026-12-04T21:22:25+00:00",
-   "baseline": true
-  },
-  {
-   "id": "5fc53667b53d16c6",
-   "title": "Targeting Outcomes",
-   "url": "https://www.gmo.com/americas/research-library/targeting-outcomes_insights/",
-   "source": "gmo",
-   "published": null,
-   "first_seen": "2026-12-04T21:22:25+00:00",
-   "baseline": true
-  },
   {
    "id": "4a2186584a7d7324",
    "title": "On The Precipice Of Systemic Shifts: Outlook For 2027 & Beyond",
@@ -1227,6 +1249,33 @@
    "baseline": true
   },
   {
+   "id": "7112d9ccaeb69491",
+   "title": "Large French companies are borrowing at lower rates than the government: Is this good or bad news?",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/Large-French-companies-borrowing-lower-rates-than-government-good-news-11/30/2026,54004",
+   "source": "bnp-paribas-research",
+   "published": "2026-11-29T23:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d38bb3b4cba63ab8",
+   "title": "EcoNews of 30 November 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/EcoNews-30-November-2026-11/30/2026,54005",
+   "source": "bnp-paribas-research",
+   "published": "2026-11-29T23:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "8e6ddcad8f5f4d0b",
+   "title": "Markets Overview of 30 November 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/Markets-Overview-30-November-2026-11/30/2026,53998",
+   "source": "bnp-paribas-research",
+   "published": "2026-11-29T23:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
    "id": "0de319975b334b55",
    "title": "Canada’s GDP, jobs data to test case for December rate hike",
    "url": "https://www.rbc.com/en/economics/forward-guidance/canadas-gdp-jobs-data-to-test-case-for-december-rate-hike/",
@@ -1665,6 +1714,42 @@
    "source": "mckinsey",
    "published": "2026-11-23T00:00:00+00:00",
    "first_seen": "2026-12-04T22:00:56+00:00",
+   "baseline": true
+  },
+  {
+   "id": "7618184844db5f5b",
+   "title": "The ECB’s new team faces a testing start — with the skills to match",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/ECB-team-faces-testing-start-skills-match-11/23/2026,53993",
+   "source": "bnp-paribas-research",
+   "published": "2026-11-22T23:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "7c56208fdd853990",
+   "title": "EcoNews of 23 November 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/EcoNews-23-November-2026-11/23/2026,53987",
+   "source": "bnp-paribas-research",
+   "published": "2026-11-22T23:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "8339fe9194297e91",
+   "title": "A primer on fiscal measures debated in French elections: Most candidates commit to restoring fiscal sustainability, with uneven credibility",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/primer-fiscal-measures-debated-French-elections-Most-candidates-commit-restoring-fiscal-sustainability-uneven-credibility-11/23/2026,53994",
+   "source": "bnp-paribas-research",
+   "published": "2026-11-22T23:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "2271523b383584c8",
+   "title": "Markets Overview of 23 November 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/Markets-Overview-23-November-2026-11/23/2026,53988",
+   "source": "bnp-paribas-research",
+   "published": "2026-11-22T23:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
    "baseline": true
   },
   {
@@ -2172,6 +2257,33 @@
    "baseline": true
   },
   {
+   "id": "749317d9b0b45277",
+   "title": "The Global Economy’s Resilience to Shocks: Four Observations and Three Intertwined Questions",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/Global-Economy-Resilience-Shocks-Four-Observations-Intertwined-Questions-11/16/2026,53951",
+   "source": "bnp-paribas-research",
+   "published": "2026-11-15T23:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "61546fbd167b7c97",
+   "title": "EcoNews of 16 November 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/EcoNews-16-November-2026-11/16/2026,53949",
+   "source": "bnp-paribas-research",
+   "published": "2026-11-15T23:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4d20e2200b74d8e8",
+   "title": "Markets Overview of 16 November 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/Markets-Overview-16-November-2026-11/16/2026,53950",
+   "source": "bnp-paribas-research",
+   "published": "2026-11-15T23:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
    "id": "14cf1b2a9f1e5724",
    "title": "AI Ambitions. Pension Obligations.",
    "url": "https://www.cambridgeassociates.com/insight/ai-ambitions-pension-obligations/",
@@ -2496,6 +2608,33 @@
    "baseline": true
   },
   {
+   "id": "14a9b092b3d5187c",
+   "title": "2026 has exposed new risks for the European gas market",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/2026-exposed-risks-European-market-11/9/2026,53921",
+   "source": "bnp-paribas-research",
+   "published": "2026-11-08T23:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "9a7f85a788b38cd2",
+   "title": "EcoNews of 9 November 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/EcoNews-9-November-2026-11/9/2026,53922",
+   "source": "bnp-paribas-research",
+   "published": "2026-11-08T23:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "6bda7560ff7d268f",
+   "title": "Markets Overview of 9 November 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/Markets-Overview-9-November-2026-11/9/2026,53923",
+   "source": "bnp-paribas-research",
+   "published": "2026-11-08T23:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
    "id": "a0e52e5f1489b76f",
    "title": "Price efficiency in securities lending",
    "url": "https://www.bankofengland.co.uk/working-paper/2026/price-efficiency-in-securities-lending",
@@ -2556,6 +2695,15 @@
    "source": "boe",
    "published": "2026-11-05T15:17:30+00:00",
    "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "0dfe9ba306431861",
+   "title": "Transmission and conduct of monetary policy in Switzerland",
+   "url": "https://www.snb.ch/en/publications/communication/speeches/2026/ref_20261105_msl",
+   "source": "snb",
+   "published": "2026-11-05T12:40:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
    "baseline": true
   },
   {
@@ -2712,6 +2860,33 @@
    "baseline": true
   },
   {
+   "id": "9b61d4af5dd0d07b",
+   "title": "US Midterms: The cost of living is now a pivotal issue",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/US-Midterms-cost-living-pivotal-issue-11/2/2026,53888",
+   "source": "bnp-paribas-research",
+   "published": "2026-11-01T23:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "cc8c242cf82f254a",
+   "title": "EcoNews of 2 November 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/EcoNews-2-November-2026-11/2/2026,53889",
+   "source": "bnp-paribas-research",
+   "published": "2026-11-01T23:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "88f13d34bab4d9a8",
+   "title": "Markets Overview of 2 November 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/Markets-Overview-2-November-2026-11/2/2026,53886",
+   "source": "bnp-paribas-research",
+   "published": "2026-11-01T23:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
    "id": "e9a2bda9b38792f5",
    "title": "Secondaries in Private Investment Portfolios: A Framework for Strategic Allocation",
    "url": "https://www.cambridgeassociates.com/insight/secondaries-in-private-investment-portfolios-a-framework-for-strategic-allocation/",
@@ -2745,6 +2920,15 @@
    "source": "boe",
    "published": "2026-10-30T09:30:00+00:00",
    "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "992180088701be92",
+   "title": "Liquidity against collateral: the SNB's approach",
+   "url": "https://www.snb.ch/en/publications/communication/speeches/2026/ref_20261029_gpetmo",
+   "source": "snb",
+   "published": "2026-10-29T17:30:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
    "baseline": true
   },
   {
@@ -2790,6 +2974,33 @@
    "source": "fidelity-digital-assets",
    "published": "2026-10-28T08:00:00+00:00",
    "first_seen": "2026-12-04T22:00:56+00:00",
+   "baseline": true
+  },
+  {
+   "id": "fa775adf422d297c",
+   "title": "Why China resists rebalancing its growth model?",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/China-resists-rebalancing-growth-model-10/26/2026,53877",
+   "source": "bnp-paribas-research",
+   "published": "2026-10-25T23:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e7e5fad433c6ac8c",
+   "title": "EcoNews of 26 October 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/EcoNews-26-October-2026-10/26/2026,53878",
+   "source": "bnp-paribas-research",
+   "published": "2026-10-25T23:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "b341cfc641dd6337",
+   "title": "Markets Overview of 26 October 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/Markets-Overview-26-October-2026-10/26/2026,53875",
+   "source": "bnp-paribas-research",
+   "published": "2026-10-25T23:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
    "baseline": true
   },
   {
@@ -2865,6 +3076,33 @@
    "baseline": true
   },
   {
+   "id": "c6ea91c216e98994",
+   "title": "Postcard from Bangkok IMF meetings: don’t take resilience for granted",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/Postcard-from-Bangkok-IMF-meetings-take-resilience-granted-10/19/2026,53858",
+   "source": "bnp-paribas-research",
+   "published": "2026-10-18T22:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c2225af690f1ff3a",
+   "title": "EcoNews of 19 October 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/EcoNews-19-October-2026-10/19/2026,53859",
+   "source": "bnp-paribas-research",
+   "published": "2026-10-18T22:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "3f83449cad36b986",
+   "title": "Markets Overview of 19 October 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/Markets-Overview-19-October-2026-10/19/2026,53856",
+   "source": "bnp-paribas-research",
+   "published": "2026-10-18T22:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
    "id": "ca68e18ade515eff",
    "title": "Cost estimate of proposed changes to Canada Summer Jobs",
    "url": "https://www.pbo-dpb.ca/en/publications/ES-2627-003-C--cost-estimate-proposed-changes-canada-summer-jobs--estimation-cout-changements-proposes-emplois-ete-canada",
@@ -2925,6 +3163,33 @@
    "source": "pbo-canada",
    "published": "2026-10-13T13:00:00+00:00",
    "first_seen": "2026-12-04T22:00:56+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4b83b9eef3322167",
+   "title": "What sector analysis tells us about Europe's recovery, two years after the \"Draghi\" report",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/sector-analysis-tells-about-Europe-recovery-years-Draghi-report-10/12/2026,53844",
+   "source": "bnp-paribas-research",
+   "published": "2026-10-11T22:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "7a08116b799c791c",
+   "title": "EcoNews of 12 October 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/EcoNews-12-October-2026-10/12/2026,53845",
+   "source": "bnp-paribas-research",
+   "published": "2026-10-11T22:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "98027219b8fc7980",
+   "title": "Markets Overview of 12 October 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/Markets-Overview-12-October-2026-10/12/2026,53846",
+   "source": "bnp-paribas-research",
+   "published": "2026-10-11T22:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
    "baseline": true
   },
   {
@@ -3027,12 +3292,48 @@
    "baseline": true
   },
   {
+   "id": "40ee930c577d364a",
+   "title": "When it comes to China, Europe should focus less on its trade deficits and more on its investments",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/comes-China-Europe-should-focus-less-trade-deficits-investments-10/5/2026,53820",
+   "source": "bnp-paribas-research",
+   "published": "2026-10-04T22:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a454fbedd559e6db",
+   "title": "EcoNews of 5 October 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/EcoNews-5-October-2026-10/5/2026,53827",
+   "source": "bnp-paribas-research",
+   "published": "2026-10-04T22:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4c9b20a859eb06cb",
+   "title": "Markets Overview of 5 October 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/Markets-Overview-5-October-2026-10/5/2026,53828",
+   "source": "bnp-paribas-research",
+   "published": "2026-10-04T22:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
    "id": "206bf7dae1b00215",
    "title": "How firms are planning to finance AI adoption",
    "url": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261002~7e82912ad5.en.html",
    "source": "ecb-publications",
    "published": "2026-10-02T09:00:00+00:00",
    "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "19128c0f53883e90",
+   "title": "Tenth Karl Brunner Distinguished Lecture - Introduction of Mario Draghi",
+   "url": "https://www.snb.ch/en/publications/communication/speeches/2026/ref_20261001_msl",
+   "source": "snb",
+   "published": "2026-10-01T15:30:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
    "baseline": true
   },
   {
@@ -3054,6 +3355,15 @@
    "baseline": true
   },
   {
+   "id": "392b0b2e9bf96767",
+   "title": "Quarterly Bulletin 3/2026",
+   "url": "https://www.snb.ch/en/publications/quarterly-bulletin/2026/quartbul_2026_3_komplett",
+   "source": "snb",
+   "published": "2026-09-30T13:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
    "id": "2b2cff0a597548de",
    "title": "The Role of Repos in Monetary Policy Implementation",
    "url": "https://libertystreeteconomics.newyorkfed.org/2026/09/the-role-of-repos-in-monetary-policy-implementation/",
@@ -3069,6 +3379,33 @@
    "source": "nyfed-liberty-street",
    "published": "2026-09-29T11:00:00+00:00",
    "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "40894224708ed7c6",
+   "title": "Five reasons why French growth should pick up",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/Five-reasons-French-growth-should-pick-9/29/2026,53792",
+   "source": "bnp-paribas-research",
+   "published": "2026-09-28T22:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "2bf7c3c90a1d246f",
+   "title": "EcoNews of 28 September 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/EcoNews-28-September-2026-9/29/2026,53793",
+   "source": "bnp-paribas-research",
+   "published": "2026-09-28T22:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "3c88063dead1bb94",
+   "title": "Markets Overview of 28 September 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/Markets-Overview-28-September-2026-9/29/2026,53794",
+   "source": "bnp-paribas-research",
+   "published": "2026-09-28T22:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
    "baseline": true
   },
   {
@@ -3099,6 +3436,24 @@
    "baseline": true
   },
   {
+   "id": "1eeae1badbbf030c",
+   "title": "Introductory remarks, news conference",
+   "url": "https://www.snb.ch/en/publications/communication/speeches-restricted/ref_20260924_mslanmargpe",
+   "source": "snb",
+   "published": "2026-09-24T08:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "b036f4074e3ca71f",
+   "title": "Monetary policy assessment of 24 September 2026",
+   "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924",
+   "source": "snb",
+   "published": "2026-09-24T07:30:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
    "id": "44432103a72020ac",
    "title": "Global trade is changing how the Canadian economy works",
    "url": "https://www.bankofcanada.ca/2026/09/global-trade-is-changing-how-the-canadian-economy-works/",
@@ -3114,6 +3469,33 @@
    "source": "nyfed-liberty-street",
    "published": "2026-09-22T11:00:00+00:00",
    "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "cdd5ea6c1582378a",
+   "title": "Argentina versus Türkiye: when disinflation strategies are compared, the picture is not rosy in Argentina",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/Argentina-versus-Turkiye-disinflation-strategies-compared-picture-rosy-Argentina-9/21/2026,53756",
+   "source": "bnp-paribas-research",
+   "published": "2026-09-20T22:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c27bd62571cef10f",
+   "title": "EcoNews of 21 September 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/EcoNews-21-September-2026-9/21/2026,53757",
+   "source": "bnp-paribas-research",
+   "published": "2026-09-20T22:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4853118b1de8271a",
+   "title": "Markets Overview of 21 September 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/Markets-Overview-21-September-2026-9/21/2026,53758",
+   "source": "bnp-paribas-research",
+   "published": "2026-09-20T22:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
    "baseline": true
   },
   {
@@ -3153,6 +3535,33 @@
    "baseline": true
   },
   {
+   "id": "e90ded019b0855c9",
+   "title": "Eight Reasons Why the Fed Should Raise Rates",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/Eight-Reasons-Should-Raise-Rates-9/14/2026,53743",
+   "source": "bnp-paribas-research",
+   "published": "2026-09-13T22:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "50d70d816433db84",
+   "title": "EcoNews of 14 September 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/EcoNews-14-September-2026-9/14/2026,53744",
+   "source": "bnp-paribas-research",
+   "published": "2026-09-13T22:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "f2128de225c64255",
+   "title": "Markets Overview of 14 September 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/Markets-Overview-14-September-2026-9/14/2026,53741",
+   "source": "bnp-paribas-research",
+   "published": "2026-09-13T22:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
    "id": "5eacf71557c93029",
    "title": "Investment Multipliers",
    "url": "https://www.pbo-dpb.ca/en/publications/NT-2627-012-C--investment-multipliers--multiplicateurs-investissement",
@@ -3168,6 +3577,33 @@
    "source": "eia",
    "published": "2026-09-09T17:00:00+00:00",
    "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "8607d489daf4ba93",
+   "title": "India: Why is a Middle Class struggling to emerge despite record Growth?",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/India-Middle-Class-struggling-emerge-despite-record-Growth-9/7/2026,53737",
+   "source": "bnp-paribas-research",
+   "published": "2026-09-06T22:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "229d26ed78b142bd",
+   "title": "EcoNews of 7 September 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/EcoNews-7-September-2026-9/7/2026,53738",
+   "source": "bnp-paribas-research",
+   "published": "2026-09-06T22:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "3642c1b21ff16205",
+   "title": "Markets Overview - 7 September 2026",
+   "url": "https://economic-research.bnpparibas.com/html/en-US/Markets-Overview-7-September-2026-9/7/2026,53735",
+   "source": "bnp-paribas-research",
+   "published": "2026-09-06T22:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
    "baseline": true
   },
   {
@@ -3204,6 +3640,15 @@
    "source": "nyfed-liberty-street",
    "published": "2026-09-01T11:00:00+00:00",
    "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "0b6d932db36f3281",
+   "title": "Monetary policy and financial stability at the SNB: the role of macroprudential tools",
+   "url": "https://www.snb.ch/en/publications/communication/speeches/2026/ref_20260826_anmar",
+   "source": "snb",
+   "published": "2026-08-26T16:15:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
    "baseline": true
   },
   {
@@ -3369,12 +3814,39 @@
    "baseline": true
   },
   {
+   "id": "462be1a4a21bb05a",
+   "title": "Quarterly Bulletin 2/2026",
+   "url": "https://www.snb.ch/en/publications/quarterly-bulletin/2026/quartbul_2026_2_komplett",
+   "source": "snb",
+   "published": "2026-06-24T13:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
    "id": "735910e134a5175b",
    "title": "Delivering Automatic Federal Benefits for Low-Income Individuals",
    "url": "https://www.pbo-dpb.ca/en/publications/ES-2627-001-S--delivering-automatic-federal-benefits-low-income-individuals--automatiser-versement-prestations-federales-personnes-faible-revenu",
    "source": "pbo-canada",
    "published": "2026-06-18T13:00:00+00:00",
    "first_seen": "2026-12-04T22:00:56+00:00",
+   "baseline": true
+  },
+  {
+   "id": "7c02851f078beab3",
+   "title": "Introductory remarks, news conference",
+   "url": "https://www.snb.ch/en/publications/communication/speeches-restricted/ref_20260618_mslanmargpe",
+   "source": "snb",
+   "published": "2026-06-18T08:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "20370e2ffb9b3554",
+   "title": "Monetary policy assessment of 18 June 2026",
+   "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260618",
+   "source": "snb",
+   "published": "2026-06-18T07:30:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
    "baseline": true
   },
   {
@@ -3522,6 +3994,33 @@
    "baseline": true
   },
   {
+   "id": "13a3863231d5c1c0",
+   "title": "The SNB - firmly anchored even in turbulent times",
+   "url": "https://www.snb.ch/en/publications/communication/speeches/2026/ref_20260424_jsb",
+   "source": "snb",
+   "published": "2026-04-24T08:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "6885592034916dc7",
+   "title": "Comments on Swiss monetary policy",
+   "url": "https://www.snb.ch/en/publications/communication/speeches/2026/ref_20260424_msl",
+   "source": "snb",
+   "published": "2026-04-24T08:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "17791a80052129ad",
+   "title": "Swipe, scan, tap: the cashless payments market",
+   "url": "https://www.snb.ch/en/publications/communication/speeches/2026/ref_20260416_gpetmo",
+   "source": "snb",
+   "published": "2026-04-16T16:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
    "id": "39fb674150ac382c",
    "title": "EIA releases the Annual Energy Outlook 2026",
    "url": "https://www.eia.gov/pressroom/releases/press587.php",
@@ -3546,6 +4045,33 @@
    "source": "eia",
    "published": "2026-03-25T16:00:00+00:00",
    "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "9d07f6839b6e6d0a",
+   "title": "Quarterly Bulletin 1/2026",
+   "url": "https://www.snb.ch/en/publications/quarterly-bulletin/2026/quartbul_2026_1_komplett",
+   "source": "snb",
+   "published": "2026-03-25T14:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "60ee8da1380e3b02",
+   "title": "Introductory remarks, news conference",
+   "url": "https://www.snb.ch/en/publications/communication/speeches-restricted/ref_20260319_mslanmargpe",
+   "source": "snb",
+   "published": "2026-03-19T09:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "b38b154f21631a00",
+   "title": "Monetary policy assessment of 19 March 2026",
+   "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260319",
+   "source": "snb",
+   "published": "2026-03-19T08:30:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
    "baseline": true
   },
   {
@@ -3630,6 +4156,24 @@
    "baseline": true
   },
   {
+   "id": "696eea7e13c746a2",
+   "title": "Quarterly Bulletin 4/2025",
+   "url": "https://www.snb.ch/en/publications/quarterly-bulletin/2025/quartbul_2025_4_komplett",
+   "source": "snb",
+   "published": "2025-12-17T14:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ca3ca89a79907f18",
+   "title": "Monetary policy assessment of 11 December 2025",
+   "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20251211",
+   "source": "snb",
+   "published": "2025-12-11T08:30:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
    "id": "55cc4af895bc3cb2",
    "title": "Monetary Policy Report—October 2025",
    "url": "https://www.bankofcanada.ca/publications/mpr/mpr-2025-10-29/",
@@ -3639,12 +4183,57 @@
    "baseline": true
   },
   {
+   "id": "fc810bb357052225",
+   "title": "Monetary policy assessment of September 2025: Summary of discussion",
+   "url": "https://www.snb.ch/en/publications/communication/press-releases/2025/pre_20251023_1",
+   "source": "snb",
+   "published": "2025-10-23T07:30:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ee1eb8a0bd234764",
+   "title": "Quarterly Bulletin 3/2025",
+   "url": "https://www.snb.ch/en/publications/quarterly-bulletin/2025/quartbul_2025_3_komplett",
+   "source": "snb",
+   "published": "2025-10-01T13:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a491883941526273",
+   "title": "Monetary policy assessment of 25 September 2025",
+   "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20250925",
+   "source": "snb",
+   "published": "2025-09-25T07:30:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
    "id": "fab15451b0010c06",
    "title": "Monetary Policy Report—July 2025",
    "url": "https://www.bankofcanada.ca/publications/mpr/mpr-2025-07-30/",
    "source": "boc",
    "published": "2025-07-30T09:46:48+00:00",
    "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ba33891eb0edf384",
+   "title": "Quarterly Bulletin 2/2025",
+   "url": "https://www.snb.ch/en/publications/quarterly-bulletin/2025/quartbul_2025_2_komplett",
+   "source": "snb",
+   "published": "2025-06-25T13:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "9a5c59ca26c8dce4",
+   "title": "Monetary policy assessment of 19 June 2025",
+   "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20250619_2",
+   "source": "snb",
+   "published": "2025-06-19T07:30:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
    "baseline": true
   },
   {
@@ -3663,6 +4252,24 @@
    "source": "boc",
    "published": "2025-04-16T09:46:32+00:00",
    "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d7d3ea686499c1f2",
+   "title": "Quarterly Bulletin 1/2025",
+   "url": "https://www.snb.ch/en/publications/quarterly-bulletin/2025/quartbul_2025_1_komplett",
+   "source": "snb",
+   "published": "2025-03-26T14:00:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "54324d4917e8b62b",
+   "title": "Monetary policy assessment of 20 March 2025",
+   "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20250320",
+   "source": "snb",
+   "published": "2025-03-20T08:30:00+00:00",
+   "first_seen": "2026-12-04T22:15:05+00:00",
    "baseline": true
   },
   {
@@ -3761,6 +4368,24 @@
    "url": "https://www.bankofcanada.ca/2019/05/fsr-summary-2019/",
    "source": "boc",
    "published": "2019-05-16T10:30:49+00:00",
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a0776928cf4caac0",
+   "title": "The electricity tipping point the next energy boom",
+   "url": "https://www.gmo.com/americas/research-library/the-electricity-tipping-point--the-next-energy-boom_insights/",
+   "source": "gmo",
+   "published": null,
+   "first_seen": "2026-12-04T21:22:25+00:00",
+   "baseline": true
+  },
+  {
+   "id": "5fc53667b53d16c6",
+   "title": "Targeting Outcomes",
+   "url": "https://www.gmo.com/americas/research-library/targeting-outcomes_insights/",
+   "source": "gmo",
+   "published": null,
    "first_seen": "2026-12-04T21:22:25+00:00",
    "baseline": true
   },
@@ -7920,6 +8545,1356 @@
    "source": "jll",
    "published": null,
    "first_seen": "2026-12-04T22:00:56+00:00",
+   "baseline": true
+  },
+  {
+   "id": "3884855b7ef3c200",
+   "title": "Lost in Transition: Financial Barriers to New Technologies -- by Philippe Aghion, Antonin Bergeaud, Maarten De Ridder, John Van Reenen",
+   "url": "https://www.nber.org/papers/w36061",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "cca734de4dbf4946",
+   "title": "Food Systems and the Wealth of Nations: Food, Nitrogen, People and Power over Twelve Thousand Years -- by Jeffrey D. Sachs",
+   "url": "https://www.nber.org/papers/w36062",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "6dc4e506cc0bea3b",
+   "title": "Trade Dynamics When Tariffs are not Tariffs -- by George A. Alessandria, Shafaat Yar Khan, Armen Khederlarian, Kim J. Ruhl, Joseph B. Steinberg",
+   "url": "https://www.nber.org/papers/w36063",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c042861ffa20c8d0",
+   "title": "Managing Drug Use Through Administrative Burden: Evidence from Medicaid -- by Abby E. Alpert, Ruochen Sun",
+   "url": "https://www.nber.org/papers/w36064",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "afe83395e517a00e",
+   "title": "Easy to Collect, Costly to Bear: Mobile Money Taxation and Network Spillovers in Tanzania -- by Youssef Benzarti, Santiago Garriga, Darío Tortarolo",
+   "url": "https://www.nber.org/papers/w36065",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "af3a77090b58f10f",
+   "title": "A Macroeconomic Model of the Cross-Section of Currencies -- by Aleksei Oskolkov, Diego J. Perez",
+   "url": "https://www.nber.org/papers/w36066",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e405e02122b0ff0a",
+   "title": "Who Benefits from Remote Work? -- by Abhinav Gupta, Arpit Gupta, Elena Simintzi",
+   "url": "https://www.nber.org/papers/w36067",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "852639b2be5cf089",
+   "title": "Middle Powers and a Rupturing Global Order -- by George Cui, Nicolas Fernandez-Arias, Pierre-Olivier Gourinchas, Gee Hee Hong, Nan Li, Andrea F. Presbitero, Petia Topalova, Shihangyin (Frank) Zhang, Robert Zymek",
+   "url": "https://www.nber.org/papers/w36068",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e0a8486cfc5b2774",
+   "title": "The Old Man and the Gene: Thirteen Tests of the Additive Genetic Model of Social Mobility -- by Zachary Ward",
+   "url": "https://www.nber.org/papers/w36069",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "1a757cd1db4ac5c7",
+   "title": "Eliminating Limits: How Removing Asset and Income Tests Affects Older Households’ SNAP Participation -- by Melissa McInerney, Melinda S. Morrill, De Fen Hsu",
+   "url": "https://www.nber.org/papers/w36070",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "0d7e39c011b26369",
+   "title": "Who Wants Carbon Offsets? And Why It Matters -- by Matthew J. Kotchen, Andrew J. Vogt",
+   "url": "https://www.nber.org/papers/w36071",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "8216a2269424c39e",
+   "title": "Union Earnings Gaps and Membership Dynamics -- by Henry S. Farber, Stephen Machin",
+   "url": "https://www.nber.org/papers/w36072",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "07af872a5c736c38",
+   "title": "Competitive Effects of Vertical Integration Under Uncertainty and Incomplete Insurance -- by Ali Hortaçsu, Keisuke Ito, Eric Richert",
+   "url": "https://www.nber.org/papers/w36073",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "7e1a5395c97d6e7c",
+   "title": "The Impact of Medicare on Life Expectancy -- by Andrew Goodman-Bacon, Charles Hutchinson, Adriana Lleras-Muney, Joseph Price, Dahai Yue",
+   "url": "https://www.nber.org/papers/w36074",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "bc799e1d47d4bafd",
+   "title": "Marriage, Children, and Life Priorities: New Evidence from a Survey of Young Adults in the United States -- by Melissa Schettini Kearney, Riley Wilson, Alden Q. Barson",
+   "url": "https://www.nber.org/papers/w36075",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d87ec98bfeaa48af",
+   "title": "Gender Disparities in the Welfare Effect of the Minimum Wage -- by Decio Coviello, Erika Deserranno, Nicola Persico",
+   "url": "https://www.nber.org/papers/w36076",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c9916154294435f7",
+   "title": "Intermediaries, Quality Incentives, and Upgrading along Supply Chains -- by Jie Bai, Lauren F. Bergquist, Ameet Morjaria, Russell Morton, Yulu Tang",
+   "url": "https://www.nber.org/papers/w36077",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "156a26ffe135ae8d",
+   "title": "Algorithms for Predictive Analytics: Communication, Privacy and Weights -- by Weili Ding, Steven F. Lehrer, Tian Xie",
+   "url": "https://www.nber.org/papers/w36078",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e884f072f9162937",
+   "title": "Nonwage Benefits at Small Firms: Evidence from Payroll Records -- by Adam Bloomfield, Nich Tremper, Sita Slavov",
+   "url": "https://www.nber.org/papers/w36079",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "2b141044c4aebce7",
+   "title": "Business Incubators, Training and Entrepreneurship: Short-Term Evidence from Ghana -- by Ama B. Abeberese, Patrick O. Asuming, Ritam Chaurey",
+   "url": "https://www.nber.org/papers/w36080",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "7db0e835817b358f",
+   "title": "External Stakeholders and the Rigor of Entrepreneurial Experimentation -- by Jennifer L. Kao, Abhishek Nagaraj",
+   "url": "https://www.nber.org/papers/w36081",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a87fe05b985ec775",
+   "title": "Decision Theory with Degree of Membership in the State Space -- by Jeff Dominitz, Charles F. Manski",
+   "url": "https://www.nber.org/papers/w36082",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "9100b79f31619bc7",
+   "title": "The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation -- by Oded Galor",
+   "url": "https://www.nber.org/papers/w36083",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4dcd57e32648f05e",
+   "title": "What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending -- by Yuriy Gorodnichenko, Philipp Heil",
+   "url": "https://www.nber.org/papers/w36084",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "9cf30b3f4379a56c",
+   "title": "All the President's Congressmen: Partisan Bias in Congressional Economic Speeches -- by Martin H. Saavedra",
+   "url": "https://www.nber.org/papers/w36085",
+   "source": "nber",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "99da3403479d7134",
+   "title": "The Odds and Drivers of a More Aggressive Bank of Canada",
+   "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.insights-and-views.boc-tightening--december-4--2026-.html",
+   "source": "scotiabank-economics",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a1e82a57960c12d4",
+   "title": "Jobs Data Is the Latest Evidence the BoC is Behind",
+   "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.economic-indicators.scotia-flash.-december-4--2026-.html",
+   "source": "scotiabank-economics",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "1a47c4ca14b9916f",
+   "title": "The Fed Will Still Hike Despite Disappointing Nonfarm",
+   "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.economic-indicators.scotia-flash.-december-4--2026--1.html",
+   "source": "scotiabank-economics",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d4f9abbf987458d0",
+   "title": "Canada’s Economy Got a Report Card the BoC Will Hawkishly Welcome",
+   "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.economic-indicators.scotia-flash.-november-30--2026-.html",
+   "source": "scotiabank-economics",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "6bd6e85e8fe9cefb",
+   "title": "Calendar of Economic Release Dates (December 2026)",
+   "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--december-2026-.html",
+   "source": "scotiabank-economics",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "61ebd04f097e19a6",
+   "title": "Market volatility tools to help guide your clients",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2022/q1/market-volatility-tools-to-help-guide-your-clients.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "aa130001e12f5bf6",
+   "title": "Global market outlook",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/global-market-outlook.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "745d0df9fb8700e7",
+   "title": "Asset allocation viewpoints",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/asset-allocation-viewpoints.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "1ff778063c201140",
+   "title": "Global markets weekly update",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/global-markets-weekly-update.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "aba9e5c4a5e3e34d",
+   "title": "Anthropics ipo and the next phase of ai",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q4/anthropics-ipo-and-the-next-phase-of-ai.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "8405c5bfbafc0fbd",
+   "title": "Beyond ai a broader opportunity in emerging markets",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q4/beyond-ai-a-broader-opportunity-in-emerging-markets.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "2ba48f93f4ac6b34",
+   "title": "Four ways growing dividends can add value for investors",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q4/four-ways-growing-dividends-can-add-value-for-investors.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "6149928bd17b99eb",
+   "title": "Webinar replay 2027 global market outlook",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q4/webinar-replay-2027-global-market-outlook.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "f2991107534ffcf3",
+   "title": "When ai starts doing the work twenty twenty seven global market outlook",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q4/when-ai-starts-doing-the-work-twenty-twenty-seven-global-market-outlook.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "be18dd5a3fdf1dcd",
+   "title": "Where private capital has an edge twenty twenty seven global market outlook",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q4/where-private-capital-has-an-edge-twenty-twenty-seven-global-market-outlook.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e20aa855e20f08cd",
+   "title": "Post midterms whats next for policy the economy and financial markets",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q4/post-midterms-whats-next-for-policy-the-economy-and-financial-markets.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d85973ef3b14ec15",
+   "title": "Us midterm elections what investors need to know",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q3/us-midterm-elections-what-investors-need-to-know.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ea7ea663fd13a018",
+   "title": "Metamorphosis how flows ownership and tech are changing markets",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q3/metamorphosis-how-flows-ownership-and-tech-are-changing-markets.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "edc04ac70f8709f9",
+   "title": "Geopolitical fragmentation raises risk premium",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q2/geopolitical-fragmentation-raises-risk-premium.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "43eaaaed6d2f3d9b",
+   "title": "Unruptured why the market order is holding for now",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q2/unruptured-why-the-market-order-is-holding-for-now.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a21442a070987a19",
+   "title": "Staying invested the cost of cashing out during a market sell off",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q2/staying-invested-the-cost-of-cashing-out-during-a-market-sell-off.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ea1ef543a6649328",
+   "title": "As chinas disinflation fades inflation risks may rise globally",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q2/as-chinas-disinflation-fades-inflation-risks-may-rise-globally.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ce55581afee11d2c",
+   "title": "Resetting expectations for diversification twenty twenty seven global market outlook",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q4/resetting-expectations-for-diversification-twenty-twenty-seven-global-market-outlook.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c9b28e1c0713d235",
+   "title": "Bonds are paying their way again twenty twenty seven global market outlook",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q4/bonds-are-paying-their-way-again-twenty-twenty-seven-global-market-outlook.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "2aca92de698f88d2",
+   "title": "Are higher rates catching up with small caps",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q4/are-higher-rates-catching-up-with-small-caps.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "24761cb9968a5665",
+   "title": "In the age of ai better questions are the new investment edge",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q4/in-the-age-of-ai-better-questions-are-the-new-investment-edge.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4bfc603b815d30ed",
+   "title": "How active etfs could reduce a portfolios tax liability",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q4/how-active-etfs-could-reduce-a-portfolios-tax-liability.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "013e9617c18e3ac5",
+   "title": "How far will the fed go",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q4/how-far-will-the-fed-go.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "0965d35f8b5c97ed",
+   "title": "Webinar replay q4 26 asset allocation viewpoints",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q4/webinar-replay-q4-26-asset-allocation-viewpoints.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c031a90d8ab500cf",
+   "title": "Why the price of capital is rising twenty twenty seven global market outlook",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q4/why-the-price-of-capital-is-rising-twenty-twenty-seven-global-market-outlook.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "033b90705f577eff",
+   "title": "The new economics of building things twenty twenty seven global market outlook",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q4/the-new-economics-of-building-things-twenty-twenty-seven-global-market-outlook.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a6abe8466a7520df",
+   "title": "Our view on recent ai related market developments",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q4/our-view-on-recent-ai-related-market-developments.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ff962a9441c46132",
+   "title": "A five dimensional framework for retirement income needs and solutions",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2024/q2/a-five-dimensional-framework-for-retirement-income-needs-and-solutions.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "10a19ec2ee129f23",
+   "title": "Why the lowest tax bill today isnt always the best answer",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q4/why-the-lowest-tax-bill-today-isnt-always-the-best-answer.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "3514f3c9482d99da",
+   "title": "What the regulatory backdrop means for private assets in dc plans",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q4/what-the-regulatory-backdrop-means-for-private-assets-in-dc-plans.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c5d0ec2b9b57bc4c",
+   "title": "I need two hundred thousand now what",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q3/i-need-two-hundred-thousand-now-what.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "5d4d2028aefa59c7",
+   "title": "Five guiding fiduciary principles",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q3/five-guiding-fiduciary-principles.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e4efd949337731c0",
+   "title": "A behavioral case for annuities",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q3/a-behavioral-case-for-annuities.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c7c4bf925b29e58b",
+   "title": "Understanding the evolving opportunity for financial advice",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q3/understanding-the-evolving-opportunity-for-financial-advice.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d31858acf04405c0",
+   "title": "Evolving auto features to improve retirement adequacy",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q2/evolving-auto-features-to-improve-retirement-adequacy.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4bfd0ed555ada881",
+   "title": "Private assets in dc plans whats changed whats next",
+   "url": "https://www.troweprice.com/financial-intermediary/us/en/insights/articles/2026/q2/private-assets-in-dc-plans-whats-changed-whats-next.html",
+   "source": "t-rowe-price",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ed8b738471dc0974",
+   "title": "Spanish election: five investment implications to watch",
+   "url": "https://www.wellington.com/en/insights/spanish-election-five-investment-implications",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ecc6bc53386e94da",
+   "title": "Top of Mind: Three surprises — and one common thread",
+   "url": "https://www.wellington.com/en/insights/top-of-mind-surprise",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e6781d84aaa463f7",
+   "title": "Congress changes, geopolitical risk doesn’t",
+   "url": "https://www.wellington.com/en/insights/us-midterm-elections-geopolitical-risk",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "7b7a7205c15e5c56",
+   "title": "Weekly Market Update",
+   "url": "https://www.wellington.com/en/insights/weekly-market-video-update",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "1ad70abfcd858652",
+   "title": "Chart in focus: Balancing risk and reward with hybrid capital",
+   "url": "https://www.wellington.com/en/insights/chart-in-focus-hybrid-capital",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "529d48e3b540f140",
+   "title": "Designing an executive compensation program: 5 best practices for private companies",
+   "url": "https://www.wellington.com/en/insights/compensation-best-practices-private-companies",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "76df29d9a5f367f7",
+   "title": "The convergence of public and private markets — part 3",
+   "url": "https://www.wellington.com/en/insights/public-private-convergence-part-three",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "1d31c3d16031d1e9",
+   "title": "Setting ROAs for 2027: A guide for US corporate and public plans",
+   "url": "https://www.wellington.com/en/insights/setting-roa-assumptions-for-us-pension-plans",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "178f57bf894920fa",
+   "title": "AI dispersion: Why hedge fund flexibility may matter more in the next phase",
+   "url": "https://www.wellington.com/en/insights/ai-dispersion-hedge-fund-flexibility",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e7f4ef491d5b2d2a",
+   "title": "How a fundamental approach can help measure private equity risk",
+   "url": "https://www.wellington.com/en/insights/measuring-private-equity-risk",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "f1004b8608d26639",
+   "title": "Asset Allocation Outlook",
+   "url": "https://www.wellington.com/en/insights/monthly-asset-allocation-outlook",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "f2dd362769e922b1",
+   "title": "Could credit markets derail the AI boom?",
+   "url": "https://www.wellington.com/en/insights/credit-markets-could-derail-the-ai-boom",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "1438446163a2465f",
+   "title": "Is AI the new China? Three lessons for investors",
+   "url": "https://www.wellington.com/en/insights/investment-angles-is-ai-the-new-china",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "7999e922fb739d84",
+   "title": "Seeking income without stretching for risk",
+   "url": "https://www.wellington.com/en/insights/insurance-asset-allocation-outlook-q4-2026",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "95a906cc34759fc3",
+   "title": "US midterm elections: Why they matter for markets",
+   "url": "https://www.wellington.com/en/insights/investment-angles-us-midterm-elections-markets",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d8fdb56feae9194e",
+   "title": "Quarterly Market Review — 3Q26",
+   "url": "https://www.wellington.com/en/insights/quarterly-market-review",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "f1218a8da1a2e1c8",
+   "title": "Kevin Warsh’s new Fed framework could mean more rate hikes",
+   "url": "https://www.wellington.com/en/insights/kevin-warsh-fed-interest-rate-hikes",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "eba09abf3274cd05",
+   "title": "The convergence of public and private markets — part 2",
+   "url": "https://www.wellington.com/en/insights/public-private-convergence-part-two",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "f04732ea6d6957c2",
+   "title": "Why investors should pay attention to AI regulation",
+   "url": "https://www.wellington.com/en/insights/investment-angles-ai-regulation",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "3161c4f5150d3166",
+   "title": "The rally: Refusing to yield?",
+   "url": "https://www.wellington.com/en/insights/quarterly-asset-allocation-outlook",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e02d765c10c96be8",
+   "title": "Can infrastructure investors pair growth and stability?",
+   "url": "https://www.wellington.com/en/insights/growth-vs-stability-in-infrastructure-investment",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "070c9e022730fb4c",
+   "title": "Evergreen and drawdown funds: Structural considerations for private equity",
+   "url": "https://www.wellington.com/en/insights/evergreen-and-drawdown-funds",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "889721e96f8b4e82",
+   "title": "The total portfolio approach: A mindset, not a mandate",
+   "url": "https://www.wellington.com/en/insights/total-portfolio-approach-mindset",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "2c394bf1339db239",
+   "title": "US utilities: What data center politics could mean for investors",
+   "url": "https://www.wellington.com/en/insights/us-utilities-data-center-politics-investors",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "deb1f67cc8fbdb35",
+   "title": "Rapid fire questions with Jeremy Butterworth on 2026 credit markets",
+   "url": "https://www.wellington.com/en/insights/rfq-on-2026-credit-markets",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4584a81098853dd9",
+   "title": "Resilient growth, rising risks: Investing through the energy shock",
+   "url": "https://www.wellington.com/en/insights/investing-through-the-energy-shock-eoin-ocallaghan-market-outlook",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "8ce5c22d8e3d7ee7",
+   "title": "Private credit in the LDI toolkit: What plan sponsors need to know",
+   "url": "https://www.wellington.com/en/insights/corporate-db-plan-private-debt-primer",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "84fcc7eef8cbc4df",
+   "title": "The Next Great AI Companies May Look Like Services Companies",
+   "url": "https://www.wellington.com/en/insights/ai-native-services",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e07bf0dd20d3f459",
+   "title": "European high yield: time for selectivity",
+   "url": "https://www.wellington.com/en/insights/european-high-yield-selectivity",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "96451c5771e035e1",
+   "title": "September FOMC: Doves capitulate",
+   "url": "https://www.wellington.com/en/insights/september-fomc-doves-capitulate",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a32a276bcf62221b",
+   "title": "Monthly Market Review — August 2026",
+   "url": "https://www.wellington.com/en/insights/monthly-market-review",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "2619d0584397cfb5",
+   "title": "Oil is the spark — the cost of capital is the story",
+   "url": "https://www.wellington.com/en/insights/oil-and-the-rising-cost-of-capital",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "51a0b3c2a5e44544",
+   "title": "Governance best practices in public markets",
+   "url": "https://www.wellington.com/en/insights/governance-best-practices-private-markets",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "b66e5a55501a74c7",
+   "title": "Asia's rising role in the global AI build-out",
+   "url": "https://www.wellington.com/en/insights/asias-rising-role-global-ai-buildout",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e7d98a0d28c77c73",
+   "title": "Climate investing in a constrained world",
+   "url": "https://www.wellington.com/en/insights/climate-investing-in-a-constrained-world",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "5c9b224ffb5012fb",
+   "title": "Top of Mind: Challenging false investment dichotomies",
+   "url": "https://www.wellington.com/en/insights/top-of-mind-false-dichotomies",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "3eb96eac50d275fb",
+   "title": "The most important midterm question?",
+   "url": "https://www.wellington.com/en/insights/most-important-midterm-question",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ecb8218f3fecc8cc",
+   "title": "AI capex and the new credit cycle",
+   "url": "https://www.wellington.com/en/insights/investment-angles-ai-capex-and-the-new-credit-cycle",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ff9a0d1941de67ad",
+   "title": "Follow the money: 3 ways wealth is reshaping economic and investment outcomes",
+   "url": "https://www.wellington.com/en/insights/investment-angles-wealth-is-reshaping-investment-outcomes",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4e6b27666e867136",
+   "title": "Band-aids, bazookas, and boomerangs: Equity investing in a volatile US rate regime",
+   "url": "https://www.wellington.com/en/insights/bandaids-bazookas-and-boomerangs",
+   "source": "wellington",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "875fb2399733298c",
+   "title": "The long road home: Examining the global housing affordability crisis",
+   "url": "https://www.jpmorgan.com/insights/global-research/real-estate/housing-affordability",
+   "source": "jpm-global-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "bca31ef75dae4213",
+   "title": "2027 US labor market outlook: Strong jobs market faces stress tests ahead",
+   "url": "https://www.jpmorgan.com/insights/global-research/economy/labor-market",
+   "source": "jpm-global-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e9f02fcc7f60266e",
+   "title": "US tariffs: What’s the impact on global trade and the economy?",
+   "url": "https://www.jpmorgan.com/insights/global-research/current-events/us-tariffs",
+   "source": "jpm-global-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "5c39db8be3fff2b6",
+   "title": "Which sectors could weather rising interest rates?",
+   "url": "https://www.jpmorgan.com/insights/global-research/economy/interest-rates-effect-on-us-sectors",
+   "source": "jpm-global-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "b6358de8e30c2b6d",
+   "title": "Currency volatility: Dollar strength, euro weakness?",
+   "url": "https://www.jpmorgan.com/insights/global-research/currencies/currency-volatility-dollar-strength",
+   "source": "jpm-global-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4b25a6f764a3d1d3",
+   "title": "Consumer spending trends: Saving less, borrowing more",
+   "url": "https://www.jpmorgan.com/insights/global-research/economy/consumer-spending",
+   "source": "jpm-global-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "581592e7f232588e",
+   "title": "US midterms results: What’s next for markets?",
+   "url": "https://www.jpmorgan.com/insights/global-research/current-events/us-midterms-markets",
+   "source": "jpm-global-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "f8c0bf2dc6405a96",
+   "title": "What’s the Fed’s next move?",
+   "url": "https://www.jpmorgan.com/insights/global-research/economy/fed-rate-cuts",
+   "source": "jpm-global-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "848ea96d6cf72f4f",
+   "title": "What unprecedented AI capex means for markets and investors",
+   "url": "https://www.jpmorgan.com/insights/global-research/artificial-intelligence/ai-capex",
+   "source": "jpm-global-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "df1c4fbc296aef2e",
+   "title": "Secular Outlook",
+   "url": "https://www.pimco.com/us/en/insights/rupture-and-resilience",
+   "source": "pimco",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "93e47a0c7b729c17",
+   "title": "Cyclical Outlook",
+   "url": "https://www.pimco.com/us/en/insights/growth-holds-risks-widen",
+   "source": "pimco",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "fcaebba78669c04e",
+   "title": "Charting the Year Ahead: Investment Ideas for 2027",
+   "url": "https://www.pimco.com/us/en/insights/charting-the-year-ahead-investment-ideas-for-2027",
+   "source": "pimco",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d6248c80bb0c1dd9",
+   "title": "AI economics Research Snapshot",
+   "url": "https://www.capgemini.com/insights/research-library/ai-economics/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a510720f33b209dd",
+   "title": "Data and AI in government 2026",
+   "url": "https://www.capgemini.com/insights/research-library/data-and-ai-for-public-services/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "9c6a0d4aa4d6f173",
+   "title": "Inside the C-suite",
+   "url": "https://www.capgemini.com/insights/research-library/ai-and-decision-making/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "732ad2218ea9d4fc",
+   "title": "The multi-year AI advantage",
+   "url": "https://www.capgemini.com/insights/research-library/ai-perspectives-2026/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "c067f0cb472333d0",
+   "title": "From hype to habit: How consumers are embracing AI",
+   "url": "https://www.capgemini.com/insights/research-library/ai-and-consumers-2025/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "13866daf12683e84",
+   "title": "Rise of agentic AI: How trust is the key to human-AI collaboration",
+   "url": "https://www.capgemini.com/insights/research-library/ai-agents",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a7e02f4d3e6c1e1e",
+   "title": "AI in action",
+   "url": "https://www.capgemini.com/insights/research-library/ai-and-gen-ai-in-business-operations/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d75969c7f6380fe5",
+   "title": "From complexity to clarity",
+   "url": "https://www.capgemini.com/insights/research-library/cmo-playbook-2025/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "1c0a6c5d3db99dfd",
+   "title": "Gender and leadership: Navigating bias, opportunity, and change",
+   "url": "https://www.capgemini.com/insights/research-library/gender-and-leadership/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "117762ecef6906f5",
+   "title": "Reimagining customer experience: Human-led, AI-powered",
+   "url": "https://www.capgemini.com/insights/research-library/human-led-ai-powered-cx-transformation/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "a40528263dd00dcb",
+   "title": "Unleashing the value of customer service",
+   "url": "https://www.capgemini.com/insights/research-library/customer-service-transformation/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "b83012acd8d40009",
+   "title": "Digital sovereignty",
+   "url": "https://www.capgemini.com/insights/research-library/digital-sovereignty/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "311c57ef709159f1",
+   "title": "A world in balance 2026",
+   "url": "https://www.capgemini.com/insights/research-library/sustainability-trends-2026/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "fd342ca97139a8b1",
+   "title": "Global youth and sustainability",
+   "url": "https://www.capgemini.com/insights/research-library/global-youth-and-sustainability/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e9d9b91cdfd6df18",
+   "title": "Physical AI",
+   "url": "https://www.capgemini.com/insights/research-library/ai-in-robotics/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "abd2bc245c07af16",
+   "title": "Post quantum crypto",
+   "url": "https://www.capgemini.com/insights/research-library/post-quantum-crypto/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "e43546da9378cd2a",
+   "title": "Tech in sports",
+   "url": "https://www.capgemini.com/insights/research-library/tech-in-sports-2025/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "330beed856c2c889",
+   "title": "Resilient by design",
+   "url": "https://www.capgemini.com/insights/research-library/reinventing-supply-chains/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "17f259d0fe5f1da6",
+   "title": "AI in product development",
+   "url": "https://www.capgemini.com/insights/research-library/ai-in-product-development/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "64e495415ed3919c",
+   "title": "Realizing augmented engineering",
+   "url": "https://www.capgemini.com/insights/research-library/augmented-engineering/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "1b3ff336cbe23bd5",
+   "title": "AI meets the grid",
+   "url": "https://www.capgemini.com/insights/research-library/data-centers-and-electricity-demand/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "5e5438545546fcc5",
+   "title": "Reindustrialization of Europe and the US – 2026",
+   "url": "https://www.capgemini.com/insights/research-library/reindustrialization-of-europe-and-US-2026/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "58accdc46bb625f8",
+   "title": "What matters to today’s consumer 2026",
+   "url": "https://www.capgemini.com/insights/research-library/what-matters-to-todays-consumer-2026/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "d7182295d6958acb",
+   "title": "Smart bet, only option, or both?: Biopharma R&D turns to AI",
+   "url": "https://www.capgemini.com/insights/research-library/how-ai-will-transform-life-sciences-r-and-d/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "b31931ba3dc9f122",
+   "title": "The B2B pulse for telcos",
+   "url": "https://www.capgemini.com/insights/research-library/b2b-in-telco-2026/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "b12d2810b61d8ca7",
+   "title": "Autonomous networks",
+   "url": "https://www.capgemini.com/insights/research-library/autonomous-networks/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "f32b419c674491ae",
+   "title": "Our world reports",
+   "url": "https://www.capgemini.com/insights/research-library/world-reports/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "894e0afd00156ff4",
+   "title": "Financial services top trends 2025",
+   "url": "https://www.capgemini.com/insights/research-library/financial-services-top-trends-2025/",
+   "source": "capgemini-research",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ba75deacf6d578f3",
+   "title": "The Residence Report",
+   "url": "https://www.knightfrank.com/research/reports/global/the-residence-report",
+   "source": "knight-frank",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "4973efcc95d50ce7",
+   "title": "The Alpine Report",
+   "url": "https://www.knightfrank.com/research/reports/global/alpine-report",
+   "source": "knight-frank",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "2ece31ed18b685e2",
+   "title": "Alpine Property Report",
+   "url": "https://www.knightfrank.com/research/reports/europe/alpine-property-report-353",
+   "source": "knight-frank",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
+   "baseline": true
+  },
+  {
+   "id": "080f16ec4550c4f2",
+   "title": "The Tech for Good Series 2025",
+   "url": "https://www.knightfrank.com/research/reports/global/the-tech-for-good-series-2025-3021",
+   "source": "knight-frank",
+   "published": null,
+   "first_seen": "2026-12-04T22:15:05+00:00",
    "baseline": true
   }
  ]
