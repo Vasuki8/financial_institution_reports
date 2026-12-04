@@ -55,7 +55,16 @@ jobs:
             echo "No changes to commit."
           else
             git commit -m "Update reports $(date -u +'%Y-%m-%d %H:%M UTC')"
-            git push
+            # Someone may have pushed (e.g. a sources.yaml edit) while this run was fetching.
+            pushed=false
+            for i in 1 2 3; do
+              if git push; then pushed=true; break; fi
+              echo "main changed during this run; rebasing onto it (try $i)"
+              if ! git pull --rebase origin main; then git rebase --abort || true; break; fi
+            done
+            if [ "$pushed" != true ]; then
+              echo "::warning::Couldn't save this run's data because main changed at the same time. The site is still deployed; the next run collects the data again."
+            fi
           fi
 
       # Not committed: tags the published copy so browsers fetch the new app.js/style.css after each change.
