@@ -325,3 +325,9 @@ def test_in_page_links_and_title_from_url():
     res = fetch.check_source({"id": "g", "type": "page", "urls": ["https://g.example/research/library"],
                               "link_pattern": "/research/library/", "title_from": "url"}, http)
     assert [i["title"] for i in res.items] == ["Gold outlook 2027"]
+
+
+def test_malformed_href_does_not_sink_page():
+    page = b'<a href="http://[bad/x">Broken</a><a href="/research/global-outlook-2027">Global Outlook 2027</a>'
+    items = fetch.parse_page(page, "https://k.example/research", r"/research/")
+    assert [i["title"] for i in items] == ["Global Outlook 2027"]

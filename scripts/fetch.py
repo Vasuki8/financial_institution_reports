@@ -144,12 +144,20 @@ def safe_http_url(url: str | None) -> str | None:
     return url if urlparse(url).scheme in ("http", "https") else None
 
 
+def resolve(base: str, href: str | None) -> str | None:
+    """Absolute http(s) URL for a link, or None. A malformed href (e.g. "http://[bad") must not sink the page."""
+    try:
+        return safe_http_url(urljoin(base, href or ""))
+    except ValueError:
+        return None
+
+
 def parse_rss(content: bytes, base_url: str) -> list[dict]:
     # Wrap bytes in BytesIO so feedparser never treats them as a URL or path.
     d = feedparser.parse(io.BytesIO(content), response_headers={"content-location": base_url})
     items = []
     for e in d.entries:
-        url = safe_http_url(urljoin(base_url, e.get("link", "")))
+        url = resolve(base_url, e.get("link"))
         title = clean_text(e.get("title"))
         if not url or len(title) < MIN_TITLE_LEN:
             continue
@@ -191,7 +199,7 @@ def parse_page(content: bytes, base_url: str, link_pattern: str, title_template:
     for a in soup.find_all("a", href=True):
         if a["href"].strip().startswith("#"):
             continue  # "Skip to main content" and other in-page jumps
-        url = safe_http_url(urljoin(base_url, a["href"]))
+        url = resolve(base_url, a["href"])
         if not url or not pat.search(url) or url.rstrip("/") == page_url:
             continue
         # A card link often wraps a label, a heading and a blurb; the heading is the title.
@@ -314,7 +322,7 @@ def diagnose(src: dict, r: Response) -> str:
     soup = BeautifulSoup(r.content, "html.parser")
     links = []
     for a in soup.find_all("a", href=True):
-        u = safe_http_url(urljoin(r.url, a["href"]))
+        u = resolve(r.url, a["href"])
         if u and u not in links:
             links.append(u)
     sample = sorted(links, key=lambda u: -len(urlparse(u).path))[:3]
@@ -543,7 +551,7 @@ def probe(url: str, pattern: str | None = None, log: Callable[[str], None] = pri
     soup = BeautifulSoup(r.content, "html.parser")
     links = []
     for a in soup.find_all("a", href=True):
-        u = safe_http_url(urljoin(r.url, a["href"]))
+        u = resolve(r.url, a["href"])
         if u and u not in [l[0] for l in links]:
             links.append((u, clean_text(a.get_text(" "))[:80]))
     if pattern:

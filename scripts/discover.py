@@ -22,7 +22,7 @@ import sys
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urlparse
 
 from bs4 import BeautifulSoup
 
@@ -68,7 +68,7 @@ def clusters(r: fetch.Response) -> list[dict]:
     groups: dict[str, list[tuple[str, str]]] = defaultdict(list)
     seen = set()
     for a in soup.find_all("a", href=True):
-        u = fetch.safe_http_url(urljoin(r.url, a["href"]))
+        u = fetch.resolve(r.url, a["href"])
         if not u or u in seen:
             continue
         seen.add(u)
@@ -111,12 +111,14 @@ def discover(institution: str, urls: list[str]) -> dict:
                 soup = BeautifulSoup(r.content, "html.parser")
                 for link in soup.find_all("link", href=True):
                     if "rss" in (link.get("type") or "") or "atom" in (link.get("type") or ""):
-                        candidates.append(urljoin(r.url, link["href"]))
+                        u = fetch.resolve(r.url, link["href"])
+                        if u:
+                            candidates.append(u)
                 for a in soup.find_all("a", href=True):
                     href = a["href"]
                     text = fetch.clean_text(a.get_text(" ")).lower()
                     if FEED_HINT.search(href) or text in ("rss", "rss feed", "feed", "subscribe via rss"):
-                        u = fetch.safe_http_url(urljoin(r.url, href))
+                        u = fetch.resolve(r.url, href)
                         if u and not u.endswith((".pdf", ".xlsx", ".xls", ".csv")):
                             candidates.append(u)
                 page["clusters"] = clusters(r)
