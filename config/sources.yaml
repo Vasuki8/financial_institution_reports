@@ -658,3 +658,17 @@ sources:
   link_pattern: '^https://www\.capgemini\.com/insights/research-library/[^/?#]+/?$'
   enabled: false  # TRIAL
   verified: 2026-12-04
+
+- id: bnp-paribas-research
+  name: BNP Paribas Economic Research – Eco Week, Flash, Insight, Emerging, Perspectives, forecasts
+  institution: BNP Paribas Economic Research
+  type: rss
+  urls:
+    - https://economic-research.bnpparibas.com/RSS/en-US/Eco-Week
+    - https://economic-research.bnpparibas.com/RSS/en-US/Eco-Flash
+    - https://economic-research.bnpparibas.com/RSS/en-US/Eco-Insight
+    - https://economic-research.bnpparibas.com/RSS/en-US/Eco-Emerging
+    - https://economic-research.bnpparibas.com/RSS/en-US/Eco-Perspectives
+    - https://economic-research.bnpparibas.com/RSS/en-US/Scenario-and-forecasts
+  enabled: false  # TRIAL
+  verified: 2026-12-04
