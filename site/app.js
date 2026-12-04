@@ -168,6 +168,9 @@
         el("p", { text: d.why }),
         d.voices ? el("p", null, el("span", { class: "label", text: "Voices  " }), document.createTextNode(d.voices)) : null,
         el("p", null, el("span", { class: "label", text: "When  " }), document.createTextNode(d.cadence)),
+        !state.tracked.has(d.institution) && d.not_tracked
+          ? el("p", { class: "why-not" }, el("span", { class: "label", text: "Not auto-tracked  " }), document.createTextNode(d.not_tracked))
+          : null,
         el("div", { class: "foot" },
           extLink(d.url, "Research hub ↗"),
           state.tracked.has(d.institution) ? el("span", { class: "tracked", text: "● Auto-tracked" }) : el("span"))));

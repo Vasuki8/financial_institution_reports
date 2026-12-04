@@ -66,6 +66,7 @@ select { max-width: 220px; min-width: 0; }
 .card .label { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
 .card .foot { margin-top: auto; padding-top: 6px; display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 13px; }
 .tracked { color: var(--ok); font-size: 12px; font-weight: 600; }
+.why-not { color: var(--muted); font-size: 13px; }
 
 .table-scroll { overflow-x: auto; }
 table.sources { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); font-size: 14px; }
