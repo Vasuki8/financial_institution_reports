@@ -179,8 +179,9 @@
   function renderSources() {
     const body = $("sources-body");
     body.replaceChildren();
-    const ids = Object.keys(state.sources);
+    // Only sources the last run checked; switched-off sources are listed in config/sources.yaml
     const statusIds = Object.keys(state.status);
+    const ids = statusIds.length ? [] : Object.keys(state.sources);
     const rank = { error: 0, empty: 1, pending: 2, ok: 3 };
     const nameOf = (id) => (state.status[id] || {}).name || (state.sources[id] || {}).name || id;
     const all = [...new Set([...ids, ...statusIds])].sort((a, b) =>
@@ -240,7 +241,9 @@
     }
     state.directory = dir.institutions || [];
     state.dirByName = new Map(state.directory.map((d) => [d.institution, d]));
-    state.tracked = new Set(Object.values(state.sources).map((s) => s.institution));
+    // "Auto-tracked" = sources the last run actually checked (switched-off ones are absent from status.json)
+    const checked = Object.values(state.status);
+    state.tracked = new Set((checked.length ? checked : Object.values(state.sources)).map((s) => s.institution));
 
     const gen = rep.generated || stat.generated;
     $("updated").textContent = gen ? `Updated ${fmtDateTime.format(new Date(gen))}` : "Not updated yet";
@@ -254,7 +257,8 @@
     fillSelect($("f-category"), "All categories", cats);
     fillSelect($("f-region"), "All regions", regs);
     fillSelect($("f-tier"), "All tiers", tiers);
-    const srcOpts = Object.entries(state.sources).sort((a, b) => (a[1].name || a[0]).localeCompare(b[1].name || b[0]));
+    const withReports = new Set(state.reports.map((r) => r.source));
+    const srcOpts = Object.entries(state.sources).filter(([id]) => withReports.has(id)).sort((a, b) => (a[1].name || a[0]).localeCompare(b[1].name || b[0]));
     $("f-source").replaceChildren(el("option", { value: "", text: "All sources" }),
       ...srcOpts.map(([id, s]) => el("option", { value: id, text: s.name || id })));
     fillSelect($("d-category"), "All categories", cats);
