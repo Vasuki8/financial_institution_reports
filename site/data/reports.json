@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T22:15:05+00:00",
+ "generated": "2026-12-04T22:18:10+00:00",
  "sources": {
   "fed": {
    "name": "Federal Reserve – FOMC, minutes, Beige Book, FSR",
@@ -2221,6 +2221,15 @@
    "baseline": true
   },
   {
+   "id": "4c23daf6a7b8a26c",
+   "title": "Highlights of the Outlook for Economic Activity and Prices (October 2026)",
+   "url": "https://www.boj.or.jp/en/mopo/outlook/highlight/ten202610.htm",
+   "source": "boj",
+   "published": "2026-11-16T08:00:00+00:00",
+   "first_seen": "2026-12-04T22:18:10+00:00",
+   "baseline": false
+  },
+  {
    "id": "03cbff53d442b38d",
    "title": "Further work by jurisdictional authorities and private sector necessary to enhance cross-border payments",
    "url": "https://www.fsb.org/2026/11/further-work-by-jurisdictional-authorities-and-private-sector-necessary-to-enhance-cross-border-payments/",
@@ -2554,6 +2563,15 @@
    "baseline": true
   },
   {
+   "id": "4d3c39ad9c441be6",
+   "title": "Summary of Opinions at the Monetary Policy Meeting on October 29 and 30, 2026",
+   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261030.pdf",
+   "source": "boj",
+   "published": "2026-11-09T23:50:00+00:00",
+   "first_seen": "2026-12-04T22:18:10+00:00",
+   "baseline": false
+  },
+  {
    "id": "4aca3b035af98c55",
    "title": "State of the Market | Presentation",
    "url": "https://www.cambridgeassociates.com/insight/state-of-the-market-presentation/",
@@ -2732,6 +2750,15 @@
    "published": "2026-11-04T23:50:00+00:00",
    "first_seen": "2026-12-04T21:22:25+00:00",
    "baseline": true
+  },
+  {
+   "id": "c9258e237b30e8a9",
+   "title": "Minutes of the Monetary Policy Meeting on September 17 and 18, 2026",
+   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g260918.pdf",
+   "source": "boj",
+   "published": "2026-11-04T23:50:00+00:00",
+   "first_seen": "2026-12-04T22:18:10+00:00",
+   "baseline": false
   },
   {
    "id": "51144caa304c2139",
