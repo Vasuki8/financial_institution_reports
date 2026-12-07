@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T08:03:36+00:00",
+ "generated": "2026-12-07T21:51:48+00:00",
  "sources": {
   "fed": {
    "name": "Federal Reserve – FOMC, minutes, Beige Book, FSR",
@@ -303,6 +303,33 @@
   }
  },
  "reports": [
+  {
+   "id": "7f32d05c6aa4d853",
+   "title": "FEATURED INSIGHT Q4 2026 Global Wealth Investment Playbook",
+   "url": "https://www.kkr.com/insights/investment-playbook",
+   "source": "kkr",
+   "published": null,
+   "first_seen": "2026-12-07T21:51:48+00:00",
+   "baseline": false
+  },
+  {
+   "id": "faf8bac919f9d44b",
+   "title": "Investment Insights Repeatable Playbooks Produce Repeatable Outcomes December 2026",
+   "url": "https://www.kkr.com/insights/private-equity-repeatable-playbook",
+   "source": "kkr",
+   "published": null,
+   "first_seen": "2026-12-07T21:51:48+00:00",
+   "baseline": false
+  },
+  {
+   "id": "38a6958b6ebb0575",
+   "title": "2027 market outlook: Resilient markets, evolving risks",
+   "url": "https://www.jpmorgan.com/insights/global-research/outlook/market-outlook",
+   "source": "jpm-global-research",
+   "published": null,
+   "first_seen": "2026-12-07T21:51:48+00:00",
+   "baseline": false
+  },
   {
    "id": "e5814e60c7351521",
    "title": "The Case for Peak Inflation",
