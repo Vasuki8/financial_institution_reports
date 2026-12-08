@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T10:54:21+00:00",
+ "generated": "2026-12-08T23:31:52+00:00",
  "sources": {
   "fed": {
    "name": "Federal Reserve – FOMC, minutes, Beige Book, FSR",
@@ -303,6 +303,24 @@
   }
  },
  "reports": [
+  {
+   "id": "58023129693c4272",
+   "title": "Global Economic Outlook 2027 Growth prospects and new productivity paradigms",
+   "url": "https://www.conference-board.org/publications/Global-Economic-Outlook-2027-Growth-prospects-and-new-productivity-paradigms",
+   "source": "conference-board",
+   "published": null,
+   "first_seen": "2026-12-08T23:31:52+00:00",
+   "baseline": false
+  },
+  {
+   "id": "278cc5fe071a411f",
+   "title": "The Conference Board Measure of CEO Confidence for Europe by ERT H2 2026",
+   "url": "https://www.conference-board.org/publications/The-Conference-Board-Measure-of-CEO-Confidence-for-Europe-by-ERT-H2-2026",
+   "source": "conference-board",
+   "published": null,
+   "first_seen": "2026-12-08T23:31:52+00:00",
+   "baseline": false
+  },
   {
    "id": "7f32d05c6aa4d853",
    "title": "FEATURED INSIGHT Q4 2026 Global Wealth Investment Playbook",
