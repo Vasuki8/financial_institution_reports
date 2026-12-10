@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T02:58:23+00:00",
+ "generated": "2026-12-10T19:39:35+00:00",
  "sources": {
   "fed": {
    "name": "Federal Reserve – FOMC, minutes, Beige Book, FSR",
@@ -303,6 +303,24 @@
   }
  },
  "reports": [
+  {
+   "id": "ce920f43a82654d9",
+   "title": "FEATURED INSIGHT 2027 Outlook: From Escalator to Staircase",
+   "url": "https://www.kkr.com/insights/outlook",
+   "source": "kkr",
+   "published": null,
+   "first_seen": "2026-12-10T19:39:35+00:00",
+   "baseline": false
+  },
+  {
+   "id": "9cdeb2191a79159e",
+   "title": "Macro Insights An Expanded Toolkit for the Next Investing Regime December 2026",
+   "url": "https://www.kkr.com/insights/capital-market-assumptions",
+   "source": "kkr",
+   "published": null,
+   "first_seen": "2026-12-10T19:39:35+00:00",
+   "baseline": false
+  },
   {
    "id": "bb7f0c4e12fe4796",
    "title": "Federal Reserve issues FOMC statement",
