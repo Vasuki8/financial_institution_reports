@@ -6,6 +6,13 @@
 <description>New reports from central banks, banks and fund houses. Links go to the original publishers.</description>
 <atom:link href="https://vasuki8.github.io/financial_institution_reports/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Federal Reserve issues FOMC statement</title>
+<link>https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm</link>
+<guid isPermaLink="false">bb7f0c4e12fe4796</guid>
+<pubDate>Wed, 09 Dec 2026 19:00:00 +0000</pubDate>
+<category>US Federal Reserve Board</category>
+</item>
+<item>
 <title>Global Economic Outlook 2027 Growth prospects and new productivity paradigms</title>
 <link>https://www.conference-board.org/publications/Global-Economic-Outlook-2027-Growth-prospects-and-new-productivity-paradigms</link>
 <guid isPermaLink="false">58023129693c4272</guid>

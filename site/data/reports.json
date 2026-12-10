@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T11:16:10+00:00",
+ "generated": "2026-12-10T02:58:23+00:00",
  "sources": {
   "fed": {
    "name": "Federal Reserve – FOMC, minutes, Beige Book, FSR",
@@ -303,6 +303,15 @@
   }
  },
  "reports": [
+  {
+   "id": "bb7f0c4e12fe4796",
+   "title": "Federal Reserve issues FOMC statement",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "source": "fed",
+   "published": "2026-12-09T19:00:00+00:00",
+   "first_seen": "2026-12-10T02:58:23+00:00",
+   "baseline": false
+  },
   {
    "id": "58023129693c4272",
    "title": "Global Economic Outlook 2027 Growth prospects and new productivity paradigms",
