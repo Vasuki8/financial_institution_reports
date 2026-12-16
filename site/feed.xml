@@ -6,6 +6,13 @@
 <description>New reports from central banks, banks and fund houses. Links go to the original publishers.</description>
 <atom:link href="https://vasuki8.github.io/financial_institution_reports/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Monthly Forecast Update</title>
+<link>https://www.conference-board.org/publications/global-economic-forecast-update</link>
+<guid isPermaLink="false">0b6d262203741d42</guid>
+<pubDate>Wed, 16 Dec 2026 03:43:04 +0000</pubDate>
+<category>The Conference Board</category>
+</item>
+<item>
 <title>FEATURED INSIGHT 2027 Outlook: From Escalator to Staircase</title>
 <link>https://www.kkr.com/insights/outlook</link>
 <guid isPermaLink="false">ce920f43a82654d9</guid>
