@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T15:22:18+00:00",
+ "generated": "2026-12-16T23:02:59+00:00",
  "sources": {
   "fed": {
    "name": "Federal Reserve – FOMC, minutes, Beige Book, FSR",
@@ -303,6 +303,15 @@
   }
  },
  "reports": [
+  {
+   "id": "a78a6fc69671833b",
+   "title": "2027 aart outlook",
+   "url": "https://institutional.fidelity.com/advisors/insights/topics/market-commentary/2027-aart-outlook",
+   "source": "fidelity-institutional",
+   "published": null,
+   "first_seen": "2026-12-16T23:02:59+00:00",
+   "baseline": false
+  },
   {
    "id": "0b6d262203741d42",
    "title": "Monthly Forecast Update",
