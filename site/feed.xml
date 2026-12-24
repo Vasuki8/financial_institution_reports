@@ -6,6 +6,13 @@
 <description>New reports from central banks, banks and fund houses. Links go to the original publishers.</description>
 <atom:link href="https://vasuki8.github.io/financial_institution_reports/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>RBI Bulletin – December 2026</title>
+<link>https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254</link>
+<guid isPermaLink="false">6521f82579894130</guid>
+<pubDate>Thu, 24 Dec 2026 18:43:19 +0000</pubDate>
+<category>Reserve Bank of India (RBI)</category>
+</item>
+<item>
 <title>Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026</title>
 <link>https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220</link>
 <guid isPermaLink="false">aa34628a81458690</guid>
