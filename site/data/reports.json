@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T16:03:56+00:00",
+ "generated": "2026-12-30T22:04:48+00:00",
  "sources": {
   "fed": {
    "name": "Federal Reserve – FOMC, minutes, Beige Book, FSR",
@@ -303,6 +303,15 @@
   }
  },
  "reports": [
+  {
+   "id": "7baaf28511996ee1",
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "source": "fed",
+   "published": "2026-12-30T19:00:00+00:00",
+   "first_seen": "2026-12-30T22:04:48+00:00",
+   "baseline": false
+  },
   {
    "id": "2b596550d4ce0ae4",
    "title": "RBI releases the Financial Stability Report, December 2026",

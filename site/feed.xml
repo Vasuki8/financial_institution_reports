@@ -6,6 +6,13 @@
 <description>New reports from central banks, banks and fund houses. Links go to the original publishers.</description>
 <atom:link href="https://vasuki8.github.io/financial_institution_reports/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Minutes of the Federal Open Market Committee, December 8-9, 2026</title>
+<link>https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm</link>
+<guid isPermaLink="false">7baaf28511996ee1</guid>
+<pubDate>Wed, 30 Dec 2026 19:00:00 +0000</pubDate>
+<category>US Federal Reserve Board</category>
+</item>
+<item>
 <title>RBI releases the Financial Stability Report, December 2026</title>
 <link>https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288</link>
 <guid isPermaLink="false">2b596550d4ce0ae4</guid>
